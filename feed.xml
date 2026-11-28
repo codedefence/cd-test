@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Fri, 27 November 2026</title>
+  <title>Code Defence Intelligence Brief — Sat, 28 November 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Fri, 27 November 2026.</description>
+  <description>Daily cybersecurity intelligence for Sat, 28 November 2026.</description>
   <language>en-us</language>
-  <pubDate>Fri, 27 November 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Fri, 27 November 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Sat, 28 November 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA issues emergency KEV directive for Drupal Fail2Install unauthenticated RCE flaw CVE-2026-132165</title>
-  <link>https://codedefence.in/blog/2026/11/27/cisa-issues-kev-directive-drupal-fail2install-rce-cve-2026-132165</link>
-  <pubDate>Fri, 27 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/27/cisa-issues-kev-directive-drupal-fail2install-rce-cve-2026-132165</guid>
+  <title>CISA adds Puppet Enterprise deserialization RCE vulnerability CVE-2026-115731 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/11/28/cisa-adds-puppet-enterprise-deserialization-rce-cve-2026-115731-to-kev</link>
+  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/28/cisa-adds-puppet-enterprise-deserialization-rce-cve-2026-115731-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-132165</cd:cve>
-  <cd:mentions>@[Drupal](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-115731</cd:cve>
+  <cd:mentions>@[Puppet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing emergency remediation mandates for an actively weaponized web application content management system flaw. Remote unauthenticated threat actors exploit installer logic handlers to force reinstallation subroutines and achieve complete server takeover.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized infrastructure management flaw. Remote unauthenticated threat actors exploit unsafe object deserialization routines within central configuration management servers to execute code with root privileges.
 
-The emergency directive covers Drupal Core vulnerability CVE-2026-132165, codenamed Fail2Install, carrying a CVSS score of 9.8. Unauthenticated remote adversaries send high-frequency HTTP requests to exhaust server resources, forcing the application into a fail-open state during install script execution. Attackers subsequently inject malformed database paths, bypass web server path rewrite rules, and plant persistent PHP web shell backdoors on the target host. CISA established an immediate mandatory compliance deadline of November 27 for federal civilian agencies to patch exposed sites or remove vulnerable install endpoints.
+The emergency security directive addresses Puppet Enterprise and Puppet Server vulnerability CVE-2026-115731 carrying a CVSS score of 9.8. Remote unauthenticated threat actors send serialized Java payloads over HTTPS API endpoints to trigger arbitrary code execution on Puppet primary servers. Successful exploitation grants threat actors administrative domain control, allowing unauthorized code execution across all managed target infrastructure agents. CISA mandated a December 18 compliance deadline for Federal Civilian Executive Branch agencies to deploy updated Puppet Enterprise maintenance builds.
 
-Subverting central web management frameworks compromises enterprise digital presence, database integrity, and customer data privacy. Because Drupal hosts public portals, internal knowledge bases, and web services, an unauthenticated remote code execution exploit permits threat actors to hijack web traffic, extract backend database credentials, and pivot laterally into internal subnets.
+Subverting central configuration management infrastructure undermines entire corporate network environments. Because Puppet primary servers orchestrate system configurations, deploy software updates, and maintain administrative credentials across server fleets, an unauthenticated server compromise allows threat actors to push malicious code and backdoors fleet-wide.
 
-- Upgrade Drupal Core web server deployments immediately to emergency security release builds.
-- Remove or restrict public access to the install.php file across all production web root directories.
-- Inspect web server access logs for anomalous HTTP requests targeting installation routes or unexpected file creations.
-- Enforce Web Application Firewall WAF rules to drop unverified installation requests and inspect incoming query parameters.
+- Upgrade Puppet Enterprise servers immediately to maintenance release versions 2026.4.1 or later.
+- Restrict network connectivity to Puppet primary server HTTPS ports, limiting ingress access to authorized agent subnets.
+- Audit Puppet compilation logs and agent run histories for unauthorized catalog changes or unverified node configurations.
+- Rotate all secrets, SSH keys, and API tokens managed within Puppet Hiera configuration datastores.
 
-Web content management defense demands immediate security patch execution and strict web root file access restrictions to ensure public-facing application servers remain protected against unauthenticated installation exploits. #CodeDefence #Drupal #Fail2Install #CVE2026132165 #ZeroDay #RCE #CISA #KEV #WebSecurity #AppSec #PatchManagement
+Infrastructure automation security demands immediate patch deployment and strict network access controls to ensure central configuration management systems remain protected against deserialization exploits. #CodeDefence #Puppet #PuppetEnterprise #CVE2026115731 #RCE #Deserialization #DevOps #DevSecOps #CISA #KEV #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Critical 12 year old NFS2ROOT Linux kernel vulnerability CVE-2026-99362 exploited for remote root takeover</title>
-  <link>https://codedefence.in/blog/2026/11/27/critical-12-year-old-nfs2root-linux-kernel-vulnerability-cve-2026-99362-exploited</link>
-  <pubDate>Fri, 27 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/27/critical-12-year-old-nfs2root-linux-kernel-vulnerability-cve-2026-99362-exploited</guid>
+  <title>Active zero day exploitation targets NGINX2Root core worker process privilege escalation flaw CVE-2026-134902</title>
+  <link>https://codedefence.in/blog/2026/11/28/active-zero-day-exploitation-targets-nginx2root-core-worker-cve-2026-134902</link>
+  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/28/active-zero-day-exploitation-targets-nginx2root-core-worker-cve-2026-134902</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-99362</cd:cve>
-  <cd:mentions>@[Red Hat](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-134902</cd:cve>
+  <cd:mentions>@[F5](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Linux kernel security advisories published today report active wild exploitation targeting a legacy network file sharing service vulnerability. Remote threat actors exploit boundary checking bugs within kernel-space RPC daemon implementations to achieve unauthenticated root privilege escalation across enterprise storage servers.
+Web infrastructure security advisories published today warn of active wild attacks targeting high-performance web servers and reverse proxy gateways. Threat actors possessing unprivileged worker process access exploit shared memory allocation bugs to escalate privileges to root.
 
-The security warning details Linux kernel Network File System NFS server vulnerability CVE-2026-99362, codenamed NFS2ROOT, carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit malformed RPC request frames to nfsd kernel daemons, triggering out-of-bounds heap memory write errors. Threat research confirms automated exploit frameworks actively target exposed NFS v3 and v4 exports, overwriting kernel memory structures to grant unauthenticated remote root shell access over network file shares. Major enterprise Linux vendors have released kernel security updates.
+The emergency security bulletin covers NGINX Open Source and NGINX Plus vulnerability CVE-2026-134902, codenamed NGINX2Root, carrying a CVSS score of 9.9. Threat actors operating inside unprivileged web worker processes transmit malformed IPC messages to the master process shared memory region, triggering heap buffer corruption and executing arbitrary commands with root host rights. Threat research writeups confirm nation-state threat groups actively weaponize the zero-day to escape web application sandboxes and install persistent kernel rootkits across cloud web node arrays. F5 distributed emergency patch releases to mitigate active exploit attempts.
 
-Subverting kernel-level file sharing daemons destroys host isolation boundaries and enterprise data confidentiality. Because NFS daemons operate directly within Linux kernel memory to manage network storage volumes, an unauthenticated kernel-level code execution allows threat actors to compromise host OS integrity, access stored enterprise backups, and intercept storage traffic.
+Subverting central reverse proxy web servers compromises SSL TLS session termination and web application security. Because NGINX handles traffic routing, load balancing, and SSL termination across public enterprise endpoints, a local root privilege escalation allows threat actors to inspect encrypted user sessions, steal private certificates, and compromise underlying host OS kernels.
 
-- Update Linux host kernel packages immediately across all NFS server nodes and enterprise storage clusters.
-- Restrict public network reachability of NFS RPC ports TCP UDP 2049, limiting access to trusted internal IP ranges.
-- Enforce strict export subnet filtering and utilize kerberized RPCSEC_GSS authentication for remote file system mounts.
-- Monitor system kernel ring buffers and system logs for unexpected segmentation faults or memory allocation panics.
+- Apply official F5 NGINX out-of-band security updates immediately across all public web servers and reverse proxy clusters.
+- Restrict master process socket file access permissions, ensuring worker process privileges remain strictly isolated.
+- Inspect system audit logs and kernel event streams for unexpected privilege elevation calls originating from worker process IDs.
+- Rotate private SSL TLS keys and administrative session credentials across all affected web server environments.
 
-Enterprise Linux storage defense demands rapid kernel patch deployment and strict network RPC port isolation to ensure storage hosts remain protected against unauthenticated kernel heap corruption exploits. #CodeDefence #Linux #Kernel #NFS2ROOT #CVE202699362 #RCE #PrivilegeEscalation #StorageSecurity #AppSec #PatchManagement #CISA
+Reverse proxy web server security demands immediate patch application and strict process privilege boundaries to ensure core web gateways remain protected against privilege escalation exploits. #CodeDefence #NGINX #NGINX2Root #F5 #ZeroDay #PrivilegeEscalation #Rootkit #WebSecurity #CloudSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>SAP confirms GitHub breach and source code tampering incident stemming from stolen employee developer tokens</title>
-  <link>https://codedefence.in/blog/2026/11/27/sap-confirms-github-breach-source-code-tampering-stolen-developer-tokens</link>
-  <pubDate>Fri, 27 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/27/sap-confirms-github-breach-source-code-tampering-stolen-developer-tokens</guid>
-  <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-139901</cd:cve>
-  <cd:mentions>@[SAP](urn:li:organization:15161044)‚ @[GitHub](urn:li:organization:15161044)</cd:mentions>
+  <title>Critical Fortinet FortiOS and FortiProxy SAML authentication bypass vulnerability CVE-2026-119800 exploited in wild</title>
+  <link>https://codedefence.in/blog/2026/11/28/critical-fortinet-fortios-saml-auth-bypass-cve-2026-119800-exploited</link>
+  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/28/critical-fortinet-fortios-saml-auth-bypass-cve-2026-119800-exploited</guid>
+  <cd:severity>CRITICAL</cd:severity>
+  <cd:cve>CVE-2026-119800</cd:cve>
+  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise software security bulletins released today confirm a critical supply chain incident impacting central developer code repositories. Threat actors weaponized compromised developer authentication tokens to access internal source repositories and modify application source code components.
+Perimeter security alerts published today detail active wild exploitation targeting enterprise firewall controllers and secure web gateways. Remote unauthenticated threat actors exploit logic flaws in SAML single sign-on assertion parsing to establish administrative firewall sessions.
 
-The incident report details an unauthorized access breach targeting public and private repositories hosted on GitHub, linked to tracking reference CVE-2026-139901. Threat actors leveraged stolen employee credentials and personal access tokens to clone proprietary repositories, read developer tools, and introduce unauthorized code alterations into open-source sample applications. Emergency incident response protocols forced the revocation of developer tokens, locking down external code commit access across multiple software engineering teams to prevent downstream supply-chain compromise.
+The security advisory addresses Fortinet FortiOS and FortiProxy vulnerability CVE-2026-119800 carrying a CVSS score of 9.8. Unauthenticated remote adversaries send crafted SAML authentication responses containing forged XML signatures to bypass single sign-on authentication handlers. Exploitation grants unauthenticated threat actors administrative access to FortiGate web management interfaces and SSL VPN portals without valid credentials. Automated scanning botnets are actively weaponizing exposed management ports globally. Fortinet issued emergency software updates across FortiOS 7.4, 7.2, and 7.0 release trains.
 
-Subverting enterprise source code repositories introduces catastrophic software supply-chain risks across downstream corporate customers. When threat actors manipulate application source code or inject hidden backdoors into software builds, downstream enterprise deployments running affected ERP and business application components face silent compromise.
+Subverting perimeter firewall controllers and secure web gateways destroys network microsegmentation and remote access controls. Because FortiOS firewalls enforce identity-based access rules and route corporate traffic, an unauthenticated SAML authentication bypass permits threat actors to hijack user sessions, inspect encrypted network traffic, and move laterally across internal production networks.
 
-- Revoke and reissue all developer Personal Access Tokens PATs, SSH keys, and OAuth integrations connected to enterprise code repositories.
-- Perform cryptographic code integrity audits and commit signing verification across all recent software release builds.
-- Enforce mandatory hardware key multi-factor authentication for developer repository access and CI CD pipeline triggers.
-- Audit developer workstations for credential stealing infostealer malware and credential harvesting artifacts.
+- Upgrade FortiOS and FortiProxy software installations immediately across physical firewalls and virtual appliances to patched maintenance releases.
+- Restrict public internet access to administrative web management interfaces, routing management portals behind out-of-band VLANs.
+- Audit SAML identity provider configuration logs for anomalous single sign-on authentication assertions originating from untrusted IP ranges.
+- Invalidate active SSL VPN and administrative user session tokens and execute mandatory credential resets across managed firewall accounts.
 
-Software supply-chain security requires continuous developer access monitoring and rigid code integrity verification to ensure central software repositories remain insulated from unauthorized code tampering. #CodeDefence #SAP #GitHub #SupplyChain #DevSecOps #IdentitySecurity #CredentialTheft #SourceCode #AppSec #PatchManagement
+Perimeter firewall controller security requires immediate software update deployment and strict identity assertion auditing to ensure edge gateways remain insulated from unauthenticated authentication bypass exploits. #CodeDefence #Fortinet #FortiOS #FortiProxy #SAML #AuthBypass #SSLVPN #PerimeterSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
