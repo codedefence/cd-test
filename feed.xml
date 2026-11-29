@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Sat, 28 November 2026</title>
+  <title>Code Defence Intelligence Brief — Sun, 29 November 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Sat, 28 November 2026.</description>
+  <description>Daily cybersecurity intelligence for Sun, 29 November 2026.</description>
   <language>en-us</language>
-  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Sat, 28 November 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Sun, 29 November 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds Puppet Enterprise deserialization RCE vulnerability CVE-2026-115731 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/11/28/cisa-adds-puppet-enterprise-deserialization-rce-cve-2026-115731-to-kev</link>
-  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/28/cisa-adds-puppet-enterprise-deserialization-rce-cve-2026-115731-to-kev</guid>
+  <title>CISA adds Drupal Core installer access bypass vulnerability CVE-2026-136716 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/11/29/cisa-adds-drupal-core-installer-access-bypass-cve-2026-136716-to-kev</link>
+  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/29/cisa-adds-drupal-core-installer-access-bypass-cve-2026-136716-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-115731</cd:cve>
-  <cd:mentions>@[Puppet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-136716</cd:cve>
+  <cd:mentions>@[Drupal](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized infrastructure management flaw. Remote unauthenticated threat actors exploit unsafe object deserialization routines within central configuration management servers to execute code with root privileges.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized web application content management system flaw. Unauthenticated remote threat actors exploit installer route handling logic to hijack web application administrator accounts.
 
-The emergency security directive addresses Puppet Enterprise and Puppet Server vulnerability CVE-2026-115731 carrying a CVSS score of 9.8. Remote unauthenticated threat actors send serialized Java payloads over HTTPS API endpoints to trigger arbitrary code execution on Puppet primary servers. Successful exploitation grants threat actors administrative domain control, allowing unauthorized code execution across all managed target infrastructure agents. CISA mandated a December 18 compliance deadline for Federal Civilian Executive Branch agencies to deploy updated Puppet Enterprise maintenance builds.
+The emergency security directive addresses Drupal Core vulnerability CVE-2026-136716 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit crafted HTTP requests to installer endpoints left in unusual or incomplete installation states on active production servers. Successful exploitation bypasses authentication checks, grants full administrative control over the target website, and permits remote shell script execution under the web server daemon context. CISA set a mandatory compliance deadline for Federal Civilian Executive Branch agencies to secure installer routes and deploy security updates.
 
-Subverting central configuration management infrastructure undermines entire corporate network environments. Because Puppet primary servers orchestrate system configurations, deploy software updates, and maintain administrative credentials across server fleets, an unauthenticated server compromise allows threat actors to push malicious code and backdoors fleet-wide.
+Subverting central content management frameworks compromises enterprise digital presence, database confidentiality, and backend network isolation. Because Drupal hosts enterprise web portals and cloud services, an unauthenticated administrator account takeover allows threat actors to manipulate website content, exfiltrate backend database credentials, and pivot laterally into corporate internal subnets.
 
-- Upgrade Puppet Enterprise servers immediately to maintenance release versions 2026.4.1 or later.
-- Restrict network connectivity to Puppet primary server HTTPS ports, limiting ingress access to authorized agent subnets.
-- Audit Puppet compilation logs and agent run histories for unauthorized catalog changes or unverified node configurations.
-- Rotate all secrets, SSH keys, and API tokens managed within Puppet Hiera configuration datastores.
+- Upgrade Drupal Core installations immediately to patched maintenance releases.
+- Ensure production web server installations are fully finalized and restrict public network access to installer PHP endpoints.
+- Inspect web server access logs for anomalous HTTP POST requests targeting installer routes or unverified administrative account creations.
+- Enforce Web Application Firewall WAF rules to block unauthorized installation queries and inspect incoming URI parameters.
 
-Infrastructure automation security demands immediate patch deployment and strict network access controls to ensure central configuration management systems remain protected against deserialization exploits. #CodeDefence #Puppet #PuppetEnterprise #CVE2026115731 #RCE #Deserialization #DevOps #DevSecOps #CISA #KEV #AppSec #PatchManagement
+Web infrastructure defense demands immediate software update deployment and strict installer endpoint isolation to ensure public web servers remain protected against unauthenticated installation access bypass exploits. #CodeDefence #Drupal #CVE2026136716 #AccessBypass #ZeroDay #CISA #KEV #WebSecurity #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets NGINX2Root core worker process privilege escalation flaw CVE-2026-134902</title>
-  <link>https://codedefence.in/blog/2026/11/28/active-zero-day-exploitation-targets-nginx2root-core-worker-cve-2026-134902</link>
-  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/28/active-zero-day-exploitation-targets-nginx2root-core-worker-cve-2026-134902</guid>
+  <title>Critical Cacti monitoring platform RCE zero day vulnerability CVE-2026-139100 patched following public exploit release</title>
+  <link>https://codedefence.in/blog/2026/11/29/critical-cacti-monitoring-platform-rce-zero-day-cve-2026-139100-patched</link>
+  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/29/critical-cacti-monitoring-platform-rce-zero-day-cve-2026-139100-patched</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-134902</cd:cve>
-  <cd:mentions>@[F5](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-139100</cd:cve>
+  <cd:mentions>@[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Web infrastructure security advisories published today warn of active wild attacks targeting high-performance web servers and reverse proxy gateways. Threat actors possessing unprivileged worker process access exploit shared memory allocation bugs to escalate privileges to root.
+Network performance monitoring security advisories published today report emergency security updates merged into open-source monitoring code bases following public proof-of-concept release. Threat actors exploit unvalidated input fields in guest session handlers to execute arbitrary commands across network monitoring servers.
 
-The emergency security bulletin covers NGINX Open Source and NGINX Plus vulnerability CVE-2026-134902, codenamed NGINX2Root, carrying a CVSS score of 9.9. Threat actors operating inside unprivileged web worker processes transmit malformed IPC messages to the master process shared memory region, triggering heap buffer corruption and executing arbitrary commands with root host rights. Threat research writeups confirm nation-state threat groups actively weaponize the zero-day to escape web application sandboxes and install persistent kernel rootkits across cloud web node arrays. F5 distributed emergency patch releases to mitigate active exploit attempts.
+The security alert covers Cacti network monitoring platform vulnerability CVE-2026-139100 carrying a CVSS score of 9.8. Remote threat actors abuse enabled guest accounts to pass unvalidated graph display settings and non-numeric poller parameters, triggering command injection subroutines inside background poller scripts. Exploitation allows unauthenticated remote adversaries to execute OS commands under the web server user context and gain full control over network monitoring hosts. Maintainers merged security fixes into the Cacti 1.2.31 maintenance branch to prevent unvalidated graph profile modifications.
 
-Subverting central reverse proxy web servers compromises SSL TLS session termination and web application security. Because NGINX handles traffic routing, load balancing, and SSL termination across public enterprise endpoints, a local root privilege escalation allows threat actors to inspect encrypted user sessions, steal private certificates, and compromise underlying host OS kernels.
+Subverting central network monitoring servers compromises overall infrastructure visibility and network operations security. Because Cacti polls network routers, switches, and server telemetry using SNMP credentials, a host compromise allows threat actors to intercept network topology data, harvest SNMP community strings, and pivot across management VLANs.
 
-- Apply official F5 NGINX out-of-band security updates immediately across all public web servers and reverse proxy clusters.
-- Restrict master process socket file access permissions, ensuring worker process privileges remain strictly isolated.
-- Inspect system audit logs and kernel event streams for unexpected privilege elevation calls originating from worker process IDs.
-- Rotate private SSL TLS keys and administrative session credentials across all affected web server environments.
+- Apply official maintenance updates or manually merge security patches across Cacti 1.2.31 monitoring server deployments.
+- Deactivate default guest account access and restrict web interface visibility to trusted internal administrative subnets.
+- Inspect Cacti poller execution logs for non-numeric input errors or anomalous background command invocations.
+- Rotate network SNMP community strings and administrative user credentials across managed network monitoring nodes.
 
-Reverse proxy web server security demands immediate patch application and strict process privilege boundaries to ensure core web gateways remain protected against privilege escalation exploits. #CodeDefence #NGINX #NGINX2Root #F5 #ZeroDay #PrivilegeEscalation #Rootkit #WebSecurity #CloudSecurity #AppSec #PatchManagement #CISA
+Network monitoring infrastructure defense requires rapid patch application and strict guest access controls to ensure operational monitoring platforms remain insulated from unauthenticated command injection exploits. #CodeDefence #Cacti #CVE2026139100 #ZeroDay #RCE #CommandInjection #NetworkSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Critical Fortinet FortiOS and FortiProxy SAML authentication bypass vulnerability CVE-2026-119800 exploited in wild</title>
-  <link>https://codedefence.in/blog/2026/11/28/critical-fortinet-fortios-saml-auth-bypass-cve-2026-119800-exploited</link>
-  <pubDate>Sat, 28 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/28/critical-fortinet-fortios-saml-auth-bypass-cve-2026-119800-exploited</guid>
+  <title>Active zero day exploitation targets Barracuda ESG root command execution flaw CVE-2026-111560</title>
+  <link>https://codedefence.in/blog/2026/11/29/active-zero-day-exploitation-targets-barracuda-esg-root-command-execution-cve-2026-111560</link>
+  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/29/active-zero-day-exploitation-targets-barracuda-esg-root-command-execution-cve-2026-111560</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-119800</cd:cve>
-  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-111560</cd:cve>
+  <cd:mentions>@[Barracuda Networks](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Perimeter security alerts published today detail active wild exploitation targeting enterprise firewall controllers and secure web gateways. Remote unauthenticated threat actors exploit logic flaws in SAML single sign-on assertion parsing to establish administrative firewall sessions.
+Perimeter email security writeups published today warn of active wild attacks targeting secure email gateway appliances and enterprise load balancers. Remote threat actors exploit un-sanitized input fields within timezone configuration handlers to achieve root remote code execution.
 
-The security advisory addresses Fortinet FortiOS and FortiProxy vulnerability CVE-2026-119800 carrying a CVSS score of 9.8. Unauthenticated remote adversaries send crafted SAML authentication responses containing forged XML signatures to bypass single sign-on authentication handlers. Exploitation grants unauthenticated threat actors administrative access to FortiGate web management interfaces and SSL VPN portals without valid credentials. Automated scanning botnets are actively weaponizing exposed management ports globally. Fortinet issued emergency software updates across FortiOS 7.4, 7.2, and 7.0 release trains.
+The threat warning details Barracuda Email Security Gateway ESG vulnerability CVE-2026-111560 carrying a CVSS score of 8.6, affecting ESG versions 9.4.0.27 and earlier, as well as shared code bases across Web Application Firewalls WAF and Load Balancers ADC. Threat actors gaining administrative web portal access or chaining initial authentication bypasses inject special command characters into timezone setting fields, triggering underlying OS command execution with root privileges. Threat research confirms nation-state threat groups actively weaponize the flaw to install persistent web shells and monitor corporate mail transit.
 
-Subverting perimeter firewall controllers and secure web gateways destroys network microsegmentation and remote access controls. Because FortiOS firewalls enforce identity-based access rules and route corporate traffic, an unauthenticated SAML authentication bypass permits threat actors to hijack user sessions, inspect encrypted network traffic, and move laterally across internal production networks.
+Subverting edge email security gateways undermines perimeter security boundaries and corporate email privacy. Because Barracuda ESG appliances process incoming mail streams and manage domain routing, an unauthenticated root compromise allows threat actors to inspect confidential corporate communications, steal internal credentials, and pivot into internal subnets.
 
-- Upgrade FortiOS and FortiProxy software installations immediately across physical firewalls and virtual appliances to patched maintenance releases.
-- Restrict public internet access to administrative web management interfaces, routing management portals behind out-of-band VLANs.
-- Audit SAML identity provider configuration logs for anomalous single sign-on authentication assertions originating from untrusted IP ranges.
-- Invalidate active SSL VPN and administrative user session tokens and execute mandatory credential resets across managed firewall accounts.
+- Apply official Barracuda security update build 9.4.0.030 immediately across all deployed Email Security Gateway appliances.
+- Restrict public internet exposure of administrative web management portals, placing management interfaces behind isolated out-of-band VLANs.
+- Inspect ESG appliance file systems and system logs for unverified web shell creation or unexpected outbound connections.
+- Invalidate active administrative session tokens and execute mandatory credential resets across email security accounts.
 
-Perimeter firewall controller security requires immediate software update deployment and strict identity assertion auditing to ensure edge gateways remain insulated from unauthenticated authentication bypass exploits. #CodeDefence #Fortinet #FortiOS #FortiProxy #SAML #AuthBypass #SSLVPN #PerimeterSecurity #AppSec #PatchManagement #CISA
+Secure email gateway defense demands immediate software build updates and strict administrative interface isolation to ensure messaging infrastructure remains protected against root command execution exploits. #CodeDefence #Barracuda #ESG #ZeroDay #RCE #CommandInjection #EmailSecurity #PerimeterSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
