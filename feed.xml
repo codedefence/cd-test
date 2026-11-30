@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Sun, 29 November 2026</title>
+  <title>Code Defence Intelligence Brief — Mon, 30 November 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Sun, 29 November 2026.</description>
+  <description>Daily cybersecurity intelligence for Mon, 30 November 2026.</description>
   <language>en-us</language>
-  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Sun, 29 November 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Mon, 30 November 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds Drupal Core installer access bypass vulnerability CVE-2026-136716 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/11/29/cisa-adds-drupal-core-installer-access-bypass-cve-2026-136716-to-kev</link>
-  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/29/cisa-adds-drupal-core-installer-access-bypass-cve-2026-136716-to-kev</guid>
+  <title>CISA adds Mitel MiCollab OS command injection vulnerability CVE-2026-133323 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/11/30/cisa-adds-mitel-micollab-command-injection-cve-2026-133323-to-kev</link>
+  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/30/cisa-adds-mitel-micollab-command-injection-cve-2026-133323-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-136716</cd:cve>
-  <cd:mentions>@[Drupal](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-133323</cd:cve>
+  <cd:mentions>@[Mitel](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized web application content management system flaw. Unauthenticated remote threat actors exploit installer route handling logic to hijack web application administrator accounts.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized enterprise collaboration platform flaw. Remote unauthenticated threat actors exploit input validation errors within web management subroutines to achieve arbitrary OS command execution on communications infrastructure servers.
 
-The emergency security directive addresses Drupal Core vulnerability CVE-2026-136716 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit crafted HTTP requests to installer endpoints left in unusual or incomplete installation states on active production servers. Successful exploitation bypasses authentication checks, grants full administrative control over the target website, and permits remote shell script execution under the web server daemon context. CISA set a mandatory compliance deadline for Federal Civilian Executive Branch agencies to secure installer routes and deploy security updates.
+The emergency security directive addresses Mitel MiCollab enterprise server vulnerability CVE-2026-133323 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit malformed HTTP requests containing shell command injection characters to exposed web endpoints. Successful exploitation permits threat actors to execute arbitrary commands with root administrative privileges, deploy persistent web shells, and intercept voice and messaging data across corporate unified communications networks. CISA mandated an immediate compliance deadline for Federal Civilian Executive Branch agencies to deploy updated MiCollab maintenance releases.
 
-Subverting central content management frameworks compromises enterprise digital presence, database confidentiality, and backend network isolation. Because Drupal hosts enterprise web portals and cloud services, an unauthenticated administrator account takeover allows threat actors to manipulate website content, exfiltrate backend database credentials, and pivot laterally into corporate internal subnets.
+Subverting central enterprise collaboration platforms compromises corporate communications, internal session integrity, and perimeter network isolation. Because Mitel MiCollab integrates corporate directory services, SIP trunking, and web conferencing portals, an unauthenticated root compromise allows threat actors to eavesdrop on sensitive communications, harvest directory credentials, and pivot laterally into internal subnets.
 
-- Upgrade Drupal Core installations immediately to patched maintenance releases.
-- Ensure production web server installations are fully finalized and restrict public network access to installer PHP endpoints.
-- Inspect web server access logs for anomalous HTTP POST requests targeting installer routes or unverified administrative account creations.
-- Enforce Web Application Firewall WAF rules to block unauthorized installation queries and inspect incoming URI parameters.
+- Upgrade Mitel MiCollab servers immediately to emergency security release builds.
+- Restrict public internet visibility of MiCollab administrative portals, routing management access behind out-of-band VLANs.
+- Inspect system access logs and process trees for anomalous command execution invocations originating from web daemon processes.
+- Force mandatory session logouts and execute credential resets across administrative collaboration accounts.
 
-Web infrastructure defense demands immediate software update deployment and strict installer endpoint isolation to ensure public web servers remain protected against unauthenticated installation access bypass exploits. #CodeDefence #Drupal #CVE2026136716 #AccessBypass #ZeroDay #CISA #KEV #WebSecurity #AppSec #PatchManagement
+Enterprise communications defense demands rapid patch execution and strict network access scoping to ensure unified collaboration platforms remain protected against unauthenticated command injection exploits. #CodeDefence #Mitel #MiCollab #CVE2026133323 #CommandInjection #RCE #CISA #KEV #VoIP #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Critical Cacti monitoring platform RCE zero day vulnerability CVE-2026-139100 patched following public exploit release</title>
-  <link>https://codedefence.in/blog/2026/11/29/critical-cacti-monitoring-platform-rce-zero-day-cve-2026-139100-patched</link>
-  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/29/critical-cacti-monitoring-platform-rce-zero-day-cve-2026-139100-patched</guid>
+  <title>Critical RabbitMQ OAuth2 authentication bypass vulnerability CVE-2026-124286 permits unauthenticated admin access</title>
+  <link>https://codedefence.in/blog/2026/11/30/critical-rabbitmq-oauth2-authentication-bypass-cve-2026-124286</link>
+  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/30/critical-rabbitmq-oauth2-authentication-bypass-cve-2026-124286</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-139100</cd:cve>
-  <cd:mentions>@[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-124286</cd:cve>
+  <cd:mentions>@[VMware](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Network performance monitoring security advisories published today report emergency security updates merged into open-source monitoring code bases following public proof-of-concept release. Threat actors exploit unvalidated input fields in guest session handlers to execute arbitrary commands across network monitoring servers.
+Enterprise messaging infrastructure advisories published today warn of critical vulnerabilities within open-source message broker authentication modules. Remote threat actors exploit logic flaws in Erlang OTP token validation routines to bypass single sign-on access controls and obtain administrative control over message queues.
 
-The security alert covers Cacti network monitoring platform vulnerability CVE-2026-139100 carrying a CVSS score of 9.8. Remote threat actors abuse enabled guest accounts to pass unvalidated graph display settings and non-numeric poller parameters, triggering command injection subroutines inside background poller scripts. Exploitation allows unauthenticated remote adversaries to execute OS commands under the web server user context and gain full control over network monitoring hosts. Maintainers merged security fixes into the Cacti 1.2.31 maintenance branch to prevent unvalidated graph profile modifications.
+The security advisory details RabbitMQ server vulnerability CVE-2026-124286 carrying a CVSS score of 9.0. Remote adversaries send malformed OAuth2 JWT assertion tokens to RabbitMQ management ports, abusing improper regex validation checks in the underlying Erlang OTP SSL verification module. Exploitation allows unauthenticated threat actors to bypass OAuth2 scope verification, access administrative web management portals, and tamper with active messaging queues without valid user credentials. VMware released emergency updates across supported RabbitMQ release branches.
 
-Subverting central network monitoring servers compromises overall infrastructure visibility and network operations security. Because Cacti polls network routers, switches, and server telemetry using SNMP credentials, a host compromise allows threat actors to intercept network topology data, harvest SNMP community strings, and pivot across management VLANs.
+Subverting central message broker infrastructure compromises microservice architecture stability, payload confidentiality, and backend data processing. Because RabbitMQ routes transactional data, API events, and internal secrets across cloud applications, an unauthenticated administrative authentication bypass permits threat actors to inspect sensitive message payloads, alter queued commands, and disrupt backend operations.
 
-- Apply official maintenance updates or manually merge security patches across Cacti 1.2.31 monitoring server deployments.
-- Deactivate default guest account access and restrict web interface visibility to trusted internal administrative subnets.
-- Inspect Cacti poller execution logs for non-numeric input errors or anomalous background command invocations.
-- Rotate network SNMP community strings and administrative user credentials across managed network monitoring nodes.
+- Upgrade RabbitMQ server installations to patched release versions 29.0.3, 28.5.0.9, or 11.7.3.
+- Audit OAuth2 identity provider integration settings and verify JWT token signing key configurations.
+- Restrict public network connectivity to RabbitMQ management ports TCP 15672 and AMQP ports TCP 5672.
+- Inspect message queue access logs for anomalous administrative logins or unauthorized queue deletion events.
 
-Network monitoring infrastructure defense requires rapid patch application and strict guest access controls to ensure operational monitoring platforms remain insulated from unauthenticated command injection exploits. #CodeDefence #Cacti #CVE2026139100 #ZeroDay #RCE #CommandInjection #NetworkSecurity #AppSec #PatchManagement #CISA
+Message broker infrastructure defense requires immediate software update deployment and strict identity assertion verification to ensure cloud messaging queues remain protected against unauthenticated authentication bypass exploits. #CodeDefence #RabbitMQ #VMware #CVE2026124286 #OAuth2 #AuthBypass #CloudSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets Barracuda ESG root command execution flaw CVE-2026-111560</title>
-  <link>https://codedefence.in/blog/2026/11/29/active-zero-day-exploitation-targets-barracuda-esg-root-command-execution-cve-2026-111560</link>
-  <pubDate>Sun, 29 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/29/active-zero-day-exploitation-targets-barracuda-esg-root-command-execution-cve-2026-111560</guid>
-  <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-111560</cd:cve>
-  <cd:mentions>@[Barracuda Networks](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <title>Poisoned NuGet packages and fake recruitment campaigns target .NET developers in active supply chain attacks</title>
+  <link>https://codedefence.in/blog/2026/11/30/poisoned-nuget-packages-and-fake-recruitment-target-dotnet-developers</link>
+  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/30/poisoned-nuget-packages-and-fake-recruitment-target-dotnet-developers</guid>
+  <cd:severity>HIGH</cd:severity>
+  <cd:cve>CVE-2026-140021</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[GitHub](urn:li:organization:15161044)</cd:mentions>
   <description><![CDATA[
-Perimeter email security writeups published today warn of active wild attacks targeting secure email gateway appliances and enterprise load balancers. Remote threat actors exploit un-sanitized input fields within timezone configuration handlers to achieve root remote code execution.
+Cyber threat intelligence reports published today warn of a sophisticated supply chain campaign targeting software engineering teams. Threat actors leverage fake recruitment coding assessments and weaponized dependency packages to distribute remote access trojans and steal developer credentials.
 
-The threat warning details Barracuda Email Security Gateway ESG vulnerability CVE-2026-111560 carrying a CVSS score of 8.6, affecting ESG versions 9.4.0.27 and earlier, as well as shared code bases across Web Application Firewalls WAF and Load Balancers ADC. Threat actors gaining administrative web portal access or chaining initial authentication bypasses inject special command characters into timezone setting fields, triggering underlying OS command execution with root privileges. Threat research confirms nation-state threat groups actively weaponize the flaw to install persistent web shells and monitor corporate mail transit.
+The supply chain report details a coordinated campaign tracked under reference CVE-2026-140021, where threat actors distribute malicious NuGet packages embedded within developer technical screening projects hosted on public code repositories. When developers compile and execute the test assignments, hidden post-build scripts run background commands to download and install a Python-based remote access malware payload. The malware harvests browser credentials, extracts local SSH keys, and establishes persistent backdoors on developer workstations. Security teams have notified repository managers to remove malicious packages.
 
-Subverting edge email security gateways undermines perimeter security boundaries and corporate email privacy. Because Barracuda ESG appliances process incoming mail streams and manage domain routing, an unauthenticated root compromise allows threat actors to inspect confidential corporate communications, steal internal credentials, and pivot into internal subnets.
+Subverting developer workstations introduces severe software supply chain risks across corporate software build environments. When threat actors compromise software engineer machines, exposed API keys, cloud access tokens, and code signing certificates allow adversaries to tamper with internal source repositories and inject backdoors into production release pipelines.
 
-- Apply official Barracuda security update build 9.4.0.030 immediately across all deployed Email Security Gateway appliances.
-- Restrict public internet exposure of administrative web management portals, placing management interfaces behind isolated out-of-band VLANs.
-- Inspect ESG appliance file systems and system logs for unverified web shell creation or unexpected outbound connections.
-- Invalidate active administrative session tokens and execute mandatory credential resets across email security accounts.
+- Enforce strict dependency scanning and package signing verification across all internal .NET software build pipelines.
+- Educate software engineering staff to execute unverified candidate test projects within isolated virtual machine sandboxes.
+- Audit developer workstations for unverified Python process executions, unexpected outbound network connections, or modified startup scripts.
+- Rotate exposed developer credentials, SSH keys, and cloud API tokens connected to workstations involved in coding assessments.
 
-Secure email gateway defense demands immediate software build updates and strict administrative interface isolation to ensure messaging infrastructure remains protected against root command execution exploits. #CodeDefence #Barracuda #ESG #ZeroDay #RCE #CommandInjection #EmailSecurity #PerimeterSecurity #AppSec #PatchManagement #CISA
+Developer environment defense demands rigorous software supply chain controls and workstation isolation to ensure core software engineering pipelines remain insulated from malicious dependency injection attacks. #CodeDefence #NuGet #DevSecOps #SupplyChain #DotNet #Infostealer #RAT #AppSec #PatchManagement #CredentialTheft
   ]]></description>
 </item>
 
