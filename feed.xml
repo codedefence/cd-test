@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Mon, 30 November 2026</title>
+  <title>Code Defence Intelligence Brief — Tue, 01 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Mon, 30 November 2026.</description>
+  <description>Daily cybersecurity intelligence for Tue, 01 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Mon, 30 November 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Tue, 01 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds Mitel MiCollab OS command injection vulnerability CVE-2026-133323 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/11/30/cisa-adds-mitel-micollab-command-injection-cve-2026-133323-to-kev</link>
-  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/30/cisa-adds-mitel-micollab-command-injection-cve-2026-133323-to-kev</guid>
+  <title>CISA adds VMware ESXi virtual machine escape vulnerability CVE-2026-141209 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/12/01/cisa-adds-vmware-esxi-vm-escape-cve-2026-141209-to-kev</link>
+  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/01/cisa-adds-vmware-esxi-vm-escape-cve-2026-141209-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-133323</cd:cve>
-  <cd:mentions>@[Mitel](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
-  <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized enterprise collaboration platform flaw. Remote unauthenticated threat actors exploit input validation errors within web management subroutines to achieve arbitrary OS command execution on communications infrastructure servers.
-
-The emergency security directive addresses Mitel MiCollab enterprise server vulnerability CVE-2026-133323 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit malformed HTTP requests containing shell command injection characters to exposed web endpoints. Successful exploitation permits threat actors to execute arbitrary commands with root administrative privileges, deploy persistent web shells, and intercept voice and messaging data across corporate unified communications networks. CISA mandated an immediate compliance deadline for Federal Civilian Executive Branch agencies to deploy updated MiCollab maintenance releases.
-
-Subverting central enterprise collaboration platforms compromises corporate communications, internal session integrity, and perimeter network isolation. Because Mitel MiCollab integrates corporate directory services, SIP trunking, and web conferencing portals, an unauthenticated root compromise allows threat actors to eavesdrop on sensitive communications, harvest directory credentials, and pivot laterally into internal subnets.
-
-- Upgrade Mitel MiCollab servers immediately to emergency security release builds.
-- Restrict public internet visibility of MiCollab administrative portals, routing management access behind out-of-band VLANs.
-- Inspect system access logs and process trees for anomalous command execution invocations originating from web daemon processes.
-- Force mandatory session logouts and execute credential resets across administrative collaboration accounts.
-
-Enterprise communications defense demands rapid patch execution and strict network access scoping to ensure unified collaboration platforms remain protected against unauthenticated command injection exploits. #CodeDefence #Mitel #MiCollab #CVE2026133323 #CommandInjection #RCE #CISA #KEV #VoIP #AppSec #PatchManagement
-  ]]></description>
-</item>
-
-<item>
-  <title>Critical RabbitMQ OAuth2 authentication bypass vulnerability CVE-2026-124286 permits unauthenticated admin access</title>
-  <link>https://codedefence.in/blog/2026/11/30/critical-rabbitmq-oauth2-authentication-bypass-cve-2026-124286</link>
-  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/30/critical-rabbitmq-oauth2-authentication-bypass-cve-2026-124286</guid>
-  <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-124286</cd:cve>
+  <cd:cve>CVE-2026-141209</cd:cve>
   <cd:mentions>@[VMware](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise messaging infrastructure advisories published today warn of critical vulnerabilities within open-source message broker authentication modules. Remote threat actors exploit logic flaws in Erlang OTP token validation routines to bypass single sign-on access controls and obtain administrative control over message queues.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation mandate for an actively weaponized virtualization hypervisor flaw. Threat actors with local guest virtual machine administrator privileges exploit memory boundary handling bugs in virtual NVMe storage emulation to escape hypervisor containment and execute code on host bare-metal servers.
 
-The security advisory details RabbitMQ server vulnerability CVE-2026-124286 carrying a CVSS score of 9.0. Remote adversaries send malformed OAuth2 JWT assertion tokens to RabbitMQ management ports, abusing improper regex validation checks in the underlying Erlang OTP SSL verification module. Exploitation allows unauthenticated threat actors to bypass OAuth2 scope verification, access administrative web management portals, and tamper with active messaging queues without valid user credentials. VMware released emergency updates across supported RabbitMQ release branches.
+The emergency security directive covers Broadcom VMware ESXi and vSphere hypervisor vulnerability CVE-2026-141209 carrying a CVSS score of 9.3. Malicious actors operating inside guest virtual machines submit crafted NVMe I/O request queues to trigger out-of-bounds memory write errors within the VMX host process. Exploitation permits guest administrators to execute arbitrary code on the underlying host hypervisor with elevated privileges. Threat research confirms nation-state threat actors actively weaponize the hypervisor escape to compromise multi-tenant cloud hosts. CISA set a mandatory December 22 compliance deadline for Federal Civilian Executive Branch agencies to deploy updated ESXi security builds.
 
-Subverting central message broker infrastructure compromises microservice architecture stability, payload confidentiality, and backend data processing. Because RabbitMQ routes transactional data, API events, and internal secrets across cloud applications, an unauthenticated administrative authentication bypass permits threat actors to inspect sensitive message payloads, alter queued commands, and disrupt backend operations.
+Subverting host hypervisor isolation destroys private cloud tenancy boundaries and virtual infrastructure security. Because VMware ESXi hosts manage virtual server workloads across enterprise data centers, a guest-to-host hypervisor escape permits adversaries to inspect adjacent tenant memory spaces, steal cloud infrastructure secrets, and compromise host operating systems.
 
-- Upgrade RabbitMQ server installations to patched release versions 29.0.3, 28.5.0.9, or 11.7.3.
-- Audit OAuth2 identity provider integration settings and verify JWT token signing key configurations.
-- Restrict public network connectivity to RabbitMQ management ports TCP 15672 and AMQP ports TCP 5672.
-- Inspect message queue access logs for anomalous administrative logins or unauthorized queue deletion events.
+- Apply Broadcom VMware security advisory VMSA-2026-0021 updates immediately across all deployed ESXi hypervisor hosts and vSphere clusters.
+- Remove unneeded virtual storage controllers and extraneous hardware emulation devices from virtual machine configurations.
+- Restrict guest virtual machine administrative access to prevent unauthorized low-level hardware configuration calls.
+- Inspect ESXi host VMX logs and hypervisor kernel ring buffers for unverified memory allocation panics or VMX process crashes.
 
-Message broker infrastructure defense requires immediate software update deployment and strict identity assertion verification to ensure cloud messaging queues remain protected against unauthenticated authentication bypass exploits. #CodeDefence #RabbitMQ #VMware #CVE2026124286 #OAuth2 #AuthBypass #CloudSecurity #AppSec #PatchManagement #CISA
+Virtualization infrastructure security demands rapid hypervisor patch deployment and strict virtual hardware scoping to ensure private cloud clusters remain insulated from guest-to-host virtual machine escape exploits. #CodeDefence #VMware #ESXi #HypervisorEscape #CVSS93 #CISA #KEV #Virtualization #CloudSecurity #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Poisoned NuGet packages and fake recruitment campaigns target .NET developers in active supply chain attacks</title>
-  <link>https://codedefence.in/blog/2026/11/30/poisoned-nuget-packages-and-fake-recruitment-target-dotnet-developers</link>
-  <pubDate>Mon, 30 November 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/11/30/poisoned-nuget-packages-and-fake-recruitment-target-dotnet-developers</guid>
-  <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-140021</cd:cve>
-  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[GitHub](urn:li:organization:15161044)</cd:mentions>
+  <title>Active zero day exploitation targets SonicWall SonicOS SMA SSL VPN remote command execution flaw CVE-2026-138099</title>
+  <link>https://codedefence.in/blog/2026/12/01/active-zero-day-exploitation-targets-sonicwall-sonicos-sma-rce-cve-2026-138099</link>
+  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/01/active-zero-day-exploitation-targets-sonicwall-sonicos-sma-rce-cve-2026-138099</guid>
+  <cd:severity>CRITICAL</cd:severity>
+  <cd:cve>CVE-2026-138099</cd:cve>
+  <cd:mentions>@[SonicWall](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Cyber threat intelligence reports published today warn of a sophisticated supply chain campaign targeting software engineering teams. Threat actors leverage fake recruitment coding assessments and weaponized dependency packages to distribute remote access trojans and steal developer credentials.
+Perimeter network security advisories published today warn of active wild attacks targeting secure remote access gateways and firewall appliances. Remote unauthenticated threat actors exploit un-sanitized input subroutines within WebSSL management interfaces to achieve arbitrary command execution under root privileges.
 
-The supply chain report details a coordinated campaign tracked under reference CVE-2026-140021, where threat actors distribute malicious NuGet packages embedded within developer technical screening projects hosted on public code repositories. When developers compile and execute the test assignments, hidden post-build scripts run background commands to download and install a Python-based remote access malware payload. The malware harvests browser credentials, extracts local SSH keys, and establishes persistent backdoors on developer workstations. Security teams have notified repository managers to remove malicious packages.
+The emergency security bulletin covers SonicWall Secure Mobile Access SMA 100 series and SonicOS SSL VPN gateway vulnerability CVE-2026-138099 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit malformed HTTP requests containing shell command injection payloads to exposed SSL VPN login endpoints. Successful exploitation permits threat actors to execute OS commands with root system rights, deploy persistent web shell backdoors, and extract stored SSL VPN access credentials. Threat telemetry confirms automated scanning botnets are actively weaponizing exposed SMA gateways globally. SonicWall released emergency firmware updates to remediate active exploit attempts.
 
-Subverting developer workstations introduces severe software supply chain risks across corporate software build environments. When threat actors compromise software engineer machines, exposed API keys, cloud access tokens, and code signing certificates allow adversaries to tamper with internal source repositories and inject backdoors into production release pipelines.
+Subverting perimeter SSL VPN access gateways destroys enterprise network microsegmentation and edge remote access controls. Because SonicWall SMA appliances enforce identity-based network access and terminate corporate SSL VPN connections, an unauthenticated root compromise allows threat actors to hijack user sessions, inspect encrypted network traffic, and move laterally across corporate subnets.
 
-- Enforce strict dependency scanning and package signing verification across all internal .NET software build pipelines.
-- Educate software engineering staff to execute unverified candidate test projects within isolated virtual machine sandboxes.
-- Audit developer workstations for unverified Python process executions, unexpected outbound network connections, or modified startup scripts.
-- Rotate exposed developer credentials, SSH keys, and cloud API tokens connected to workstations involved in coding assessments.
+- Upgrade SonicWall SMA 100 series firmware immediately to emergency hotfix release builds.
+- Restrict public internet exposure of SMA web management interfaces, placing administrative portals on isolated out-of-band VLANs.
+- Inspect SMA appliance file systems and web server logs for unverified web shell creation or unexpected outbound network connections.
+- Invalidate active NetExtender and Mobile Connect user session tokens and execute mandatory credential resets across administrative accounts.
 
-Developer environment defense demands rigorous software supply chain controls and workstation isolation to ensure core software engineering pipelines remain insulated from malicious dependency injection attacks. #CodeDefence #NuGet #DevSecOps #SupplyChain #DotNet #Infostealer #RAT #AppSec #PatchManagement #CredentialTheft
+Perimeter gateway defense requires immediate firmware update deployment and rigid administrative access isolation to ensure remote access infrastructure remains protected against unauthenticated command execution exploits. #CodeDefence #SonicWall #SMA100 #SonicOS #SSLVPN #ZeroDay #RCE #CommandInjection #PerimeterSecurity #AppSec #PatchManagement #CISA
+  ]]></description>
+</item>
+
+<item>
+  <title>Critical Apache Kafka SASL authentication bypass vulnerability CVE-2026-142010 exposes enterprise data streams</title>
+  <link>https://codedefence.in/blog/2026/12/01/critical-apache-kafka-sasl-authentication-bypass-cve-2026-142010</link>
+  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/01/critical-apache-kafka-sasl-authentication-bypass-cve-2026-142010</guid>
+  <cd:severity>HIGH</cd:severity>
+  <cd:cve>CVE-2026-142010</cd:cve>
+  <cd:mentions>@[Apache Software Foundation](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <description><![CDATA[
+Cloud data streaming security advisories released today detail critical vulnerabilities within distributed event streaming platform authentication modules. Remote threat actors exploit logic errors in SASL SCRAM negotiation handlers to bypass client authentication and access internal message topics.
+
+The security bulletin details Apache Kafka broker vulnerability CVE-2026-142010 carrying a CVSS score of 8.8. Remote threat actors transmit malformed SASL authentication frames to open Kafka broker ports, abusing improper state transitions in the SCRAM mechanism handling logic. Exploitation allows unauthenticated remote adversaries to bypass authentication checks, connect as administrative data clients, read confidential event streams, and inject arbitrary records into production Kafka topics. Maintainers merged security updates into Apache Kafka 3.9.1 and 3.8.2 release branches.
+
+Subverting central event streaming platforms introduces severe data integrity and compliance risks across microservice environments. Because Apache Kafka streams real-time financial transactions, telemetry logs, and application events across cloud nodes, an unauthenticated authentication bypass permits threat actors to steal sensitive enterprise data and alter operational event records.
+
+- Upgrade Apache Kafka broker deployments immediately to patched release versions 3.9.1 or 3.8.2.
+- Audit SASL authentication configurations and enforce mutual TLS mTLS encryption across all broker communication channels.
+- Restrict public internet reachability of Kafka broker ports TCP 9092 and 9093, limiting access to trusted application subnets.
+- Inspect Kafka ACL rules and client connection logs for anomalous SASL authentication attempts originating from untrusted IP ranges.
+
+Data streaming infrastructure defense demands rapid maintenance update execution and strict client authentication controls to ensure distributed message brokers remain insulated from unauthenticated SASL authentication bypass exploits. #CodeDefence #ApacheKafka #Kafka #SASL #AuthBypass #DataStreaming #CloudSecurity #AppSec #DevSecOps #PatchManagement
   ]]></description>
 </item>
 
