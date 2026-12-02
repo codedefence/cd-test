@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Tue, 01 December 2026</title>
+  <title>Code Defence Intelligence Brief — Wed, 02 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Tue, 01 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Wed, 02 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Tue, 01 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Wed, 02 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds VMware ESXi virtual machine escape vulnerability CVE-2026-141209 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/12/01/cisa-adds-vmware-esxi-vm-escape-cve-2026-141209-to-kev</link>
-  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/01/cisa-adds-vmware-esxi-vm-escape-cve-2026-141209-to-kev</guid>
+  <title>CISA adds Palo Alto Networks PAN-OS authentication bypass vulnerability CVE-2026-145001 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/12/02/cisa-adds-palo-alto-pan-os-auth-bypass-cve-2026-145001-to-kev</link>
+  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/02/cisa-adds-palo-alto-pan-os-auth-bypass-cve-2026-145001-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-141209</cd:cve>
-  <cd:mentions>@[VMware](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-145001</cd:cve>
+  <cd:mentions>@[Palo Alto Networks](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation mandate for an actively weaponized virtualization hypervisor flaw. Threat actors with local guest virtual machine administrator privileges exploit memory boundary handling bugs in virtual NVMe storage emulation to escape hypervisor containment and execute code on host bare-metal servers.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively weaponized perimeter firewall vulnerability. Unauthenticated remote threat actors exploit logic flaws within management web interface authentication handlers to gain root administrative session tokens on enterprise firewalls.
 
-The emergency security directive covers Broadcom VMware ESXi and vSphere hypervisor vulnerability CVE-2026-141209 carrying a CVSS score of 9.3. Malicious actors operating inside guest virtual machines submit crafted NVMe I/O request queues to trigger out-of-bounds memory write errors within the VMX host process. Exploitation permits guest administrators to execute arbitrary code on the underlying host hypervisor with elevated privileges. Threat research confirms nation-state threat actors actively weaponize the hypervisor escape to compromise multi-tenant cloud hosts. CISA set a mandatory December 22 compliance deadline for Federal Civilian Executive Branch agencies to deploy updated ESXi security builds.
+The emergency security directive addresses Palo Alto Networks PAN-OS software vulnerability CVE-2026-145001 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit crafted HTTP requests to exposed management web portals to bypass multi-factor authentication controls and create administrative user accounts with full privileges. Threat telemetry confirms automated scanning arrays actively target internet-exposed management ports globally to gain access to corporate network perimeters. CISA set a mandatory compliance deadline of December 23 for Federal Civilian Executive Branch agencies to isolate management portals and deploy maintenance release patches.
 
-Subverting host hypervisor isolation destroys private cloud tenancy boundaries and virtual infrastructure security. Because VMware ESXi hosts manage virtual server workloads across enterprise data centers, a guest-to-host hypervisor escape permits adversaries to inspect adjacent tenant memory spaces, steal cloud infrastructure secrets, and compromise host operating systems.
+Subverting perimeter firewall management interfaces compromises enterprise network microsegmentation, traffic filtering, and remote access boundaries. Because PAN-OS firewalls terminate IPsec site-to-site tunnels and enforce core access control policies, an unauthenticated administrative compromise allows threat actors to disable security rules, intercept internal traffic, and pivot laterally into corporate subnets.
 
-- Apply Broadcom VMware security advisory VMSA-2026-0021 updates immediately across all deployed ESXi hypervisor hosts and vSphere clusters.
-- Remove unneeded virtual storage controllers and extraneous hardware emulation devices from virtual machine configurations.
-- Restrict guest virtual machine administrative access to prevent unauthorized low-level hardware configuration calls.
-- Inspect ESXi host VMX logs and hypervisor kernel ring buffers for unverified memory allocation panics or VMX process crashes.
+- Upgrade PAN-OS firewall software installations immediately across physical and virtual firewalls to emergency maintenance release builds.
+- Restrict public internet connectivity to PAN-OS administrative web management interfaces, placing management ports behind dedicated out-of-band VLANs.
+- Audit PAN-OS administrator account databases and system access logs for anomalous user creations or unexpected authentication events.
+- Invalidate active GlobalProtect user session tokens and execute mandatory password resets across managed administrative accounts.
 
-Virtualization infrastructure security demands rapid hypervisor patch deployment and strict virtual hardware scoping to ensure private cloud clusters remain insulated from guest-to-host virtual machine escape exploits. #CodeDefence #VMware #ESXi #HypervisorEscape #CVSS93 #CISA #KEV #Virtualization #CloudSecurity #AppSec #PatchManagement
+Perimeter firewall security demands rapid maintenance release deployment and strict out-of-band management interface isolation to ensure edge network security appliances remain protected against unauthenticated authentication bypass exploits. #CodeDefence #PaloAltoNetworks #PANOS #AuthBypass #CVE2026145001 #PerimeterSecurity #CISA #KEV #GlobalProtect #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets SonicWall SonicOS SMA SSL VPN remote command execution flaw CVE-2026-138099</title>
-  <link>https://codedefence.in/blog/2026/12/01/active-zero-day-exploitation-targets-sonicwall-sonicos-sma-rce-cve-2026-138099</link>
-  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/01/active-zero-day-exploitation-targets-sonicwall-sonicos-sma-rce-cve-2026-138099</guid>
+  <title>Active zero day exploitation targets Ivanti EPMM and MobileIron Core unauthenticated RCE flaw CVE-2026-143890</title>
+  <link>https://codedefence.in/blog/2026/12/02/active-zero-day-exploitation-targets-ivanti-epmm-rce-cve-2026-143890</link>
+  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/02/active-zero-day-exploitation-targets-ivanti-epmm-rce-cve-2026-143890</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-138099</cd:cve>
-  <cd:mentions>@[SonicWall](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-143890</cd:cve>
+  <cd:mentions>@[Ivanti](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Perimeter network security advisories published today warn of active wild attacks targeting secure remote access gateways and firewall appliances. Remote unauthenticated threat actors exploit un-sanitized input subroutines within WebSSL management interfaces to achieve arbitrary command execution under root privileges.
+Enterprise mobile security advisories published today warn of active wild attacks targeting mobile device management platforms. Remote unauthenticated threat actors exploit deserialization vulnerabilities within device enrollment Web Services endpoints to achieve root remote code execution.
 
-The emergency security bulletin covers SonicWall Secure Mobile Access SMA 100 series and SonicOS SSL VPN gateway vulnerability CVE-2026-138099 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit malformed HTTP requests containing shell command injection payloads to exposed SSL VPN login endpoints. Successful exploitation permits threat actors to execute OS commands with root system rights, deploy persistent web shell backdoors, and extract stored SSL VPN access credentials. Threat telemetry confirms automated scanning botnets are actively weaponizing exposed SMA gateways globally. SonicWall released emergency firmware updates to remediate active exploit attempts.
+The security bulletin covers Ivanti Endpoint Manager Mobile EPMM vulnerability CVE-2026-143890 carrying a CVSS score of 9.8. Unauthenticated remote threat actors transmit serialized Java objects to exposed enrollment API paths, triggering arbitrary command execution with root administrative host rights. Threat research writeups confirm nation-state threat groups actively weaponize the zero-day to install persistent web shells, steal mobile enrollment certificates, and extract enterprise directory credentials. Ivanti released emergency RPM security hotfix packages to mitigate ongoing exploit attempts.
 
-Subverting perimeter SSL VPN access gateways destroys enterprise network microsegmentation and edge remote access controls. Because SonicWall SMA appliances enforce identity-based network access and terminate corporate SSL VPN connections, an unauthenticated root compromise allows threat actors to hijack user sessions, inspect encrypted network traffic, and move laterally across corporate subnets.
+Subverting central mobile device management infrastructure undermines enterprise fleet management, device container security, and conditional access policies. Because Ivanti EPMM manages corporate mobile devices, container encryption keys, and internal app deployment, an unauthenticated root compromise permits threat actors to push malicious mobile updates, harvest corporate credentials, and pivot into internal corporate networks.
 
-- Upgrade SonicWall SMA 100 series firmware immediately to emergency hotfix release builds.
-- Restrict public internet exposure of SMA web management interfaces, placing administrative portals on isolated out-of-band VLANs.
-- Inspect SMA appliance file systems and web server logs for unverified web shell creation or unexpected outbound network connections.
-- Invalidate active NetExtender and Mobile Connect user session tokens and execute mandatory credential resets across administrative accounts.
+- Apply official Ivanti RPM hotfix patches immediately across all deployed EPMM server environments.
+- Restrict public internet exposure of EPMM administrative and enrollment web interfaces using strict access proxies.
+- Inspect EPMM server file systems and process trees for unverified web shell creation or unexpected background shell commands.
+- Invalidate active administrative session tokens and execute mandatory credential resets across mobile management user accounts.
 
-Perimeter gateway defense requires immediate firmware update deployment and rigid administrative access isolation to ensure remote access infrastructure remains protected against unauthenticated command execution exploits. #CodeDefence #SonicWall #SMA100 #SonicOS #SSLVPN #ZeroDay #RCE #CommandInjection #PerimeterSecurity #AppSec #PatchManagement #CISA
+Mobile management platform security requires immediate patch execution and strict enrollment endpoint isolation to ensure mobile infrastructure remains protected against unauthenticated deserialization exploits. #CodeDefence #Ivanti #EPMM #MobileIron #ZeroDay #RCE #Deserialization #MobileSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Critical Apache Kafka SASL authentication bypass vulnerability CVE-2026-142010 exposes enterprise data streams</title>
-  <link>https://codedefence.in/blog/2026/12/01/critical-apache-kafka-sasl-authentication-bypass-cve-2026-142010</link>
-  <pubDate>Tue, 01 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/01/critical-apache-kafka-sasl-authentication-bypass-cve-2026-142010</guid>
+  <title>Critical Chrome zero day V8 type confusion flaw CVE-2026-144120 exploited in targeted sandbox escape campaigns</title>
+  <link>https://codedefence.in/blog/2026/12/02/critical-chrome-zero-day-v8-type-confusion-cve-2026-144120-exploited</link>
+  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/02/critical-chrome-zero-day-v8-type-confusion-cve-2026-144120-exploited</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-142010</cd:cve>
-  <cd:mentions>@[Apache Software Foundation](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-144120</cd:cve>
+  <cd:mentions>@[Google](urn:li:organization:1441)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Cloud data streaming security advisories released today detail critical vulnerabilities within distributed event streaming platform authentication modules. Remote threat actors exploit logic errors in SASL SCRAM negotiation handlers to bypass client authentication and access internal message topics.
+Web browser security updates published today confirm emergency out-of-band updates deploying across desktop browser fleets following active wild exploitation. Threat actors exploit memory safety bugs within the open-source V8 JavaScript engine to execute arbitrary code within browser renderer processes.
 
-The security bulletin details Apache Kafka broker vulnerability CVE-2026-142010 carrying a CVSS score of 8.8. Remote threat actors transmit malformed SASL authentication frames to open Kafka broker ports, abusing improper state transitions in the SCRAM mechanism handling logic. Exploitation allows unauthenticated remote adversaries to bypass authentication checks, connect as administrative data clients, read confidential event streams, and inject arbitrary records into production Kafka topics. Maintainers merged security updates into Apache Kafka 3.9.1 and 3.8.2 release branches.
+The security advisory details Google Chrome vulnerability CVE-2026-144120 carrying a CVSS score of 8.8. Remote threat actors lure target users to malicious web pages hosting optimized JavaScript payloads that exploit a type confusion flaw in the V8 Just-In-Time JIT compiler. Successful exploitation achieves code execution inside the renderer sandbox and, when chained with operating system privileges escalation bugs, permits full host compromise. Google released emergency browser updates for Windows, macOS, and Linux channels.
 
-Subverting central event streaming platforms introduces severe data integrity and compliance risks across microservice environments. Because Apache Kafka streams real-time financial transactions, telemetry logs, and application events across cloud nodes, an unauthenticated authentication bypass permits threat actors to steal sensitive enterprise data and alter operational event records.
+Subverting web browser rendering engines compromises client-side security boundaries and enterprise workstation safety. Because web browsers process untrusted public web content and handle corporate web application sessions, a renderer exploit allows adversaries to steal active web cookies, access local browser storage, and target user workstations.
 
-- Upgrade Apache Kafka broker deployments immediately to patched release versions 3.9.1 or 3.8.2.
-- Audit SASL authentication configurations and enforce mutual TLS mTLS encryption across all broker communication channels.
-- Restrict public internet reachability of Kafka broker ports TCP 9092 and 9093, limiting access to trusted application subnets.
-- Inspect Kafka ACL rules and client connection logs for anomalous SASL authentication attempts originating from untrusted IP ranges.
+- Update Google Chrome desktop installations immediately across enterprise workstations to version 131.0.6778.108 or later.
+- Enforce automated browser update policies to ensure client machines receive emergency security updates without delay.
+- Enable browser sandboxing features and isolation controls across managed corporate endpoints.
+- Monitor endpoint detection logs for unexpected child process execution originating from browser main processes.
 
-Data streaming infrastructure defense demands rapid maintenance update execution and strict client authentication controls to ensure distributed message brokers remain insulated from unauthenticated SASL authentication bypass exploits. #CodeDefence #ApacheKafka #Kafka #SASL #AuthBypass #DataStreaming #CloudSecurity #AppSec #DevSecOps #PatchManagement
+Browser rendering engine defense demands rapid client software update rollout and strong process sandboxing to ensure enterprise endpoints remain protected against active zero-day browser exploits. #CodeDefence #Google #Chrome #V8 #ZeroDay #TypeConfusion #BrowserSecurity #EndpointSecurity #AppSec #PatchManagement
   ]]></description>
 </item>
 
