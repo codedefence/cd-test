@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Wed, 02 December 2026</title>
+  <title>Code Defence Intelligence Brief — Thu, 03 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Wed, 02 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Thu, 03 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Wed, 02 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Thu, 03 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds Palo Alto Networks PAN-OS authentication bypass vulnerability CVE-2026-145001 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/12/02/cisa-adds-palo-alto-pan-os-auth-bypass-cve-2026-145001-to-kev</link>
-  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/02/cisa-adds-palo-alto-pan-os-auth-bypass-cve-2026-145001-to-kev</guid>
+  <title>CISA fast tracks VMware vCenter Server heap overflow vulnerability CVE-2026-146110 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/12/03/cisa-adds-vmware-vcenter-server-heap-overflow-cve-2026-146110-to-kev</link>
+  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/03/cisa-adds-vmware-vcenter-server-heap-overflow-cve-2026-146110-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-145001</cd:cve>
-  <cd:mentions>@[Palo Alto Networks](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-146110</cd:cve>
+  <cd:mentions>@[VMware](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively weaponized perimeter firewall vulnerability. Unauthenticated remote threat actors exploit logic flaws within management web interface authentication handlers to gain root administrative session tokens on enterprise firewalls.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation mandate for an actively weaponized virtualization management platform flaw. Unauthenticated remote threat actors exploit heap-based memory corruption errors within DCERPC protocol parsing handlers to achieve root remote code execution.
 
-The emergency security directive addresses Palo Alto Networks PAN-OS software vulnerability CVE-2026-145001 carrying a CVSS score of 9.8. Unauthenticated remote adversaries transmit crafted HTTP requests to exposed management web portals to bypass multi-factor authentication controls and create administrative user accounts with full privileges. Threat telemetry confirms automated scanning arrays actively target internet-exposed management ports globally to gain access to corporate network perimeters. CISA set a mandatory compliance deadline of December 23 for Federal Civilian Executive Branch agencies to isolate management portals and deploy maintenance release patches.
+The emergency security directive covers Broadcom VMware vCenter Server vulnerability CVE-2026-146110 carrying a CVSS score of 9.8. Remote unauthenticated adversaries send malformed network packets to exposed vCenter RPC services to trigger memory allocation overflows. Successful exploitation permits threat actors to execute OS commands with root system privileges on the underlying vCenter Appliance host. Threat research writeups confirm nation-state threat groups actively weaponize the flaw to seize control of core virtual infrastructure management systems. CISA set a mandatory December 24 compliance deadline for Federal Civilian Executive Branch agencies to deploy updated maintenance release builds.
 
-Subverting perimeter firewall management interfaces compromises enterprise network microsegmentation, traffic filtering, and remote access boundaries. Because PAN-OS firewalls terminate IPsec site-to-site tunnels and enforce core access control policies, an unauthenticated administrative compromise allows threat actors to disable security rules, intercept internal traffic, and pivot laterally into corporate subnets.
+Subverting central vCenter Server management infrastructure destroys hypervisor fleet governance, access control policies, and virtual network microsegmentation. Because vCenter Server orchestrates ESXi host clusters, storage datastores, and virtual machine provisioning, an unauthenticated root compromise allows threat actors to access guest virtual machines, extract domain credentials, and compromise entire cloud data centers.
 
-- Upgrade PAN-OS firewall software installations immediately across physical and virtual firewalls to emergency maintenance release builds.
-- Restrict public internet connectivity to PAN-OS administrative web management interfaces, placing management ports behind dedicated out-of-band VLANs.
-- Audit PAN-OS administrator account databases and system access logs for anomalous user creations or unexpected authentication events.
-- Invalidate active GlobalProtect user session tokens and execute mandatory password resets across managed administrative accounts.
+- Apply Broadcom VMware security advisory updates immediately across all deployed vCenter Server appliances.
+- Restrict network connectivity to vCenter Server management ports TCP 2012, TCP 2014, and TCP 2020, limiting ingress access to dedicated administrative subnets.
+- Audit vCenter Server event logs and underlying Linux host process trees for unverified shell invocations or anomalous service executions.
+- Force mandatory administrative session resets and rotate vCenter single sign-on user credentials across managed virtualization clusters.
 
-Perimeter firewall security demands rapid maintenance release deployment and strict out-of-band management interface isolation to ensure edge network security appliances remain protected against unauthenticated authentication bypass exploits. #CodeDefence #PaloAltoNetworks #PANOS #AuthBypass #CVE2026145001 #PerimeterSecurity #CISA #KEV #GlobalProtect #AppSec #PatchManagement
+Virtualization management infrastructure defense requires immediate software build update deployment and strict network port access isolation to ensure central vCenter appliances remain insulated from unauthenticated remote code execution exploits. #CodeDefence #VMware #vCenter #CVE2026146110 #HeapOverflow #RCE #CISA #KEV #Virtualization #CloudSecurity #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets Ivanti EPMM and MobileIron Core unauthenticated RCE flaw CVE-2026-143890</title>
-  <link>https://codedefence.in/blog/2026/12/02/active-zero-day-exploitation-targets-ivanti-epmm-rce-cve-2026-143890</link>
-  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/02/active-zero-day-exploitation-targets-ivanti-epmm-rce-cve-2026-143890</guid>
+  <title>Active zero day exploitation targets Fortinet FortiOS and FortiPAM unauthenticated remote code execution flaw CVE-2026-145880</title>
+  <link>https://codedefence.in/blog/2026/12/03/active-zero-day-exploitation-targets-fortinet-fortios-fortipam-rce-cve-2026-145880</link>
+  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/03/active-zero-day-exploitation-targets-fortinet-fortios-fortipam-rce-cve-2026-145880</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-143890</cd:cve>
-  <cd:mentions>@[Ivanti](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-145880</cd:cve>
+  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise mobile security advisories published today warn of active wild attacks targeting mobile device management platforms. Remote unauthenticated threat actors exploit deserialization vulnerabilities within device enrollment Web Services endpoints to achieve root remote code execution.
+Perimeter network security advisories published today warn of active wild attacks targeting firewall controllers, privileged access management nodes, and secure web gateways. Unauthenticated remote threat actors exploit stack-based buffer overflow subroutines within administrative SSL VPN web interfaces to achieve code execution.
 
-The security bulletin covers Ivanti Endpoint Manager Mobile EPMM vulnerability CVE-2026-143890 carrying a CVSS score of 9.8. Unauthenticated remote threat actors transmit serialized Java objects to exposed enrollment API paths, triggering arbitrary command execution with root administrative host rights. Threat research writeups confirm nation-state threat groups actively weaponize the zero-day to install persistent web shells, steal mobile enrollment certificates, and extract enterprise directory credentials. Ivanti released emergency RPM security hotfix packages to mitigate ongoing exploit attempts.
+The security bulletin details Fortinet FortiOS, FortiPAM, and FortiProxy software vulnerability CVE-2026-145880 carrying a CVSS score of 9.8. Remote unauthenticated threat actors send specially crafted HTTP requests to exposed web management or SSL VPN interfaces. Successful exploitation permits adversaries to overwrite memory structures and execute arbitrary OS commands with system privileges on perimeter security appliances. Automated scanning botnets actively target exposed management ports worldwide to plant persistent web shell backdoors. Fortinet issued emergency software maintenance releases across supported versions.
 
-Subverting central mobile device management infrastructure undermines enterprise fleet management, device container security, and conditional access policies. Because Ivanti EPMM manages corporate mobile devices, container encryption keys, and internal app deployment, an unauthenticated root compromise permits threat actors to push malicious mobile updates, harvest corporate credentials, and pivot into internal corporate networks.
+Subverting edge firewall controllers and privileged access gateways undermines network perimeter boundaries and credential vaults. Because FortiOS and FortiPAM devices process corporate traffic, enforce microsegmentation rules, and store privileged administrative credentials, an unauthenticated system compromise allows threat actors to intercept internal network traffic, extract privileged access tokens, and pivot across enterprise subnets.
 
-- Apply official Ivanti RPM hotfix patches immediately across all deployed EPMM server environments.
-- Restrict public internet exposure of EPMM administrative and enrollment web interfaces using strict access proxies.
-- Inspect EPMM server file systems and process trees for unverified web shell creation or unexpected background shell commands.
-- Invalidate active administrative session tokens and execute mandatory credential resets across mobile management user accounts.
+- Upgrade FortiOS, FortiPAM, and FortiProxy installations immediately to emergency maintenance release builds.
+- Restrict public internet exposure of administrative web management portals, routing management interfaces behind isolated out-of-band VLANs.
+- Inspect system integrity logs and file system structures for unverified file creations or unexpected outbound network connections.
+- Invalidate active SSL VPN user session tokens and execute mandatory credential resets across administrative user accounts.
 
-Mobile management platform security requires immediate patch execution and strict enrollment endpoint isolation to ensure mobile infrastructure remains protected against unauthenticated deserialization exploits. #CodeDefence #Ivanti #EPMM #MobileIron #ZeroDay #RCE #Deserialization #MobileSecurity #AppSec #PatchManagement #CISA
+Perimeter security gateway defense demands immediate software update deployment and strict administrative interface isolation to ensure firewall appliances remain protected against unauthenticated memory corruption exploits. #CodeDefence #Fortinet #FortiOS #FortiPAM #FortiProxy #ZeroDay #RCE #BufferOverflow #PerimeterSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Critical Chrome zero day V8 type confusion flaw CVE-2026-144120 exploited in targeted sandbox escape campaigns</title>
-  <link>https://codedefence.in/blog/2026/12/02/critical-chrome-zero-day-v8-type-confusion-cve-2026-144120-exploited</link>
-  <pubDate>Wed, 02 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/02/critical-chrome-zero-day-v8-type-confusion-cve-2026-144120-exploited</guid>
+  <title>Critical Zscaler Client Connector privilege escalation vulnerability CVE-2026-147002 patched following exploit disclosure</title>
+  <link>https://codedefence.in/blog/2026/12/03/critical-zscaler-client-connector-privilege-escalation-cve-2026-147002-patched</link>
+  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/03/critical-zscaler-client-connector-privilege-escalation-cve-2026-147002-patched</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-144120</cd:cve>
-  <cd:mentions>@[Google](urn:li:organization:1441)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-147002</cd:cve>
+  <cd:mentions>@[Zscaler](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Web browser security updates published today confirm emergency out-of-band updates deploying across desktop browser fleets following active wild exploitation. Threat actors exploit memory safety bugs within the open-source V8 JavaScript engine to execute arbitrary code within browser renderer processes.
+Endpoint security advisories published today confirm maintenance updates releasing across enterprise endpoint agent fleets. Local unprivileged users exploit improper path validation bugs in background updater services to execute arbitrary binaries with SYSTEM elevated privileges.
 
-The security advisory details Google Chrome vulnerability CVE-2026-144120 carrying a CVSS score of 8.8. Remote threat actors lure target users to malicious web pages hosting optimized JavaScript payloads that exploit a type confusion flaw in the V8 Just-In-Time JIT compiler. Successful exploitation achieves code execution inside the renderer sandbox and, when chained with operating system privileges escalation bugs, permits full host compromise. Google released emergency browser updates for Windows, macOS, and Linux channels.
+The security advisory covers Zscaler Client Connector for Windows vulnerability CVE-2026-147002 carrying a CVSS score of 8.8. Local threat actors possessing unprivileged workstation access craft symbolic links to overwrite privileged service binaries during automated client background updates. Successful exploitation allows low-privileged local users to elevate privileges to NT AUTHORITY SYSTEM, disable endpoint security agents, and gain complete control over client endpoints. Zscaler released Client Connector version 4.5.1 and 4.4.3 maintenance updates to resolve file handling validation checks.
 
-Subverting web browser rendering engines compromises client-side security boundaries and enterprise workstation safety. Because web browsers process untrusted public web content and handle corporate web application sessions, a renderer exploit allows adversaries to steal active web cookies, access local browser storage, and target user workstations.
+Subverting endpoint security agents undermines zero trust access architecture, local system integrity, and endpoint telemetry. Because Zscaler Client Connector enforces Zero Trust Exchange network policies and inspects client traffic, a local SYSTEM privilege escalation allows threat actors to bypass network access controls, disable security logging, and compromise host operating systems.
 
-- Update Google Chrome desktop installations immediately across enterprise workstations to version 131.0.6778.108 or later.
-- Enforce automated browser update policies to ensure client machines receive emergency security updates without delay.
-- Enable browser sandboxing features and isolation controls across managed corporate endpoints.
-- Monitor endpoint detection logs for unexpected child process execution originating from browser main processes.
+- Update Zscaler Client Connector across Windows endpoint fleets immediately to version 4.5.1 or 4.4.3 maintenance releases.
+- Restrict local user administrative privileges across managed enterprise workstations to prevent unauthorized file manipulation.
+- Monitor endpoint detection and response logs for unverified symbolic link creations targeting application installation folders.
+- Audit local system privilege escalation alerts and inspect background service binary integrity across enterprise client endpoints.
 
-Browser rendering engine defense demands rapid client software update rollout and strong process sandboxing to ensure enterprise endpoints remain protected against active zero-day browser exploits. #CodeDefence #Google #Chrome #V8 #ZeroDay #TypeConfusion #BrowserSecurity #EndpointSecurity #AppSec #PatchManagement
+Endpoint security agent defense requires rapid client software update enforcement and strict local privilege boundaries to ensure zero trust agent software remains insulated from local privilege escalation exploits. #CodeDefence #Zscaler #ClientConnector #ZeroTrust #PrivilegeEscalation #CVE2026147002 #EndpointSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
