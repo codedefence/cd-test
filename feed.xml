@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Thu, 03 December 2026</title>
+  <title>Code Defence Intelligence Brief — Fri, 04 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Thu, 03 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Fri, 04 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Thu, 03 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Fri, 04 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Fri, 04 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA fast tracks VMware vCenter Server heap overflow vulnerability CVE-2026-146110 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/12/03/cisa-adds-vmware-vcenter-server-heap-overflow-cve-2026-146110-to-kev</link>
-  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/03/cisa-adds-vmware-vcenter-server-heap-overflow-cve-2026-146110-to-kev</guid>
+  <title>CISA adds Ivanti Connect Secure and EPMM unauthenticated RCE flaw CVE-2026-148102 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/12/04/cisa-adds-ivanti-connect-secure-rce-cve-2026-148102-to-kev</link>
+  <pubDate>Fri, 04 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/04/cisa-adds-ivanti-connect-secure-rce-cve-2026-148102-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-146110</cd:cve>
-  <cd:mentions>@[VMware](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-148102</cd:cve>
+  <cd:mentions>@[Ivanti](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation mandate for an actively weaponized virtualization management platform flaw. Unauthenticated remote threat actors exploit heap-based memory corruption errors within DCERPC protocol parsing handlers to achieve root remote code execution.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively weaponized edge gateway vulnerability. Remote unauthenticated threat actors exploit command injection vulnerabilities in web management API endpoints to achieve arbitrary code execution with root privileges.
 
-The emergency security directive covers Broadcom VMware vCenter Server vulnerability CVE-2026-146110 carrying a CVSS score of 9.8. Remote unauthenticated adversaries send malformed network packets to exposed vCenter RPC services to trigger memory allocation overflows. Successful exploitation permits threat actors to execute OS commands with root system privileges on the underlying vCenter Appliance host. Threat research writeups confirm nation-state threat groups actively weaponize the flaw to seize control of core virtual infrastructure management systems. CISA set a mandatory December 24 compliance deadline for Federal Civilian Executive Branch agencies to deploy updated maintenance release builds.
+The emergency security directive addresses Ivanti Connect Secure, Policy Secure, and Endpoint Manager Mobile EPMM vulnerability CVE-2026-148102 carrying a CVSS score of 9.8. Remote unauthenticated adversaries send crafted HTTP requests containing shell command injection characters to exposed administrative endpoints. Successful exploitation permits adversaries to execute OS commands with root system rights, deploy persistent web shell backdoors, and exfiltrate enterprise directory credentials. Threat research writeups confirm nation-state threat groups actively target exposed edge appliances globally. CISA set a mandatory December 25 compliance deadline for Federal Civilian Executive Branch agencies to deploy emergency mitigation hotfixes and update appliances.
 
-Subverting central vCenter Server management infrastructure destroys hypervisor fleet governance, access control policies, and virtual network microsegmentation. Because vCenter Server orchestrates ESXi host clusters, storage datastores, and virtual machine provisioning, an unauthenticated root compromise allows threat actors to access guest virtual machines, extract domain credentials, and compromise entire cloud data centers.
+Subverting central SSL VPN edge appliances and mobile device management infrastructure destroys network perimeter microsegmentation and mobile enrollment security controls. Because Ivanti Connect Secure appliances terminate remote access VPN sessions and manage corporate access policies, an unauthenticated root compromise allows threat actors to inspect encrypted user sessions, harvest access tokens, and pivot across internal production subnets.
 
-- Apply Broadcom VMware security advisory updates immediately across all deployed vCenter Server appliances.
-- Restrict network connectivity to vCenter Server management ports TCP 2012, TCP 2014, and TCP 2020, limiting ingress access to dedicated administrative subnets.
-- Audit vCenter Server event logs and underlying Linux host process trees for unverified shell invocations or anomalous service executions.
-- Force mandatory administrative session resets and rotate vCenter single sign-on user credentials across managed virtualization clusters.
+- Upgrade Ivanti Connect Secure, Policy Secure, and EPMM appliances immediately to emergency release builds.
+- Restrict public internet connectivity to administrative web management interfaces using isolated out-of-band management subnets.
+- Inspect appliance file systems and process trees for unverified web shell deployment or anomalous background shell execution.
+- Invalidate active remote access user session tokens and execute mandatory password resets across managed administrative accounts.
 
-Virtualization management infrastructure defense requires immediate software build update deployment and strict network port access isolation to ensure central vCenter appliances remain insulated from unauthenticated remote code execution exploits. #CodeDefence #VMware #vCenter #CVE2026146110 #HeapOverflow #RCE #CISA #KEV #Virtualization #CloudSecurity #AppSec #PatchManagement
+Edge gateway security demands rapid maintenance release deployment and strict administrative interface isolation to ensure perimeter security appliances remain protected against unauthenticated command execution exploits. #CodeDefence #Ivanti #ConnectSecure #EPMM #CVE2026148102 #RCE #CommandInjection #PerimeterSecurity #CISA #KEV #SSLVPN #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets Fortinet FortiOS and FortiPAM unauthenticated remote code execution flaw CVE-2026-145880</title>
-  <link>https://codedefence.in/blog/2026/12/03/active-zero-day-exploitation-targets-fortinet-fortios-fortipam-rce-cve-2026-145880</link>
-  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/03/active-zero-day-exploitation-targets-fortinet-fortios-fortipam-rce-cve-2026-145880</guid>
+  <title>Active zero day exploitation targets SonicWall SonicOS SMA SSL VPN SAML authentication bypass CVE-2026-149010</title>
+  <link>https://codedefence.in/blog/2026/12/04/active-zero-day-exploitation-targets-sonicwall-sonicos-saml-bypass-cve-2026-149010</link>
+  <pubDate>Fri, 04 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/04/active-zero-day-exploitation-targets-sonicwall-sonicos-saml-bypass-cve-2026-149010</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-145880</cd:cve>
-  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-149010</cd:cve>
+  <cd:mentions>@[SonicWall](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Perimeter network security advisories published today warn of active wild attacks targeting firewall controllers, privileged access management nodes, and secure web gateways. Unauthenticated remote threat actors exploit stack-based buffer overflow subroutines within administrative SSL VPN web interfaces to achieve code execution.
+Perimeter security advisories published today warn of active wild attacks targeting SSL VPN remote access gateways and firewall appliances. Remote unauthenticated threat actors exploit single sign-on assertion parsing bugs to establish administrative firewall sessions.
 
-The security bulletin details Fortinet FortiOS, FortiPAM, and FortiProxy software vulnerability CVE-2026-145880 carrying a CVSS score of 9.8. Remote unauthenticated threat actors send specially crafted HTTP requests to exposed web management or SSL VPN interfaces. Successful exploitation permits adversaries to overwrite memory structures and execute arbitrary OS commands with system privileges on perimeter security appliances. Automated scanning botnets actively target exposed management ports worldwide to plant persistent web shell backdoors. Fortinet issued emergency software maintenance releases across supported versions.
+The security bulletin covers SonicWall Secure Mobile Access SMA 100 series and SonicOS SSL VPN gateway vulnerability CVE-2026-149010 carrying a CVSS score of 9.8. Unauthenticated remote threat actors transmit manipulated SAML responses containing forged XML signatures to bypass single sign-on authentication logic. Exploitation grants unauthenticated threat actors administrative access to web management interface portals and SSL VPN gateways without valid credentials. Automated scanning botnets are actively weaponizing exposed management ports globally. SonicWall released emergency software updates across supported release channels.
 
-Subverting edge firewall controllers and privileged access gateways undermines network perimeter boundaries and credential vaults. Because FortiOS and FortiPAM devices process corporate traffic, enforce microsegmentation rules, and store privileged administrative credentials, an unauthenticated system compromise allows threat actors to intercept internal network traffic, extract privileged access tokens, and pivot across enterprise subnets.
+Subverting edge remote access gateways destroys network perimeter access boundaries and single sign-on identity assertion verification. Because SonicWall SMA appliances enforce identity-based access rules and manage corporate SSL VPN connections, an unauthenticated SAML authentication bypass permits threat actors to hijack active sessions, inspect encrypted traffic, and move laterally across corporate subnets.
 
-- Upgrade FortiOS, FortiPAM, and FortiProxy installations immediately to emergency maintenance release builds.
-- Restrict public internet exposure of administrative web management portals, routing management interfaces behind isolated out-of-band VLANs.
-- Inspect system integrity logs and file system structures for unverified file creations or unexpected outbound network connections.
-- Invalidate active SSL VPN user session tokens and execute mandatory credential resets across administrative user accounts.
+- Apply official SonicWall emergency hotfix updates immediately across all physical firewalls and virtual appliances.
+- Restrict public internet exposure of SMA web management interfaces, placing administrative interfaces behind out-of-band VLANs.
+- Audit SAML identity provider configuration logs for anomalous single sign-on authentication assertions originating from untrusted IP ranges.
+- Invalidate active SSL VPN and administrative user session tokens and execute mandatory credential resets across managed accounts.
 
-Perimeter security gateway defense demands immediate software update deployment and strict administrative interface isolation to ensure firewall appliances remain protected against unauthenticated memory corruption exploits. #CodeDefence #Fortinet #FortiOS #FortiPAM #FortiProxy #ZeroDay #RCE #BufferOverflow #PerimeterSecurity #AppSec #PatchManagement #CISA
+Perimeter firewall controller security requires immediate software update deployment and strict identity assertion auditing to ensure edge gateways remain protected against unauthenticated authentication bypass exploits. #CodeDefence #SonicWall #SMA100 #SonicOS #SAML #AuthBypass #SSLVPN #ZeroDay #PerimeterSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Critical Zscaler Client Connector privilege escalation vulnerability CVE-2026-147002 patched following exploit disclosure</title>
-  <link>https://codedefence.in/blog/2026/12/03/critical-zscaler-client-connector-privilege-escalation-cve-2026-147002-patched</link>
-  <pubDate>Thu, 03 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/03/critical-zscaler-client-connector-privilege-escalation-cve-2026-147002-patched</guid>
+  <title>Critical Cisco Expressway Series unauthenticated API remote code execution flaw CVE-2026-147900 patched</title>
+  <link>https://codedefence.in/blog/2026/12/04/critical-cisco-expressway-series-unauthenticated-api-rce-cve-2026-147900-patched</link>
+  <pubDate>Fri, 04 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/04/critical-cisco-expressway-series-unauthenticated-api-rce-cve-2026-147900-patched</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-147002</cd:cve>
-  <cd:mentions>@[Zscaler](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-147900</cd:cve>
+  <cd:mentions>@[Cisco](urn:li:organization:1063)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Endpoint security advisories published today confirm maintenance updates releasing across enterprise endpoint agent fleets. Local unprivileged users exploit improper path validation bugs in background updater services to execute arbitrary binaries with SYSTEM elevated privileges.
+Enterprise communications security bulletins released today confirm maintenance updates deploying across telepresence and collaboration gateways. Remote threat actors exploit improper input validation logic within REST API management endpoints to execute arbitrary commands under system root privileges.
 
-The security advisory covers Zscaler Client Connector for Windows vulnerability CVE-2026-147002 carrying a CVSS score of 8.8. Local threat actors possessing unprivileged workstation access craft symbolic links to overwrite privileged service binaries during automated client background updates. Successful exploitation allows low-privileged local users to elevate privileges to NT AUTHORITY SYSTEM, disable endpoint security agents, and gain complete control over client endpoints. Zscaler released Client Connector version 4.5.1 and 4.4.3 maintenance updates to resolve file handling validation checks.
+The threat advisory details Cisco Expressway-Control and Cisco Expressway-Edge vulnerability CVE-2026-147900 carrying a CVSS score of 9.0. Remote unauthenticated threat actors send crafted HTTP requests to exposed management API endpoints. Successful exploitation allows adversaries to execute OS commands under the root context, overwrite critical system configuration files, and gain complete control over collaboration gateway hosts. Cisco released software maintenance updates for Expressway version 15.1 and 14.3 release trains.
 
-Subverting endpoint security agents undermines zero trust access architecture, local system integrity, and endpoint telemetry. Because Zscaler Client Connector enforces Zero Trust Exchange network policies and inspects client traffic, a local SYSTEM privilege escalation allows threat actors to bypass network access controls, disable security logging, and compromise host operating systems.
+Subverting central enterprise collaboration gateways compromises corporate telephony routing, SIP session termination, and perimeter network isolation. Because Cisco Expressway-Edge appliances terminate external Webex and Jabber sessions, an unauthenticated root compromise allows threat actors to intercept voice and video streams, harvest administrative credentials, and pivot into internal enterprise networks.
 
-- Update Zscaler Client Connector across Windows endpoint fleets immediately to version 4.5.1 or 4.4.3 maintenance releases.
-- Restrict local user administrative privileges across managed enterprise workstations to prevent unauthorized file manipulation.
-- Monitor endpoint detection and response logs for unverified symbolic link creations targeting application installation folders.
-- Audit local system privilege escalation alerts and inspect background service binary integrity across enterprise client endpoints.
+- Upgrade Cisco Expressway-Control and Expressway-Edge software installations immediately to version 15.1.2 or 14.3.4.
+- Restrict public internet visibility of Expressway management API endpoints using dedicated access control lists ACLs.
+- Inspect Expressway system audit logs and process execution trees for unverified administrative requests or shell execution events.
+- Force administrative session resets and execute mandatory password updates across managed collaboration user accounts.
 
-Endpoint security agent defense requires rapid client software update enforcement and strict local privilege boundaries to ensure zero trust agent software remains insulated from local privilege escalation exploits. #CodeDefence #Zscaler #ClientConnector #ZeroTrust #PrivilegeEscalation #CVE2026147002 #EndpointSecurity #AppSec #PatchManagement #CISA
+Enterprise collaboration infrastructure defense demands rapid software update deployment and strict API endpoint scoping to ensure communications gateways remain insulated from unauthenticated remote code execution exploits. #CodeDefence #Cisco #Expressway #Collaboration #API #CVE2026147900 #RCE #VoIP #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
