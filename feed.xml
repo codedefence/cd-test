@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Sat, 05 December 2026</title>
+  <title>Code Defence Intelligence Brief — Sun, 06 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Sat, 05 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Sun, 06 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Sat, 05 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Sat, 05 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Sun, 06 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Sun, 06 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds Ping Identity PingIDM script execution vulnerability CVE-2026-80325 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/12/05/cisa-adds-pingidm-script-execution-cve-2026-80325-to-kev</link>
-  <pubDate>Sat, 05 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/05/cisa-adds-pingidm-script-execution-cve-2026-80325-to-kev</guid>
+  <title>CISA adds Microsoft Azure API Management authorization flaw CVE-2026-139934 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/12/06/cisa-adds-azure-api-management-authorization-cve-2026-139934-to-kev</link>
+  <pubDate>Sun, 06 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/06/cisa-adds-azure-api-management-authorization-cve-2026-139934-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-80325</cd:cve>
+  <cd:cve>CVE-2026-139934</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <description><![CDATA[
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, issuing an emergency remediation order for an actively weaponized cloud API gateway platform flaw. Remote unauthenticated threat actors exploit authorization bypass logic bugs within developer portal REST subroutines to obtain administrative access.
+
+The emergency security directive addresses Microsoft Azure API Management vulnerability CVE-2026-139934 carrying a CVSS score of 9.8. Remote unauthenticated adversaries transmit crafted HTTP requests to exposed management API endpoints to bypass authorization controls, access underlying backend API definitions, and modify gateway configuration profiles. Threat telemetry confirms active exploitation targeting hybrid cloud API instances across enterprise cloud environments. CISA mandated a compliance deadline of December 7 for Federal Civilian Executive Branch agencies to verify mitigation status and deploy updated platform software builds.
+
+Subverting cloud API gateways compromises cloud microservice governance, backend API authorization controls, and data integration confidentiality. Because Azure API Management routes real-time enterprise transactions, manages token verification, and exposes internal microservices, an unauthenticated authorization bypass permits threat actors to hijack API management keys, exfiltrate sensitive business payloads, and pivot into corporate cloud subnets.
+
+- Upgrade Microsoft Azure API Management self-hosted gateways and cloud instances immediately to patched platform builds.
+- Restrict public internet exposure of API management portals using network security groups and private link endpoints.
+- Inspect developer portal audit logs and administrative trace logs for anomalous API key creations or unauthorized configuration changes.
+- Force mandatory credential resets across administrative identity accounts managing cloud API gateway instances.
+
+Cloud API infrastructure defense demands rapid maintenance release deployment and strict endpoint isolation to ensure microservice integration gateways remain protected against unauthenticated authorization bypass exploits. #CodeDefence #Microsoft #Azure #APIManagement #CVE2026139934 #AuthBypass #CloudSecurity #CISA #KEV #DevSecOps #AppSec #PatchManagement
+  ]]></description>
+</item>
+
+<item>
+  <title>Critical 21 year old Linux kernel netfilter IPv6 firewall bypass flaw CVE-2026-148810 exposed in wild attacks</title>
+  <link>https://codedefence.in/blog/2026/12/06/critical-21-year-old-linux-kernel-netfilter-ipv6-firewall-bypass-cve-2026-148810</link>
+  <pubDate>Sun, 06 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/06/critical-21-year-old-linux-kernel-netfilter-ipv6-firewall-bypass-cve-2026-148810</guid>
+  <cd:severity>CRITICAL</cd:severity>
+  <cd:cve>CVE-2026-148810</cd:cve>
+  <cd:mentions>@[Linux](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <description><![CDATA[
+Linux kernel security advisories published today report emergency security updates released across enterprise Linux distributions following public disclosure of a long-standing network filtering flaw. Threat actors exploit logic bugs in connection tracking subroutines to bypass stateful IPv6 firewall rules.
+
+The threat advisory covers Linux kernel Netfilter framework vulnerability CVE-2026-148810 carrying a CVSS score of 9.1. Remote adversaries transmit specially crafted fragmented IPv6 packets to target hosts, abusing handling flaws inside the conntrack connection tracking module. Successful exploitation causes stateful netfilter rules enforced by iptables or nftables to misidentify packet connection states, allowing malicious inbound IPv6 traffic to bypass perimeter firewall policies and reach restricted internal network ports. Kernel maintainers merged security patches into supported LTS kernel trees.
+
+Subverting Linux kernel packet filtering boundaries undermines host-based microsegmentation, edge routing firewalls, and enterprise container networking isolation. Because Linux servers run corporate web workloads, container hosts, and enterprise routing appliances, an IPv6 firewall bypass permits remote threat actors to reach isolated internal services, probe unprotected management interfaces, and initiate unauthorized connection channels.
+
+- Upgrade Linux enterprise distribution kernel builds immediately to patched LTS releases.
+- Disable IPv6 fragment processing on perimeter interfaces where IPv6 fragmentation is not explicitly required for network operations.
+- Inspect Netfilter conntrack state tables and host logging for anomalous fragmented IPv6 traffic streams bypassing standard firewall policies.
+- Audit host firewall configurations and enforce deep packet inspection rules at external network gateways.
+
+Linux infrastructure defense requires immediate kernel patch deployment and strict packet filtering verification to ensure host firewall boundaries remain insulated from stateful IPv6 bypass exploits. #CodeDefence #Linux #Kernel #Netfilter #IPv6 #FirewallBypass #CVE2026148810 #NetworkSecurity #AppSec #PatchManagement #CISA
+  ]]></description>
+</item>
+
+<item>
+  <title>Active wild exploitation targets PingIDM field level access bypass vulnerability CVE-2026-80326</title>
+  <link>https://codedefence.in/blog/2026/12/06/active-wild-exploitation-targets-pingidm-field-level-access-bypass-cve-2026-80326</link>
+  <pubDate>Sun, 06 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/06/active-wild-exploitation-targets-pingidm-field-level-access-bypass-cve-2026-80326</guid>
+  <cd:severity>HIGH</cd:severity>
+  <cd:cve>CVE-2026-80326</cd:cve>
   <cd:mentions>@[Ping Identity](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively weaponized identity management platform flaw. Authenticated remote threat actors exploit policy object validation subroutines to execute arbitrary scripts on identity management servers.
+Identity and access management security advisories published today detail active wild attacks targeting identity governance servers. Low-privileged remote threat actors exploit improper permission preservation flaws to bypass field-level authorization controls and escalate privileges.
 
-The emergency security directive addresses Ping Identity PingIDM vulnerability CVE-2026-80325 carrying a CVSS score of 9.3. Authenticated remote adversaries transmit malformed policy validation requests to PingIDM management endpoints. Successful exploitation permits threat actors to execute arbitrary Groovy or JavaScript subroutines on the underlying IDM server host, bypass role-based access control policies, and gain administrative control over identity store platforms. Threat telemetry confirms active exploitation across enterprise single sign-on deployments. CISA established a mandatory compliance deadline of December 7 for Federal Civilian Executive Branch agencies to deploy updated PingIDM software builds.
+The security bulletin details Ping Identity PingIDM vulnerability CVE-2026-80326 carrying a CVSS score of 9.3. Low-privileged authenticated threat actors send malformed managed object copying requests to PingIDM administrative API endpoints. Exploitation bypasses field-level attribute restrictions, enabling users to copy administrative permission structures into low-privileged accounts and achieve full identity server control. CISA added the flaw to the Known Exploited Vulnerabilities catalog with a mandatory compliance deadline of December 7 for federal agencies.
 
-Subverting identity management servers destroys central identity governance, single sign-on assertion integrity, and corporate directory access boundaries. Because PingIDM manages enterprise user provisioning, OAuth2 client grants, and active directory synchronizations, an arbitrary script execution compromise permits threat actors to forge identity tokens, harvest active user session keys, and achieve widespread lateral movement across corporate subnets.
+Subverting enterprise identity management systems undermines central role-based access controls, identity store integrity, and user provisioning governance. Because PingIDM acts as the core directory for enterprise user authentication, an identity privilege escalation permits threat actors to modify user access rights, harvest session credentials, and compromise linked directory services.
 
-- Upgrade Ping Identity PingIDM software installations immediately to emergency maintenance release builds.
-- Restrict public network visibility of PingIDM administrative web endpoints using isolated management VLANs.
-- Inspect identity server audit logs for anomalous policy object modification requests or unexpected background script executions.
-- Force mandatory administrative session logouts and execute credential resets across managed identity administrator accounts.
+- Apply official Ping Identity PingIDM maintenance update releases immediately across all identity server deployments.
+- Restrict managed object copying functions and audit field-level access control permissions across PingIDM configuration schemes.
+- Inspect identity server audit logs for anomalous managed object copying operations or unexpected privilege assignments.
+- Force mandatory session logouts and execute credential resets across managed identity administrative accounts.
 
-Enterprise identity governance defense demands immediate software patch deployment and strict administrative endpoint isolation to ensure identity management infrastructure remains protected against arbitrary script execution exploits. #CodeDefence #PingIdentity #PingIDM #CVE202680325 #IdentityManagement #ScriptExecution #CISA #KEV #IAM #AppSec #PatchManagement
-  ]]></description>
-</item>
-
-<item>
-  <title>Critical JetBrains TeamCity authentication bypass flaw CVE-2026-136858 exploited to hijack build agents</title>
-  <link>https://codedefence.in/blog/2026/12/05/critical-jetbrains-teamcity-auth-bypass-cve-2026-136858-exploited</link>
-  <pubDate>Sat, 05 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/05/critical-jetbrains-teamcity-auth-bypass-cve-2026-136858-exploited</guid>
-  <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-136858</cd:cve>
-  <cd:mentions>@[JetBrains](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
-  <description><![CDATA[
-Software supply chain security advisories published today warn of active wild attacks targeting continuous integration and delivery server clusters. Remote unauthenticated threat actors exploit authentication bypass logic flaws in build agent communication subroutines to compromise build environments.
-
-The threat warning details JetBrains TeamCity On-Premises vulnerability CVE-2026-136858 carrying a CVSS score of 9.1. Remote unauthenticated adversaries transmit malformed HTTP authentication headers to build server endpoints, bypassing authentication checks to register rogue build agents or hijack existing build worker nodes. Successful exploitation permits threat actors to extract stored CI/CD environment variables, harvest code signing certificates, and inject malicious code dependencies into compiled software release packages. JetBrains released emergency maintenance updates for TeamCity On-Premises release trains.
-
-Subverting central continuous integration servers destroys software supply chain integrity, code signing trust, and build pipeline isolation. Because JetBrains TeamCity orchestrates automated software compilation, repository checkouts, and deployment pipelines, an unauthenticated build agent takeover allows threat actors to tamper with production source code, steal cloud API credentials, and compromise downstream enterprise software users.
-
-- Upgrade JetBrains TeamCity On-Premises installations immediately to version 2026.3 or emergency hotfix releases.
-- Restrict network connectivity to TeamCity build server ports TCP 8111, limiting access to trusted administrative subnets.
-- Inspect build agent registration logs and CI/CD execution histories for unauthorized agent additions or anomalous build steps.
-- Rotate exposed build server credentials, code signing certificates, and cloud access tokens connected to compromised build pipelines.
-
-Software build pipeline security requires rapid CI/CD server update enforcement and rigid agent authentication controls to ensure automated build environments remain insulated from authentication bypass exploits. #CodeDefence #JetBrains #TeamCity #CVE2026136858 #AuthBypass #DevSecOps #SupplyChain #BuildSecurity #AppSec #PatchManagement #CISA
-  ]]></description>
-</item>
-
-<item>
-  <title>Active zero day exploitation targets Acronis Backup plugin for cPanel and WHM authorization flaw CVE-2026-87887</title>
-  <link>https://codedefence.in/blog/2026/12/05/active-zero-day-exploitation-targets-acronis-backup-cpanel-plugin-cve-2026-87887</link>
-  <pubDate>Sat, 05 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/05/active-zero-day-exploitation-targets-acronis-backup-cpanel-plugin-cve-2026-87887</guid>
-  <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-87887</cd:cve>
-  <cd:mentions>@[Acronis](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
-  <description><![CDATA[
-Cloud backup and web hosting security bulletins released today warn of active wild attacks targeting web server backup management modules. Unauthenticated remote threat actors exploit incorrect authorization handling bugs in control panel plugins to extract sensitive system backup data.
-
-The security advisory covers Acronis Backup plugin for cPanel, WHM, and Plesk vulnerability CVE-2026-87887 carrying a CVSS score of 7.5. Remote unauthenticated threat actors send specially crafted API requests to exposed plugin endpoints on web hosting servers. Successful exploitation allows adversaries to bypass authorization checks, inspect stored backup configuration parameters, extract database and mailbox backup archives, and harvest system access tokens. Acronis released hotfix updates across supported plugin release channels.
-
-Subverting web hosting server backup plugins undermines hosting environment isolation, web application data privacy, and disaster recovery infrastructure. Because Acronis Backup plugins manage full-system web server backups, database dumps, and user account archives, an authorization bypass permits threat actors to exfiltrate sensitive corporate databases, steal hosted mailboxes, and compromise customer web assets.
-
-- Apply official Acronis Backup plugin updates immediately across all cPanel, WHM, and Plesk hosting server nodes.
-- Restrict public internet exposure of web hosting management interfaces, placing administrative portals on isolated out-of-band VLANs.
-- Inspect web server access logs for anomalous API queries targeting Acronis plugin endpoints or unverified backup restoration requests.
-- Rotate database credentials, web hosting account passwords, and API authorization tokens stored within backup management plugins.
-
-Backup infrastructure security demands immediate plugin patch deployment and strict access control scoping to ensure web server backup platforms remain protected against unauthenticated authorization bypass exploits. #CodeDefence #Acronis #cPanel #Plesk #CVE202687887 #AuthBypass #BackupSecurity #CloudSecurity #AppSec #PatchManagement #CISA
+Identity platform security demands rapid maintenance release deployment and strict attribute permission validation to ensure identity governance systems remain protected against privilege escalation exploits. #CodeDefence #PingIdentity #PingIDM #CVE202680326 #PrivilegeEscalation #AuthBypass #IAM #CISA #KEV #AppSec #PatchManagement
   ]]></description>
 </item>
 
