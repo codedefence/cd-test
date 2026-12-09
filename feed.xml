@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Tue, 08 December 2026</title>
+  <title>Code Defence Intelligence Brief — Wed, 09 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Tue, 08 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Wed, 09 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Tue, 08 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Tue, 08 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Wed, 09 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds OpenSSH signal handler privilege escalation vulnerability CVE-2026-150100 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/12/08/cisa-adds-openssh-privilege-escalation-cve-2026-150100-to-kev</link>
-  <pubDate>Tue, 08 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/08/cisa-adds-openssh-privilege-escalation-cve-2026-150100-to-kev</guid>
+  <title>Active zero click exploitation targets critical Microsoft .NET Framework NemesIIS flaw CVE-2026-142748</title>
+  <link>https://codedefence.in/blog/2026/12/09/active-zero-click-exploitation-microsoft-dotnet-nemesiis-cve-2026-142748</link>
+  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/09/active-zero-click-exploitation-microsoft-dotnet-nemesiis-cve-2026-142748</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-150100</cd:cve>
-  <cd:mentions>@[OpenSSH](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-142748</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively weaponized secure shell server vulnerability. Unauthenticated remote threat actors exploit async-signal-unsafe race conditions in SSH daemon signal handlers to achieve root remote code execution.
+Enterprise web application security advisories published today confirm widespread active exploitation targeting internet-facing Windows web servers within hours of December Patch Tuesday disclosure. Unauthenticated remote threat actors exploit code injection flaws in the ASP.NET runtime compilation pipeline to achieve pre-authentication remote code execution.
 
-The emergency security directive addresses OpenSSH server vulnerability CVE-2026-150100 carrying a CVSS score of 9.8. Remote unauthenticated threat actors transmit specially timed client disconnect packets to trigger race conditions within sshd privilege separation processes. Successful exploitation permits adversaries to gain unauthenticated root access on target Linux and Unix host systems. Threat telemetry confirms automated scanning arrays and nation-state threat groups actively weaponize exposed SSH ports globally. CISA set a mandatory December 29 compliance deadline for Federal Civilian Executive Branch agencies to deploy patched OpenSSH server builds.
+The emergency security bulletin addresses Microsoft .NET Framework vulnerability CVE-2026-142748 tracked as NemesIIS carrying a CVSS score of 9.8. Remote unauthenticated adversaries transmit specially crafted HTTP web requests to exposed Microsoft Internet Information Services IIS servers running ASP.NET applications on .NET Framework 3.5 and 4.6 or third-party frameworks utilizing the runtime compilation pipeline. Successful exploitation forces the IIS worker process to spawn Visual Basic compiler instances vbc.exe and execute arbitrary OS commands under web server privileges. Threat telemetry confirms active exploitation across hundreds of enterprise IIS servers worldwide immediately following patch publication.
 
-Subverting enterprise SSH server daemons destroys host isolation, secure remote administration boundaries, and operating system access controls. Because OpenSSH daemon hosts facilitate administrative command execution and encrypted system transport across cloud nodes and enterprise servers, an unauthenticated root compromise allows threat actors to seize full system host privileges, harvest private keys, and pivot across internal subnets.
+Subverting internet-facing IIS and ASP.NET application servers compromises web application perimeter isolation, backend database connectors, and internal network segmentation. Because enterprise IIS servers host customer portals, financial APIs, and internal web applications, a zero-click pre-authentication remote code execution flaw permits threat actors to establish persistent web shells, harvest service credentials, and pivot across corporate Windows domains.
 
-- Upgrade OpenSSH installations immediately to version 9.9p1 or later release builds across all enterprise Linux and Unix servers.
-- Restrict public internet reachability of SSH port TCP 22 using network access control lists and out-of-band administrative VLANs.
-- Inspect system authentication logs and sshd process ring buffers for anomalous disconnect panics or unverified memory crashes.
-- Enforce public key authentication and multi-factor authentication for all remote administrative SSH sessions.
+- Apply Microsoft December 2026 .NET Framework security updates immediately across all Windows and IIS application servers and restart affected hosts.
+- Hunt endpoint and server telemetry for anomalous execution of vbc.exe spawned by IIS worker processes w3wp.exe.
+- Restrict public internet exposure of non-essential ASP.NET endpoints using web application firewalls and network access control lists.
+- Audit web server directories and system event logs for unauthorized web shell creations or reconnaissance commands such as whoami, netstat, and net user.
 
-Secure remote administrative infrastructure defense demands rapid OpenSSH maintenance update deployment and strict port isolation to ensure enterprise server hosts remain protected against unauthenticated race condition exploits. #CodeDefence #OpenSSH #sshd #CVE2026150100 #PrivilegeEscalation #RCE #CISA #KEV #Linux #AppSec #PatchManagement
+Web application server security demands immediate .NET Framework patch deployment and process tree telemetry hunting to ensure internet-facing IIS infrastructure remains protected against zero-click code injection attacks. #CodeDefence #Microsoft #DotNet #NemesIIS #CVE2026142748 #IIS #RCE #ZeroClick #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets SAP NetWeaver AS Java unauthenticated remote code execution flaw CVE-2026-151200</title>
-  <link>https://codedefence.in/blog/2026/12/08/active-zero-day-exploitation-targets-sap-netweaver-as-java-rce-cve-2026-151200</link>
-  <pubDate>Tue, 08 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/08/active-zero-day-exploitation-targets-sap-netweaver-as-java-rce-cve-2026-151200</guid>
+  <title>CISA orders federal agencies to mitigate exploited Exchange Server zero day CVE-2026-42897 by Thursday</title>
+  <link>https://codedefence.in/blog/2026/12/09/cisa-orders-mitigation-exploited-exchange-zero-day-cve-2026-42897</link>
+  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/09/cisa-orders-mitigation-exploited-exchange-zero-day-cve-2026-42897</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-151200</cd:cve>
-  <cd:mentions>@[SAP](urn:li:organization:1028)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-42897</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise resource planning security advisories published today warn of active wild attacks targeting core enterprise business application servers. Remote unauthenticated threat actors exploit missing authentication checks within web container administrative endpoints to execute arbitrary OS commands.
+Federal cybersecurity authorities have issued an urgent compliance directive requiring immediate mitigation of an actively exploited on-premises mail server vulnerability. Unauthenticated remote threat actors exploit cross-site scripting flaws within Outlook Web Access OWA to hijack webmail sessions and compromise corporate email accounts.
 
-The security bulletin covers SAP NetWeaver Application Server AS Java vulnerability CVE-2026-151200 carrying a CVSS score of 9.9. Unauthenticated remote adversaries transmit crafted HTTP SOAP requests to exposed SAP NetWeaver web service endpoints, triggering arbitrary command execution with administrative operating system rights. Threat intelligence reports confirm threat actors actively target exposed SAP ERP instances to plant persistent backdoors and extract corporate database records. SAP released emergency Patch Day security notes to resolve exposed web container endpoints.
+The emergency directive covers Microsoft Exchange Server vulnerability CVE-2026-42897 alongside companion OWA flaw CVE-2026-145693 carrying a CVSS score of 9.3. Threat intelligence scanning reveals over 5,400 internet-exposed Exchange Server instances remain vulnerable globally. Remote unauthenticated adversaries deliver crafted email payloads that execute arbitrary scripts inside victim webmail sessions, enabling attackers to read confidential messages and send unauthorized emails. CISA mandated a strict Thursday December 10 deadline for Federal Civilian Executive Branch agencies to apply Content Security Policy mitigations via Exchange Emergency Mitigation Service EEMS or the Exchange On-Premises Mitigation Tool EOMT script.
 
-Subverting central SAP enterprise application servers undermines enterprise financial data integrity, supply chain operations, and business logic controls. Because SAP NetWeaver hosts core enterprise applications, database connectors, and financial transactions, an unauthenticated OS command injection flaw permits threat actors to tamper with financial records, harvest corporate credentials, and execute unauthorized database queries.
+Subverting on-premises Exchange Server infrastructure undermines executive communications, corporate identity trust, and sensitive document exchange. Because Exchange Server manages enterprise mail routing and hybrid directory integrations, an active OWA session hijacking vulnerability allows threat actors to intercept sensitive correspondence, conduct internal spear-phishing, and compromise enterprise accounts.
 
-- Apply official SAP Security Note patches immediately across all SAP NetWeaver AS Java system instances.
-- Restrict public internet exposure of SAP NetWeaver HTTP management ports TCP 50000 and 50001 using web application firewalls.
-- Inspect SAP NetWeaver application audit logs and OS process logs for unverified command execution or suspicious web shell creation.
-- Execute mandatory credential resets and review role-based access assignments across SAP administrative accounts.
+- Verify Exchange Emergency Mitigation Service EEMS rule deployment across all on-premises Exchange Server Subscription Edition deployments.
+- Execute the Exchange On-Premises Mitigation Tool script EOMT.ps1 with parameter CVE-2026-42897 across air-gapped or non-Edge Exchange servers.
+- Block OWA access from Internet Explorer and Microsoft Edge Internet Explorer Mode where Content Security Policy mitigations do not apply.
+- Plan immediate migration off end-of-life Exchange Server 2016 and 2019 systems that no longer receive security patches.
 
-Enterprise application suite security requires immediate patch execution and strict web service endpoint access control to ensure core business application servers remain protected against unauthenticated remote command injection exploits. #CodeDefence #SAP #NetWeaver #CVE2026151200 #RCE #SOAP #ERP #EnterpriseSecurity #AppSec #PatchManagement #CISA
+Enterprise messaging security requires immediate mitigation script enforcement and legacy server decommissioning to ensure corporate email infrastructure remains insulated from active OWA exploitation. #CodeDefence #Microsoft #ExchangeServer #OWA #CVE202642897 #CVE2026145693 #ZeroDay #EmailSecurity #CISA #KEV #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Critical GitLab GraphQL API private repository exposure flaw CVE-2026-149550 patched in emergency release</title>
-  <link>https://codedefence.in/blog/2026/12/08/critical-gitlab-graphql-api-private-repo-exposure-cve-2026-149550-patched</link>
-  <pubDate>Tue, 08 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/08/critical-gitlab-graphql-api-private-repo-exposure-cve-2026-149550-patched</guid>
+  <title>Microsoft patches publicly disclosed Entra Connect Sync privilege escalation flaw CVE-2026-20961</title>
+  <link>https://codedefence.in/blog/2026/12/09/microsoft-patches-entra-connect-sync-privilege-escalation-cve-2026-20961</link>
+  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/09/microsoft-patches-entra-connect-sync-privilege-escalation-cve-2026-20961</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-149550</cd:cve>
-  <cd:mentions>@[GitLab](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-20961</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-DevSecOps platform security updates published today confirm maintenance patches releasing across self-managed software development servers. Remote authenticated users exploit improper authorization scoping bugs within GraphQL API resolvers to read private project source code repositories.
+Hybrid cloud identity security advisories published today highlight an emergency patch resolving a publicly disclosed SyncJacking privilege escalation vulnerability in directory synchronization infrastructure. Authenticated threat actors exploit incorrect authorization checks in Microsoft Entra Connect Sync to escalate from on-premises account permissions to cloud tenant administrator roles.
 
-The threat advisory covers GitLab Community Edition CE and Enterprise Edition EE vulnerability CVE-2026-149550 carrying a CVSS score of 8.7. Remote low-privileged authenticated users send crafted GraphQL queries to exposed API endpoints to bypass project membership controls and access private repository contents, pipeline secrets, and merge request metadata. GitLab released emergency patch versions 17.6.2, 17.5.4, and 17.4.6 to enforce proper GraphQL object permission validation.
+The security bulletin details Microsoft Entra Connect vulnerability CVE-2026-20961 carrying a CVSS score of 7.2 released during Microsoft December 2026 Patch Tuesday updates. Threat actors possessing write privileges on a synchronized on-premises Active Directory account exploit authorization validation flaws over a network to hijack identity synchronization mappings and gain administrative privileges inside the connected Microsoft Entra cloud tenant. Because Entra Connect updates ship outside standard Windows Update channels, administrators must apply the dedicated Entra Connect installer or verify auto-upgrade completion.
 
-Subverting developer source code repository platforms compromises intellectual property, source code confidentiality, and software build pipeline security. Because GitLab hosts core software repositories, enterprise source code, and deployment pipeline variables, an unauthorized GraphQL repository exposure allows threat actors to harvest API tokens, inspect private code bases, and plan downstream supply chain attacks.
+Subverting hybrid identity synchronization servers bridges on-premises directory compromises directly into cloud tenant takeovers. Because Microsoft Entra Connect synchronizes identities, password hashes, and group memberships between on-premises Active Directory and Entra ID, an authorization bypass permits threat actors to seize global cloud administrative control and compromise Microsoft 365 and Azure workloads.
 
-- Upgrade GitLab CE/EE self-managed server instances immediately to version 17.6.2, 17.5.4, or 17.4.6.
-- Restrict GraphQL API endpoint access to authenticated enterprise network ranges using application access gateways.
-- Inspect GraphQL query audit logs for anomalous bulk object fetching requests targeting private repository namespaces.
-- Force credential and access token rotations for accounts flagged with suspicious private repository access activity.
+- Upgrade Microsoft Entra Connect Sync servers immediately using the latest official Entra Connect installer package.
+- Audit on-premises Active Directory delegation permissions to restrict write access over synced user attributes and immutable IDs.
+- Inspect Microsoft Entra ID audit logs and Entra Connect synchronization logs for anomalous attribute modifications or unauthorized role assignments.
+- Enforce Privileged Identity Management PIM and phishing-resistant multi-factor authentication across all cloud administrative roles.
 
-DevSecOps platform defense requires rapid maintenance release deployment and strict API permission enforcement to ensure source code repositories and development pipelines remain insulated from unauthorized exposure exploits. #CodeDefence #GitLab #GraphQL #CVE2026149550 #DevSecOps #AppSec #SourceCodeSecurity #PatchManagement #CISA
+Hybrid identity bridge defense demands rapid Entra Connect installer updates and strict attribute write restrictions to ensure synchronization servers remain protected against cross-environment privilege escalation exploits. #CodeDefence #Microsoft #EntraConnect #EntraID #CVE202620961 #SyncJacking #PrivilegeEscalation #IAM #CloudSecurity #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
