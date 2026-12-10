@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Wed, 09 December 2026</title>
+  <title>Code Defence Intelligence Brief — Thu, 10 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Wed, 09 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Thu, 10 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Wed, 09 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Thu, 10 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>Active zero click exploitation targets critical Microsoft .NET Framework NemesIIS flaw CVE-2026-142748</title>
-  <link>https://codedefence.in/blog/2026/12/09/active-zero-click-exploitation-microsoft-dotnet-nemesiis-cve-2026-142748</link>
-  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/09/active-zero-click-exploitation-microsoft-dotnet-nemesiis-cve-2026-142748</guid>
+  <title>CISA adds Cisco Secure Email Gateway root command execution flaw CVE-2026-131530 to Known Exploited Vulnerabilities catalog</title>
+  <link>https://codedefence.in/blog/2026/12/10/cisa-adds-cisco-secure-email-gateway-rce-cve-2026-131530-to-kev</link>
+  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/10/cisa-adds-cisco-secure-email-gateway-rce-cve-2026-131530-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-142748</cd:cve>
-  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-131530</cd:cve>
+  <cd:mentions>@[Cisco](urn:li:organization:1063)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise web application security advisories published today confirm widespread active exploitation targeting internet-facing Windows web servers within hours of December Patch Tuesday disclosure. Unauthenticated remote threat actors exploit code injection flaws in the ASP.NET runtime compilation pipeline to achieve pre-authentication remote code execution.
+Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively exploited perimeter email security appliance vulnerability. Remote unauthenticated threat actors exploit command injection bugs in management services to execute arbitrary OS commands with root privileges.
 
-The emergency security bulletin addresses Microsoft .NET Framework vulnerability CVE-2026-142748 tracked as NemesIIS carrying a CVSS score of 9.8. Remote unauthenticated adversaries transmit specially crafted HTTP web requests to exposed Microsoft Internet Information Services IIS servers running ASP.NET applications on .NET Framework 3.5 and 4.6 or third-party frameworks utilizing the runtime compilation pipeline. Successful exploitation forces the IIS worker process to spawn Visual Basic compiler instances vbc.exe and execute arbitrary OS commands under web server privileges. Threat telemetry confirms active exploitation across hundreds of enterprise IIS servers worldwide immediately following patch publication.
+The emergency directive addresses Cisco Secure Email Gateway vulnerability CVE-2026-131530 carrying a CVSS score of 9.8. Remote unauthenticated adversaries send crafted network requests to exposed email gateway appliances, achieving full root execution on the underlying AsyncOS operating system. Threat intelligence advisories confirm active wild attacks where threat actors leverage root access to erase forensic logs and hide indicators of compromise. CISA established an urgent 72-hour compliance deadline of December 12 for Federal Civilian Executive Branch agencies to apply vendor security updates.
 
-Subverting internet-facing IIS and ASP.NET application servers compromises web application perimeter isolation, backend database connectors, and internal network segmentation. Because enterprise IIS servers host customer portals, financial APIs, and internal web applications, a zero-click pre-authentication remote code execution flaw permits threat actors to establish persistent web shells, harvest service credentials, and pivot across corporate Windows domains.
+Subverting perimeter email security gateways destroys corporate mail filtering boundaries, attachment sandboxing, and outbound message integrity. Because Cisco Secure Email Gateway inspects enterprise inbound and outbound email traffic, an unauthenticated root compromise permits threat actors to intercept executive communications, tamper with email routing policies, and pivot across internal networks.
 
-- Apply Microsoft December 2026 .NET Framework security updates immediately across all Windows and IIS application servers and restart affected hosts.
-- Hunt endpoint and server telemetry for anomalous execution of vbc.exe spawned by IIS worker processes w3wp.exe.
-- Restrict public internet exposure of non-essential ASP.NET endpoints using web application firewalls and network access control lists.
-- Audit web server directories and system event logs for unauthorized web shell creations or reconnaissance commands such as whoami, netstat, and net user.
+- Apply Cisco Secure Email Gateway software updates immediately across all physical and virtual AsyncOS appliances.
+- Restrict public internet exposure of administrative management interfaces using dedicated out-of-band management VLANs.
+- Conduct forensic verification for persistent root backdoors and rebuild appliances from verified images if compromise is suspected.
+- Force mandatory credential resets and rotate SSH keys, API tokens, and administrative passwords across managed email security appliances.
 
-Web application server security demands immediate .NET Framework patch deployment and process tree telemetry hunting to ensure internet-facing IIS infrastructure remains protected against zero-click code injection attacks. #CodeDefence #Microsoft #DotNet #NemesIIS #CVE2026142748 #IIS #RCE #ZeroClick #AppSec #PatchManagement #CISA
+Perimeter email gateway security demands rapid software update deployment and strict administrative interface isolation to ensure mail security infrastructure remains protected against unauthenticated root command execution exploits. #CodeDefence #Cisco #SecureEmailGateway #AsyncOS #CVE2026131530 #RCE #EmailSecurity #CISA #KEV #PerimeterSecurity #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>CISA orders federal agencies to mitigate exploited Exchange Server zero day CVE-2026-42897 by Thursday</title>
-  <link>https://codedefence.in/blog/2026/12/09/cisa-orders-mitigation-exploited-exchange-zero-day-cve-2026-42897</link>
-  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/09/cisa-orders-mitigation-exploited-exchange-zero-day-cve-2026-42897</guid>
+  <title>Active zero day exploitation targets F5 BIG-IP APM eval injection flaw CVE-2026-145717 added to CISA KEV</title>
+  <link>https://codedefence.in/blog/2026/12/10/active-zero-day-exploitation-targets-f5-bigip-apm-eval-injection-cve-2026-145717</link>
+  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/10/active-zero-day-exploitation-targets-f5-bigip-apm-eval-injection-cve-2026-145717</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-42897</cd:cve>
-  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-145717</cd:cve>
+  <cd:mentions>@[F5](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have issued an urgent compliance directive requiring immediate mitigation of an actively exploited on-premises mail server vulnerability. Unauthenticated remote threat actors exploit cross-site scripting flaws within Outlook Web Access OWA to hijack webmail sessions and compromise corporate email accounts.
+Application delivery and network perimeter security advisories published today warn of active wild exploitation targeting enterprise access policy controllers. Unauthenticated remote threat actors exploit improper neutralization of directives in dynamically evaluated code within the Traffic Management Microkernel TMM to achieve remote code execution.
 
-The emergency directive covers Microsoft Exchange Server vulnerability CVE-2026-42897 alongside companion OWA flaw CVE-2026-145693 carrying a CVSS score of 9.3. Threat intelligence scanning reveals over 5,400 internet-exposed Exchange Server instances remain vulnerable globally. Remote unauthenticated adversaries deliver crafted email payloads that execute arbitrary scripts inside victim webmail sessions, enabling attackers to read confidential messages and send unauthorized emails. CISA mandated a strict Thursday December 10 deadline for Federal Civilian Executive Branch agencies to apply Content Security Policy mitigations via Exchange Emergency Mitigation Service EEMS or the Exchange On-Premises Mitigation Tool EOMT script.
+The security bulletin covers F5 BIG-IP Access Policy Manager APM vulnerability CVE-2026-145717 carrying a CVSS score of 9.8. Remote unauthenticated adversaries transmit specially crafted requests to exposed BIG-IP APM virtual servers, executing arbitrary attacker-controlled code directly within the Traffic Management Microkernel. CISA added the vulnerability to the Known Exploited Vulnerabilities catalog with a mandatory compliance deadline of December 12 for federal civilian agencies, alongside companion F5 AI Guardrails SSRF flaw CVE-2026-144435 due December 23.
 
-Subverting on-premises Exchange Server infrastructure undermines executive communications, corporate identity trust, and sensitive document exchange. Because Exchange Server manages enterprise mail routing and hybrid directory integrations, an active OWA session hijacking vulnerability allows threat actors to intercept sensitive correspondence, conduct internal spear-phishing, and compromise enterprise accounts.
+Subverting edge application delivery controllers and access policy managers compromises zero trust session termination, SSL/TLS inspection, and perimeter traffic routing. Because F5 BIG-IP APM authenticates remote users and brokers access to internal web applications, an unauthenticated TMM code execution flaw permits threat actors to hijack active user sessions, extract TLS private keys, and pivot into corporate data centers.
 
-- Verify Exchange Emergency Mitigation Service EEMS rule deployment across all on-premises Exchange Server Subscription Edition deployments.
-- Execute the Exchange On-Premises Mitigation Tool script EOMT.ps1 with parameter CVE-2026-42897 across air-gapped or non-Edge Exchange servers.
-- Block OWA access from Internet Explorer and Microsoft Edge Internet Explorer Mode where Content Security Policy mitigations do not apply.
-- Plan immediate migration off end-of-life Exchange Server 2016 and 2019 systems that no longer receive security patches.
+- Upgrade F5 BIG-IP APM software installations immediately to patched maintenance builds across all hardware and virtual editions.
+- Restrict network exposure of BIG-IP management interfaces and enforce strict access control lists on self-IP addresses.
+- Inspect Traffic Management Microkernel logs and system audit trails for unexpected process executions or unauthorized configuration modifications.
+- Invalidate active APM user session tokens and rotate SSL/TLS certificates and administrative credentials on affected appliances.
 
-Enterprise messaging security requires immediate mitigation script enforcement and legacy server decommissioning to ensure corporate email infrastructure remains insulated from active OWA exploitation. #CodeDefence #Microsoft #ExchangeServer #OWA #CVE202642897 #CVE2026145693 #ZeroDay #EmailSecurity #CISA #KEV #AppSec #PatchManagement
+Application delivery controller defense requires immediate maintenance release deployment and strict network access control to ensure perimeter access gateways remain protected against unauthenticated eval injection exploits. #CodeDefence #F5 #BIGIP #APM #CVE2026145717 #EvalInjection #RCE #ZeroDay #PerimeterSecurity #CISA #KEV #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Microsoft patches publicly disclosed Entra Connect Sync privilege escalation flaw CVE-2026-20961</title>
-  <link>https://codedefence.in/blog/2026/12/09/microsoft-patches-entra-connect-sync-privilege-escalation-cve-2026-20961</link>
-  <pubDate>Wed, 09 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/09/microsoft-patches-entra-connect-sync-privilege-escalation-cve-2026-20961</guid>
+  <title>Attackers target Ivanti Neurons for ITSM insecure deserialization flaws CVE-2026-12744 and CVE-2026-12745 one day after patch</title>
+  <link>https://codedefence.in/blog/2026/12/10/attackers-target-ivanti-neurons-itsm-deserialization-cve-2026-12744-cve-2026-12745</link>
+  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/10/attackers-target-ivanti-neurons-itsm-deserialization-cve-2026-12744-cve-2026-12745</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-20961</cd:cve>
-  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-12744</cd:cve>
+  <cd:mentions>@[Ivanti](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Hybrid cloud identity security advisories published today highlight an emergency patch resolving a publicly disclosed SyncJacking privilege escalation vulnerability in directory synchronization infrastructure. Authenticated threat actors exploit incorrect authorization checks in Microsoft Entra Connect Sync to escalate from on-premises account permissions to cloud tenant administrator roles.
+Enterprise IT service management security advisories published today report active exploitation attempts targeting on-premises ticketing and workflow servers within 24 hours of vendor security patch release. Unauthenticated remote threat actors exploit insecure deserialization of untrusted data to achieve arbitrary remote code execution.
 
-The security bulletin details Microsoft Entra Connect vulnerability CVE-2026-20961 carrying a CVSS score of 7.2 released during Microsoft December 2026 Patch Tuesday updates. Threat actors possessing write privileges on a synchronized on-premises Active Directory account exploit authorization validation flaws over a network to hijack identity synchronization mappings and gain administrative privileges inside the connected Microsoft Entra cloud tenant. Because Entra Connect updates ship outside standard Windows Update channels, administrators must apply the dedicated Entra Connect installer or verify auto-upgrade completion.
+The threat warning covers Ivanti Neurons for ITSM versions prior to 2026.2 affected by critical CVSS 10.0 vulnerabilities CVE-2026-12744 and CVE-2026-12745. Remote unauthenticated adversaries transmit malicious serialized payloads to exposed ITSM application server endpoints, gaining full remote code execution privileges on the underlying server host. Threat intelligence telemetry confirms active exploitation probing across internet-facing ITSM installations immediately following patch disclosure.
 
-Subverting hybrid identity synchronization servers bridges on-premises directory compromises directly into cloud tenant takeovers. Because Microsoft Entra Connect synchronizes identities, password hashes, and group memberships between on-premises Active Directory and Entra ID, an authorization bypass permits threat actors to seize global cloud administrative control and compromise Microsoft 365 and Azure workloads.
+Subverting central IT service management platforms compromises enterprise change management workflows, CMDB asset inventories, and privileged service desk credentials. Because Ivanti Neurons for ITSM integrates with Active Directory, endpoint management tools, and cloud provisioning APIs, an unauthenticated deserialization RCE allows threat actors to harvest service account credentials and move laterally across corporate infrastructure.
 
-- Upgrade Microsoft Entra Connect Sync servers immediately using the latest official Entra Connect installer package.
-- Audit on-premises Active Directory delegation permissions to restrict write access over synced user attributes and immutable IDs.
-- Inspect Microsoft Entra ID audit logs and Entra Connect synchronization logs for anomalous attribute modifications or unauthorized role assignments.
-- Enforce Privileged Identity Management PIM and phishing-resistant multi-factor authentication across all cloud administrative roles.
+- Upgrade Ivanti Neurons for ITSM on-premises installations immediately to version 2026.2 or later patched builds.
+- Restrict public internet exposure of ITSM web portals using reverse proxies, web application firewalls, and VPN access controls.
+- Inspect ITSM application server logs and endpoint telemetry for anomalous outbound network connections or unexpected child process execution.
+- Rotate service account passwords, database connection strings, and API integration tokens stored within ITSM server configurations.
 
-Hybrid identity bridge defense demands rapid Entra Connect installer updates and strict attribute write restrictions to ensure synchronization servers remain protected against cross-environment privilege escalation exploits. #CodeDefence #Microsoft #EntraConnect #EntraID #CVE202620961 #SyncJacking #PrivilegeEscalation #IAM #CloudSecurity #AppSec #PatchManagement #CISA
+Enterprise service management security requires immediate patch deployment and strict portal access scoping to ensure ITSM application servers remain insulated from unauthenticated deserialization exploits. #CodeDefence #Ivanti #NeuronsITSM #CVE202612744 #CVE202612745 #Deserialization #RCE #CVSS10 #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
