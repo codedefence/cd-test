@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Thu, 10 December 2026</title>
+  <title>Code Defence Intelligence Brief — Fri, 11 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Thu, 10 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Fri, 11 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Thu, 10 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Fri, 11 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Fri, 11 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds Cisco Secure Email Gateway root command execution flaw CVE-2026-131530 to Known Exploited Vulnerabilities catalog</title>
-  <link>https://codedefence.in/blog/2026/12/10/cisa-adds-cisco-secure-email-gateway-rce-cve-2026-131530-to-kev</link>
-  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/10/cisa-adds-cisco-secure-email-gateway-rce-cve-2026-131530-to-kev</guid>
+  <title>Microsoft releases out-of-band patch for actively exploited Windows IIS zero-day CVE-2026-105519 added to CISA KEV</title>
+  <link>https://codedefence.in/blog/2026/12/11/microsoft-out-of-band-patch-windows-iis-zero-day-cve-2026-105519</link>
+  <pubDate>Fri, 11 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/11/microsoft-out-of-band-patch-windows-iis-zero-day-cve-2026-105519</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-131530</cd:cve>
-  <cd:mentions>@[Cisco](urn:li:organization:1063)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-105519</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated Known Exploited Vulnerabilities catalog directives under Binding Operational Directive 22-01, enforcing an emergency remediation order for an actively exploited perimeter email security appliance vulnerability. Remote unauthenticated threat actors exploit command injection bugs in management services to execute arbitrary OS commands with root privileges.
+Enterprise web server security bulletins published over the past 24 hours warn of active zero-day exploitation targeting Microsoft Internet Information Services IIS installations. Remote unauthenticated threat actors exploit an improper resolution of path equivalence weakness in IIS to bypass application access restrictions and execute arbitrary code over a network.
 
-The emergency directive addresses Cisco Secure Email Gateway vulnerability CVE-2026-131530 carrying a CVSS score of 9.8. Remote unauthenticated adversaries send crafted network requests to exposed email gateway appliances, achieving full root execution on the underlying AsyncOS operating system. Threat intelligence advisories confirm active wild attacks where threat actors leverage root access to erase forensic logs and hide indicators of compromise. CISA established an urgent 72-hour compliance deadline of December 12 for Federal Civilian Executive Branch agencies to apply vendor security updates.
+The emergency out-of-band security directive addresses Microsoft Windows IIS vulnerability CVE-2026-105519 carrying a CVSS score of 8.1 discovered during Microsoft's investigation of the NemesIIS .NET Framework flaw. Unauthenticated remote adversaries transmit specially crafted HTTP requests to exposed IIS applications utilizing ASP.NET Forms authentication and configuration-based access restrictions, enabling attackers to circumvent security controls, reach protected endpoints, or achieve remote code execution. CISA added the flaw to the Known Exploited Vulnerabilities catalog on December 10 with an urgent compliance deadline of December 13 for Federal Civilian Executive Branch agencies.
 
-Subverting perimeter email security gateways destroys corporate mail filtering boundaries, attachment sandboxing, and outbound message integrity. Because Cisco Secure Email Gateway inspects enterprise inbound and outbound email traffic, an unauthenticated root compromise permits threat actors to intercept executive communications, tamper with email routing policies, and pivot across internal networks.
+Subverting internet-facing Windows IIS web servers undermines application access boundaries, administrative portal isolation, and corporate network segmentation. Because IIS hosts business-critical enterprise portals, financial interfaces, and internal administrative applications, an unauthenticated path equivalence bypass permits threat actors to access restricted administrative panels, steal credentials, and pivot across internal Windows domains.
 
-- Apply Cisco Secure Email Gateway software updates immediately across all physical and virtual AsyncOS appliances.
-- Restrict public internet exposure of administrative management interfaces using dedicated out-of-band management VLANs.
-- Conduct forensic verification for persistent root backdoors and rebuild appliances from verified images if compromise is suspected.
-- Force mandatory credential resets and rotate SSH keys, API tokens, and administrative passwords across managed email security appliances.
+- Install Microsoft's December 10 out-of-band Windows security updates immediately across all affected Windows Server and client systems and reboot hosts to finalize protection.
+- Confirm that both the December 8 .NET Framework cumulative updates for NemesIIS and the December 10 Windows out-of-band patches are applied.
+- Restrict public internet reachability of sensitive IIS administrative paths and enforce Azure Front Door or perimeter WAF path normalization rules.
+- Audit IIS web logs, HTTPERR logs, and classic ASP.NET machine keys for signs of unauthorized access bypass or key exposure.
 
-Perimeter email gateway security demands rapid software update deployment and strict administrative interface isolation to ensure mail security infrastructure remains protected against unauthenticated root command execution exploits. #CodeDefence #Cisco #SecureEmailGateway #AsyncOS #CVE2026131530 #RCE #EmailSecurity #CISA #KEV #PerimeterSecurity #AppSec #PatchManagement
+Enterprise web server defense requires immediate out-of-band patch installation and host restarts to ensure internet-facing IIS infrastructure remains protected against active path equivalence exploits. #CodeDefence #Microsoft #WindowsIIS #CVE2026105519 #ZeroDay #RCE #CISA #KEV #AppSec #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Active zero day exploitation targets F5 BIG-IP APM eval injection flaw CVE-2026-145717 added to CISA KEV</title>
-  <link>https://codedefence.in/blog/2026/12/10/active-zero-day-exploitation-targets-f5-bigip-apm-eval-injection-cve-2026-145717</link>
-  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/10/active-zero-day-exploitation-targets-f5-bigip-apm-eval-injection-cve-2026-145717</guid>
+  <title>CISA adds actively exploited Fortinet FortiManager and FortiAnalyzer authentication bypass CVE-2026-147577 to KEV catalog</title>
+  <link>https://codedefence.in/blog/2026/12/11/cisa-adds-fortinet-fortimanager-auth-bypass-cve-2026-147577-to-kev</link>
+  <pubDate>Fri, 11 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/11/cisa-adds-fortinet-fortimanager-auth-bypass-cve-2026-147577-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-145717</cd:cve>
-  <cd:mentions>@[F5](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-147577</cd:cve>
+  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Application delivery and network perimeter security advisories published today warn of active wild exploitation targeting enterprise access policy controllers. Unauthenticated remote threat actors exploit improper neutralization of directives in dynamically evaluated code within the Traffic Management Microkernel TMM to achieve remote code execution.
+Federal cybersecurity authorities and network security advisories warn of active wild exploitation targeting centralized network security management appliances. Unauthenticated remote threat actors exploit an improper authentication flaw in the web administration interface to execute unauthorized code or commands via crafted HTTP or HTTPS requests.
 
-The security bulletin covers F5 BIG-IP Access Policy Manager APM vulnerability CVE-2026-145717 carrying a CVSS score of 9.8. Remote unauthenticated adversaries transmit specially crafted requests to exposed BIG-IP APM virtual servers, executing arbitrary attacker-controlled code directly within the Traffic Management Microkernel. CISA added the vulnerability to the Known Exploited Vulnerabilities catalog with a mandatory compliance deadline of December 12 for federal civilian agencies, alongside companion F5 AI Guardrails SSRF flaw CVE-2026-144435 due December 23.
+The emergency advisory covers Fortinet FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud versions 8.0.1, 8.0.2, and 7.6.8 affected by vulnerability CVE-2026-147577 carrying a CVSS score of 9.6. Remote unauthenticated adversaries transmit malformed requests to exposed administrative interfaces on TCP port 443, bypassing authentication validation to execute arbitrary commands on the appliance. Fortinet confirmed active wild attacks targeting FortiManager instances, prompting CISA to add the flaw to the Known Exploited Vulnerabilities catalog with a mandatory compliance deadline of December 13 for federal civilian agencies.
 
-Subverting edge application delivery controllers and access policy managers compromises zero trust session termination, SSL/TLS inspection, and perimeter traffic routing. Because F5 BIG-IP APM authenticates remote users and brokers access to internal web applications, an unauthenticated TMM code execution flaw permits threat actors to hijack active user sessions, extract TLS private keys, and pivot into corporate data centers.
+Subverting centralized firewall management and logging appliances compromises fleet-wide firewall policy integrity, VPN configurations, and network telemetry visibility. Because FortiManager orchestrates security policies across distributed FortiGate enterprise firewalls, an unauthenticated administrative command execution compromise enables threat actors to push malicious rules, harvest managed device credentials, and breach connected corporate sites.
 
-- Upgrade F5 BIG-IP APM software installations immediately to patched maintenance builds across all hardware and virtual editions.
-- Restrict network exposure of BIG-IP management interfaces and enforce strict access control lists on self-IP addresses.
-- Inspect Traffic Management Microkernel logs and system audit trails for unexpected process executions or unauthorized configuration modifications.
-- Invalidate active APM user session tokens and rotate SSL/TLS certificates and administrative credentials on affected appliances.
+- Upgrade Fortinet FortiManager, FortiAnalyzer, and Cloud editions immediately to fixed versions 8.0.3 or 7.6.9 and later.
+- Restrict administrative web interface HTTP and HTTPS access using local-in policies or trusted host lists on isolated management VLANs.
+- Hunt FortiManager file systems and system logs for indicators of compromise, unauthorized administrator accounts, and anomalous outbound connections.
+- Rotate credentials, API keys, and pre-shared secrets managed across connected FortiGate firewall fleets if exposure is detected.
 
-Application delivery controller defense requires immediate maintenance release deployment and strict network access control to ensure perimeter access gateways remain protected against unauthenticated eval injection exploits. #CodeDefence #F5 #BIGIP #APM #CVE2026145717 #EvalInjection #RCE #ZeroDay #PerimeterSecurity #CISA #KEV #AppSec #PatchManagement
+Centralized firewall management security demands immediate firmware upgrades and strict administrative interface isolation to ensure security orchestration appliances remain insulated from active authentication bypass exploits. #CodeDefence #Fortinet #FortiManager #FortiAnalyzer #CVE2026147577 #AuthBypass #RCE #CISA #KEV #NetworkSecurity #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Attackers target Ivanti Neurons for ITSM insecure deserialization flaws CVE-2026-12744 and CVE-2026-12745 one day after patch</title>
-  <link>https://codedefence.in/blog/2026/12/10/attackers-target-ivanti-neurons-itsm-deserialization-cve-2026-12744-cve-2026-12745</link>
-  <pubDate>Thu, 10 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/10/attackers-target-ivanti-neurons-itsm-deserialization-cve-2026-12744-cve-2026-12745</guid>
+  <title>Palo Alto Networks warns of active exploitation targeting PAN-OS SAML signature validation flaw CVE-2026-0342</title>
+  <link>https://codedefence.in/blog/2026/12/11/palo-alto-networks-warns-exploited-pan-os-saml-flaw-cve-2026-0342</link>
+  <pubDate>Fri, 11 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/11/palo-alto-networks-warns-exploited-pan-os-saml-flaw-cve-2026-0342</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-12744</cd:cve>
-  <cd:mentions>@[Ivanti](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-0342</cd:cve>
+  <cd:mentions>@[Palo Alto Networks](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise IT service management security advisories published today report active exploitation attempts targeting on-premises ticketing and workflow servers within 24 hours of vendor security patch release. Unauthenticated remote threat actors exploit insecure deserialization of untrusted data to achieve arbitrary remote code execution.
+Enterprise firewall security advisories published over the past 24 hours confirm active wild exploit attempts targeting next-generation firewalls and centralized management appliances configured with SAML authentication. Remote unauthenticated threat actors exploit improper cryptographic signature verification in SAML authentication profiles to trigger denial-of-service reboots and disrupt perimeter availability.
 
-The threat warning covers Ivanti Neurons for ITSM versions prior to 2026.2 affected by critical CVSS 10.0 vulnerabilities CVE-2026-12744 and CVE-2026-12745. Remote unauthenticated adversaries transmit malicious serialized payloads to exposed ITSM application server endpoints, gaining full remote code execution privileges on the underlying server host. Threat intelligence telemetry confirms active exploitation probing across internet-facing ITSM installations immediately following patch disclosure.
+The security bulletin details Palo Alto Networks PAN-OS and Panorama vulnerability CVE-2026-0342 carrying a CVSS score of 8.3. Unauthenticated remote adversaries transmit crafted SAML assertions to GlobalProtect portals, gateways, Captive Portals, or management interfaces configured with active SAML authentication profiles. Repeated exploitation attempts force affected PA-Series, VM-Series, and Panorama appliances to reboot and enter maintenance mode, disrupting enterprise remote access and perimeter traffic inspection. CISA added the flaw to the Known Exploited Vulnerabilities catalog on December 10 with a federal remediation deadline of December 24.
 
-Subverting central IT service management platforms compromises enterprise change management workflows, CMDB asset inventories, and privileged service desk credentials. Because Ivanti Neurons for ITSM integrates with Active Directory, endpoint management tools, and cloud provisioning APIs, an unauthenticated deserialization RCE allows threat actors to harvest service account credentials and move laterally across corporate infrastructure.
+Subverting perimeter firewall SAML authentication services undermines enterprise VPN availability, remote workforce connectivity, and edge network resilience. Because Palo Alto Networks firewalls terminate GlobalProtect remote access tunnels and enforce perimeter segmentation, repeated forced maintenance-mode reboots can sever critical business operations and create security gaps during failover states.
 
-- Upgrade Ivanti Neurons for ITSM on-premises installations immediately to version 2026.2 or later patched builds.
-- Restrict public internet exposure of ITSM web portals using reverse proxies, web application firewalls, and VPN access controls.
-- Inspect ITSM application server logs and endpoint telemetry for anomalous outbound network connections or unexpected child process execution.
-- Rotate service account passwords, database connection strings, and API integration tokens stored within ITSM server configurations.
+- Upgrade PAN-OS on PA-Series, VM-Series, and Panorama appliances immediately to patched maintenance releases.
+- Restrict management interface and User-ID Captive Portal access strictly to trusted internal administrative IP addresses.
+- Switch GlobalProtect portals, gateways, and management interfaces temporarily to non-SAML authentication profiles if immediate patching is delayed.
+- Enable PAN-OS Shield on PAN-OS 12.2.4 and later releases and apply Threat Prevention signatures on management-bound traffic.
 
-Enterprise service management security requires immediate patch deployment and strict portal access scoping to ensure ITSM application servers remain insulated from unauthenticated deserialization exploits. #CodeDefence #Ivanti #NeuronsITSM #CVE202612744 #CVE202612745 #Deserialization #RCE #CVSS10 #AppSec #PatchManagement #CISA
+Perimeter firewall resilience requires rapid PAN-OS software updates and strict management plane scoping to ensure enterprise gateways remain protected against active SAML signature validation exploits. #CodeDefence #PaloAltoNetworks #PANOS #GlobalProtect #CVE20260342 #SAML #PerimeterSecurity #CISA #KEV #NetworkSecurity #PatchManagement
   ]]></description>
 </item>
 
