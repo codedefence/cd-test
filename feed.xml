@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Sat, 12 December 2026</title>
+  <title>Code Defence Intelligence Brief — Sun, 13 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Sat, 12 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Sun, 13 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Sat, 12 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Sat, 12 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Sun, 13 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>Hackers exploit critical Vite flaw CVE-2026-140097 to deploy Havoc C2 backdoors and steal AI and cloud credentials</title>
-  <link>https://codedefence.in/blog/2026/12/12/hackers-exploit-vite-flaw-cve-2026-140097-deploy-havoc-c2</link>
-  <pubDate>Sat, 12 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/12/hackers-exploit-vite-flaw-cve-2026-140097-deploy-havoc-c2</guid>
+  <title>CISA enforces December 13 federal deadline for exploited Windows IIS zero-day CVE-2026-105519 and FortiManager bypass CVE-2026-147577</title>
+  <link>https://codedefence.in/blog/2026/12/13/cisa-enforces-december-13-deadline-windows-iis-cve-2026-105519-fortimanager-cve-2026-147577</link>
+  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/13/cisa-enforces-december-13-deadline-windows-iis-cve-2026-105519-fortimanager-cve-2026-147577</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-140097</cd:cve>
-  <cd:mentions>@[Vite](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-105519</cd:cve>
+  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[Microsoft](urn:li:organization:1035)‚ @[Fortinet](urn:li:organization:15161044)</cd:mentions>
   <description><![CDATA[
-Application security and threat intelligence advisories published over the past 24 hours confirm widespread active exploitation targeting network-exposed Vite frontend development servers across more than 700 cloud and VPS hosts. Unauthenticated remote threat actors exploit an improper encoding or escaping of output vulnerability in module identifier handling to inject arbitrary code and deploy persistent Havoc C2 implants.
+Federal cybersecurity compliance directives reach their mandatory remediation deadline today under Binding Operational Directive 22-01 for two actively exploited enterprise perimeter vulnerabilities. Remote unauthenticated threat actors exploit path equivalence flaws in Microsoft Internet Information Services IIS and administrative authentication bypass weaknesses in Fortinet FortiManager and FortiAnalyzer to achieve remote code execution.
 
-The threat warning covers Vite vulnerability CVE-2026-140097 affecting vite and vite-plus packages exposed to the network via the --host or server.host configuration options. Remote unauthenticated adversaries transmit crafted module identifier requests to exposed development endpoints, executing arbitrary Node.js code to extract environment variables, install persistent backdoors, inject SSH keys, and attempt root privilege escalation through Docker sockets. Threat telemetry indicates attackers are specifically harvesting OpenAI, Anthropic, and Gemini API keys alongside AWS, GCP, Kubernetes, and GitHub tokens.
+The compliance milestone enforces mandatory remediation for Microsoft Windows IIS vulnerability CVE-2026-105519 carrying a CVSS score of 8.1 alongside Fortinet FortiManager and FortiAnalyzer vulnerability CVE-2026-147577 carrying a CVSS score of 9.6. Scanning telemetry indicates roughly 72,000 IIS hosts exhibit login configurations consistent with the exploitable Forms authentication bypass, while threat actors actively target exposed FortiManager web interfaces on TCP port 443 to execute unauthorized commands and establish persistence. Both flaws were added to the CISA Known Exploited Vulnerabilities catalog with an accelerated December 13 deadline for Federal Civilian Executive Branch agencies.
 
-Subverting frontend build and development servers compromises cloud infrastructure access tokens, AI model API keys, and source code repository credentials. Because modern engineering teams run Vite servers on cloud virtual machines and container clusters with broad developer permissions, an unauthenticated remote code execution flaw permits threat actors to hijack cloud tenants and pivot into production CI/CD pipelines.
+Subverting internet-facing IIS web applications and centralized firewall management appliances compromises corporate perimeter segmentation, application access boundaries, and fleet-wide firewall policy control. Because IIS servers host critical web portals and FortiManager orchestrates security policies across distributed enterprise firewalls, unauthenticated remote code execution on either platform enables attackers to pivot directly into core internal networks.
 
-- Upgrade vite npm packages immediately to patched versions 8.3.7, 8.2.5, 8.1.7, 7.3.8, or 6.4.6, and upgrade vite-plus to 1.5.1.
-- Disable public network binding on Vite development servers by removing the --host flag and restricting server.host to localhost interfaces.
-- Audit cloud server processes, Node.js runtime hooks, and authorized_keys files for unauthorized SSH keys or Havoc C2 payloads.
-- Rotate all exposed environment variables, AI provider API keys, Kubernetes configurations, and cloud provider access tokens on affected hosts.
+- Verify installation of Microsoft December 10 out-of-band Windows security updates and complete system restarts across all IIS hosts.
+- Confirm Fortinet FortiManager, FortiAnalyzer, and Cloud editions are upgraded to patched releases 8.0.3 or 7.6.9 and later.
+- Rotate all ASP.NET cryptographic machine keys in web.config files and reset credentials managed across FortiGate firewall fleets.
+- Restrict administrative web interfaces strictly to isolated out-of-band management VLANs and monitor HTTPERR and system logs for exploit artifacts.
 
-Frontend development infrastructure defense requires immediate package upgrades and strict localhost binding enforcement to ensure build environments remain protected against unauthenticated code injection exploits. #CodeDefence #Vite #CVE2026140097 #RCE #HavocC2 #DevSecOps #CloudSecurity #AppSec #PatchManagement #CISA
+Enterprise perimeter resilience demands strict adherence to accelerated remediation deadlines and post-patch credential rotation to ensure web servers and firewall orchestrators remain insulated from persistent access. #CodeDefence #CISA #KEV #Microsoft #WindowsIIS #Fortinet #FortiManager #CVE2026105519 #CVE2026147577 #RCE #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Attackers begin probing Microsoft IIS2Bleed flaw CVE-2026-145705 as NemesIIS attacks surpass 3,200 servers</title>
-  <link>https://codedefence.in/blog/2026/12/12/attackers-probe-microsoft-iis2bleed-cve-2026-145705-nemesiis-surge</link>
-  <pubDate>Sat, 12 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/12/attackers-probe-microsoft-iis2bleed-cve-2026-145705-nemesiis-surge</guid>
+  <title>Unpatched critical vulnerabilities in orjson Python library expose AI and cloud services to remote code execution</title>
+  <link>https://codedefence.in/blog/2026/12/13/unpatched-critical-orjson-python-library-flaws-rce</link>
+  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/13/unpatched-critical-orjson-python-library-flaws-rce</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-145705</cd:cve>
-  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-111186</cd:cve>
+  <cd:mentions>@[Python Software Foundation](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise web server security advisories published over the past 24 hours report active reconnaissance probing targeting the Microsoft IIS information disclosure flaw tracked as IIS2Bleed alongside surging NemesIIS exploitation across more than 3,240 servers worldwide. Remote unauthenticated threat actors target exposed Internet Information Services instances to extract ASP.NET cryptographic machine keys and achieve remote code execution.
+Software supply chain security advisories highlighted over the weekend warn of five unpatched high-severity and critical vulnerabilities in orjson, a high-performance Rust-backed JSON serialization library downloaded more than 238 million times monthly across Python ecosystems. Remote unauthenticated threat actors exploit memory corruption and hash collision flaws during JSON parsing and serialization to bypass authorization checks, leak sensitive memory, or execute arbitrary code.
 
-The security alert details Microsoft IIS vulnerability CVE-2026-145705 tracked as IIS2Bleed alongside actively exploited .NET Framework flaw CVE-2026-142748 and Windows IIS path equivalence flaw CVE-2026-105519. Threat telemetry confirms nearly 24,000 exploitation attempts targeting NemesIIS within 48 hours of disclosure, while adversaries simultaneously probe internet-facing IIS servers for IIS2Bleed to leak cryptographic machine keys stored inside web.config files. Under certain IIS configurations, disclosing ASP.NET machine keys permits attackers to forge ViewState payloads and execute arbitrary code remotely.
+The security research disclosure details unpatched flaws affecting orjson versions 2.0.10 through 3.13.0, including array serialization bounds checking flaw CVE-2026-111186, use-after-free deserialization bug CVE-2026-111189, nested array and NumPy heap buffer overflows CVE-2026-120505 and CVE-2026-120506, and hash collision key substitution flaw CVE-2026-111182. Because over 3,000 Python packages depend directly on orjson and 17,000 depend on it indirectly across FastAPI web backends, AI inference APIs, and data pipelines, untrusted JSON payloads sent to exposed endpoints can trigger arbitrary code execution or cross-request memory disclosure.
 
-Subverting internet-facing Windows IIS web servers compromises cryptographic key confidentiality, web application session integrity, and corporate domain segmentation. Because enterprise IIS servers host customer portals, financial APIs, and internal web applications, leaking ASP.NET machine keys allows threat actors to bypass security patches and retain persistent remote code execution capabilities.
+Subverting foundational JSON serialization libraries inside modern Python web frameworks and AI microservices compromises API request integrity, tenant memory isolation, and backend compute hosts. Because enterprise AI platforms and cloud APIs rely on orjson to parse external untrusted JSON inputs at scale, unpatched memory bounds and hash collision flaws expose internet-facing services to remote takeover.
 
-- Apply Microsoft's December 2026 Windows and .NET Framework cumulative and out-of-band security updates immediately across all IIS hosts.
-- Rotate all ASP.NET cryptographic machine keys validationKey and decryptionKey stored in web.config files across affected web applications.
-- Inspect IIS access logs and HTTPERR telemetry for reconnaissance probes targeting configuration files or anomalous ViewState deserialization requests.
-- Enforce perimeter Web Application Firewall rules and restrict direct internet exposure of administrative IIS web applications.
+- Inventory Python applications, container images, and AI inference microservices for direct or transitive dependencies on orjson versions up to 3.13.0.
+- Enforce strict JSON schema validation, payload size limits, and key uniqueness checks at API gateways before passing untrusted input to orjson.
+- Replace orjson temporarily with standard library json or alternative maintained serializers in internet-facing endpoints processing untrusted user input until upstream patches ship.
+- Monitor Python microservice crash telemetry and container runtime logs for segmentation faults or anomalous memory corruption events.
 
-Enterprise web infrastructure security demands both immediate December patch deployment and cryptographic machine key rotation to ensure IIS web servers remain insulated from key disclosure and remote code execution chains. #CodeDefence #Microsoft #IIS2Bleed #NemesIIS #CVE2026145705 #CVE2026142748 #ASPNET #AppSec #PatchManagement #CISA
+Software supply chain security requires rapid dependency mapping and strict input schema enforcement to ensure Python web backends and AI pipelines remain protected while upstream library fixes are pending. #CodeDefence #Python #orjson #CVE2026111186 #CVE2026111182 #SupplyChainSecurity #AppSec #CloudSecurity #DevSecOps #VulnerabilityManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Fortinet warns of critical FortiWeb path traversal authentication bypass CVE-2026-142383 alongside FortiManager patches</title>
-  <link>https://codedefence.in/blog/2026/12/12/fortinet-warns-critical-fortiweb-auth-bypass-cve-2026-142383</link>
-  <pubDate>Sat, 12 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/12/fortinet-warns-critical-fortiweb-auth-bypass-cve-2026-142383</guid>
+  <title>Fortinet discloses critical FortiManager and FortiAnalyzer clusterd path traversal RCE flaw CVE-2026-149137</title>
+  <link>https://codedefence.in/blog/2026/12/13/fortinet-discloses-critical-fortimanager-clusterd-rce-cve-2026-149137</link>
+  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/13/fortinet-discloses-critical-fortimanager-clusterd-rce-cve-2026-149137</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-142383</cd:cve>
+  <cd:cve>CVE-2026-149137</cd:cve>
   <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Perimeter web application firewall security bulletins highlighted over the past 24 hours warn of a critical authentication bypass flaw affecting Fortinet FortiWeb appliances alongside emergency patches for FortiManager and FortiAnalyzer. Remote unauthenticated threat actors exploit a path traversal weakness in the graphical user interface component to execute administrative requests without credentials.
+Network infrastructure security advisories emphasize urgent patching for a companion critical remote code execution vulnerability affecting Fortinet centralized management and logging appliances alongside ongoing active attacks. Unauthenticated remote threat actors exploit a path traversal weakness in the cluster synchronization daemon clusterd to execute arbitrary code or system commands via specially crafted packets.
 
-The threat advisory covers Fortinet FortiWeb vulnerability CVE-2026-142383 carrying a CVSS score of 9.8, disclosed alongside actively exploited FortiManager flaw CVE-2026-147577 and remote code execution flaw CVE-2026-149137. Remote unauthenticated adversaries transmit specially crafted HTTP or HTTPS requests containing path traversal sequences to exposed FortiWeb GUI management endpoints, bypassing authentication validation to execute arbitrary administrative actions on the web application firewall appliance.
+The security bulletin covers Fortinet FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud releases prior to 8.0.2, 7.6.8, 7.4.12, and 7.2.13 affected by vulnerability CVE-2026-149137 carrying a CVSS score of 9.8, alongside OFTP authentication flaw CVE-2026-149136. Remote unauthenticated adversaries transmit malformed network packets to exposed cluster communication services, bypassing security controls to execute arbitrary OS commands with administrative privileges on the appliance.
 
-Subverting edge web application firewalls compromises upstream web traffic filtering, SSL/TLS termination keys, and application layer security policies. Because FortiWeb sits directly in front of enterprise web portals and APIs to block malicious traffic, an unauthenticated administrative bypass enables threat actors to disable WAF signatures, intercept decrypted web traffic, and pivot into backend servers.
+Subverting high-availability clustering and telemetry synchronization services across centralized firewall management appliances compromises network orchestration integrity and cross-site security boundaries. Because FortiManager and FortiAnalyzer cluster nodes synchronize configuration databases and security logs across enterprise data centers, an unauthenticated clusterd remote code execution flaw allows threat actors to seize full control over management clusters.
 
-- Upgrade Fortinet FortiWeb appliances immediately to patched firmware builds addressing CVE-2026-142383.
-- Restrict administrative GUI access on FortiWeb appliances strictly to isolated out-of-band management VLANs and trusted administrator IP addresses.
-- Audit FortiWeb system configuration logs and administrator account lists for unauthorized policy changes or newly created admin users.
-- Rotate SSL/TLS certificates, API keys, and administrative credentials stored on internet-accessible FortiWeb deployments.
+- Upgrade FortiManager, FortiAnalyzer, and Cloud deployments immediately to versions 8.0.3 or 7.6.9 and later to remediate both CVE-2026-149137 and CVE-2026-147577.
+- Restrict access to cluster synchronization ports and management interfaces strictly to trusted peer appliance IP addresses and isolated management VLANs.
+- Inspect clusterd daemon logs and system process trees for anomalous packet handling errors or unauthorized administrative shell activity.
+- Audit high-availability cluster configurations and rotate pre-shared cluster authentication secrets across distributed management nodes.
 
-Web application firewall defense requires rapid firmware deployment and strict management plane network isolation to ensure perimeter security appliances remain protected against unauthenticated path traversal exploits. #CodeDefence #Fortinet #FortiWeb #CVE2026142383 #AuthBypass #PathTraversal #WAF #NetworkSecurity #PatchManagement #CISA
+Enterprise network management defense requires full patch alignment across cluster synchronization services and strict network segmentation to ensure centralized security appliances remain protected against unauthenticated packet exploits. #CodeDefence #Fortinet #FortiManager #FortiAnalyzer #CVE2026149137 #RCE #PathTraversal #NetworkSecurity #PatchManagement #CISA
   ]]></description>
 </item>
 
