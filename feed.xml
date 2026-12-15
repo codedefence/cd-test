@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Sun, 13 December 2026</title>
+  <title>Code Defence Intelligence Brief — Tue, 15 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Sun, 13 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Tue, 15 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Sun, 13 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Tue, 15 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA enforces December 13 federal deadline for exploited Windows IIS zero-day CVE-2026-105519 and FortiManager bypass CVE-2026-147577</title>
-  <link>https://codedefence.in/blog/2026/12/13/cisa-enforces-december-13-deadline-windows-iis-cve-2026-105519-fortimanager-cve-2026-147577</link>
-  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/13/cisa-enforces-december-13-deadline-windows-iis-cve-2026-105519-fortimanager-cve-2026-147577</guid>
+  <title>Suspected AI agent exploits critical Citrix NetScaler SVM flaw CVE-2026-141110 to steal appliance configs in six-hour attack</title>
+  <link>https://codedefence.in/blog/2026/12/15/suspected-ai-agent-exploits-citrix-netscaler-svm-flaw-cve-2026-141110</link>
+  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/15/suspected-ai-agent-exploits-citrix-netscaler-svm-flaw-cve-2026-141110</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-105519</cd:cve>
-  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[Microsoft](urn:li:organization:1035)‚ @[Fortinet](urn:li:organization:15161044)</cd:mentions>
+  <cd:cve>CVE-2026-141110</cd:cve>
+  <cd:mentions>@[Citrix](urn:li:organization:1744)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity compliance directives reach their mandatory remediation deadline today under Binding Operational Directive 22-01 for two actively exploited enterprise perimeter vulnerabilities. Remote unauthenticated threat actors exploit path equivalence flaws in Microsoft Internet Information Services IIS and administrative authentication bypass weaknesses in Fortinet FortiManager and FortiAnalyzer to achieve remote code execution.
+Enterprise network perimeter threat intelligence reports published over the past 24 hours confirm active wild exploitation targeting newly patched Citrix NetScaler SDX Service VM management interfaces. A suspected autonomous agentic threat actor leveraged rotating IP addresses to exploit CVE-2026-141110, harvest configuration files, and traverse internal enterprise segments within a six-hour intrusion window.
 
-The compliance milestone enforces mandatory remediation for Microsoft Windows IIS vulnerability CVE-2026-105519 carrying a CVSS score of 8.1 alongside Fortinet FortiManager and FortiAnalyzer vulnerability CVE-2026-147577 carrying a CVSS score of 9.6. Scanning telemetry indicates roughly 72,000 IIS hosts exhibit login configurations consistent with the exploitable Forms authentication bypass, while threat actors actively target exposed FortiManager web interfaces on TCP port 443 to execute unauthorized commands and establish persistence. Both flaws were added to the CISA Known Exploited Vulnerabilities catalog with an accelerated December 13 deadline for Federal Civilian Executive Branch agencies.
+The threat warning covers Citrix NetScaler SVM vulnerability CVE-2026-141110 carrying a CVSS v4.0 score of 9.4 alongside companion NetScaler ADC and Gateway memory overflow vulnerabilities CVE-2026-141111, CVE-2026-141112, and CVE-2026-141113 addressed under Citrix security bulletin CTX697390. Remote unauthenticated adversaries with network reachability to the NetScaler Service VM management interface exploit the flaw to execute unauthorized commands and extract appliance configuration archives containing LDAP bind credentials, SSL private keys, and session secrets. Threat telemetry shows rapid command sequencing characteristic of AI-orchestrated offensive tooling.
 
-Subverting internet-facing IIS web applications and centralized firewall management appliances compromises corporate perimeter segmentation, application access boundaries, and fleet-wide firewall policy control. Because IIS servers host critical web portals and FortiManager orchestrates security policies across distributed enterprise firewalls, unauthenticated remote code execution on either platform enables attackers to pivot directly into core internal networks.
+Subverting perimeter application delivery controllers and SDX management interfaces compromises corporate VPN termination, SSL/TLS key confidentiality, and internal Active Directory authentication bridges. Because NetScaler Gateway and SDX appliances broker remote access across enterprise data centers, stolen configuration files expose domain credentials and network topology for immediate lateral movement.
 
-- Verify installation of Microsoft December 10 out-of-band Windows security updates and complete system restarts across all IIS hosts.
-- Confirm Fortinet FortiManager, FortiAnalyzer, and Cloud editions are upgraded to patched releases 8.0.3 or 7.6.9 and later.
-- Rotate all ASP.NET cryptographic machine keys in web.config files and reset credentials managed across FortiGate firewall fleets.
-- Restrict administrative web interfaces strictly to isolated out-of-band management VLANs and monitor HTTPERR and system logs for exploit artifacts.
+- Upgrade Citrix NetScaler ADC, NetScaler Gateway, and NetScaler SVM immediately to fixed builds 14.1-73.64 or 13.1-64.43 and later, and upgrade NetScaler Console to 14.1-74.36.
+- Isolate NetScaler NSIP, SVM, and Console management interfaces strictly behind dedicated out-of-band administration networks and firewall access control lists.
+- Audit NetScaler SDX Service VM logs, bash history, and configuration directories for unauthorized archive creation or anomalous rotating IP access.
+- Rotate all LDAP service account passwords, RADIUS shared secrets, SSL/TLS private keys, and administrative credentials stored within NetScaler configurations.
 
-Enterprise perimeter resilience demands strict adherence to accelerated remediation deadlines and post-patch credential rotation to ensure web servers and firewall orchestrators remain insulated from persistent access. #CodeDefence #CISA #KEV #Microsoft #WindowsIIS #Fortinet #FortiManager #CVE2026105519 #CVE2026147577 #RCE #PatchManagement
+Perimeter gateway defense demands immediate firmware alignment across both data plane instances and SDX management VMs alongside strict management plane isolation to ensure remote access appliances remain insulated from autonomous exploitation. #CodeDefence #Citrix #NetScaler #CVE2026141110 #CVE2026141111 #PerimeterSecurity #AgenticAI #NetworkSecurity #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Unpatched critical vulnerabilities in orjson Python library expose AI and cloud services to remote code execution</title>
-  <link>https://codedefence.in/blog/2026/12/13/unpatched-critical-orjson-python-library-flaws-rce</link>
-  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/13/unpatched-critical-orjson-python-library-flaws-rce</guid>
+  <title>Self-spreading NemesIIS Autohunt worm exploits critical ASP.NET RCE flaw CVE-2026-142748 to infect Microsoft IIS servers</title>
+  <link>https://codedefence.in/blog/2026/12/15/self-spreading-nemesiis-autohunt-worm-exploits-aspnet-rce-cve-2026-142748</link>
+  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/15/self-spreading-nemesiis-autohunt-worm-exploits-aspnet-rce-cve-2026-142748</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-111186</cd:cve>
+  <cd:cve>CVE-2026-142748</cd:cve>
+  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[ESET](urn:li:organization:28127)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <description><![CDATA[
+Enterprise web server threat intelligence advisories published over the past 24 hours reveal a self-propagating worm dubbed NemesIIS Autohunt actively scanning the internet and infecting unpatched Microsoft IIS and ASP.NET servers. Remote unauthenticated threat actors exploit the critical .NET Framework runtime compilation flaw CVE-2026-142748 to automate target discovery, establish persistence, and deploy secondary malware payloads at scale.
+
+The threat analysis covers Microsoft .NET Framework vulnerability CVE-2026-142748 carrying a CVSS score of 9.8, with compromised installations already exceeding 3,395 servers across more than 3,060 organizations. According to ESET telemetry, the worm selects target /16 IPv4 blocks across 74 countries, scans TCP ports 80 and 443 using 512 concurrent threads to fingerprint classic ASP.NET endpoints on .NET Framework 3.5 and 4.x, and fires single-request unauthenticated RCE payloads to download next-stage implants. Simultaneously, CISA updated its emergency directive on December 14 with new Microsoft forensic guidance for both CVE-2026-142748 and Windows IIS flaw CVE-2026-105519.
+
+Subverting internet-facing Windows IIS servers through automated worm propagation compromises customer portals, Exchange and SharePoint web frontends, and internal corporate Windows domains. Because classic ASP.NET runs silently across many Windows Server roles including file and management servers, automated high-thread scanning rapidly converts unpatched hosts into lateral movement staging nodes.
+
+- Install Microsoft's December 8 .NET Framework security updates and December 10 out-of-band Windows IIS patches immediately across all Windows Server 2012 through 2025 hosts and reboot systems.
+- Rotate all ASP.NET cryptographic machine keys in web.config files after patching and restart IIS services to invalidate stolen keys.
+- Hunt Windows server telemetry for w3wp.exe spawning vbc.exe, unauthorized scheduled tasks, web shells, and outbound downloader traffic.
+- Block unauthenticated external access to non-essential IIS servers and enforce perimeter Web Application Firewall rules blocking anomalous ASP.NET compilation requests.
+
+Enterprise web infrastructure defense requires immediate cumulative patch installation, post-patch cryptographic key rotation, and behavioral process hunting to ensure Windows servers remain protected against self-spreading worm infections. #CodeDefence #Microsoft #NemesIIS #CVE2026142748 #CVE2026105519 #IIS #ASPNET #CISA #KEV #AppSec #PatchManagement
+  ]]></description>
+</item>
+
+<item>
+  <title>Unpatched critical arbitrary file write flaw CVE-2026-65320 in Python fastcore library exposes AI pipelines to RCE</title>
+  <link>https://codedefence.in/blog/2026/12/15/unpatched-critical-arbitrary-file-write-cve-2026-65320-python-fastcore</link>
+  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/15/unpatched-critical-arbitrary-file-write-cve-2026-65320-python-fastcore</guid>
+  <cd:severity>HIGH</cd:severity>
+  <cd:cve>CVE-2026-65320</cd:cve>
   <cd:mentions>@[Python Software Foundation](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Software supply chain security advisories highlighted over the weekend warn of five unpatched high-severity and critical vulnerabilities in orjson, a high-performance Rust-backed JSON serialization library downloaded more than 238 million times monthly across Python ecosystems. Remote unauthenticated threat actors exploit memory corruption and hash collision flaws during JSON parsing and serialization to bypass authorization checks, leak sensitive memory, or execute arbitrary code.
+Software supply chain security advisories highlighted over the past 24 hours warn of a zero-day path traversal and arbitrary file write vulnerability remaining unpatched for nearly five months in fastcore, a foundational Python library downloaded more than 19 million times monthly across AI and data science ecosystems. Remote unauthenticated threat actors exploit unsafe archive extraction routines to overwrite arbitrary files and achieve remote code execution.
 
-The security research disclosure details unpatched flaws affecting orjson versions 2.0.10 through 3.13.0, including array serialization bounds checking flaw CVE-2026-111186, use-after-free deserialization bug CVE-2026-111189, nested array and NumPy heap buffer overflows CVE-2026-120505 and CVE-2026-120506, and hash collision key substitution flaw CVE-2026-111182. Because over 3,000 Python packages depend directly on orjson and 17,000 depend on it indirectly across FastAPI web backends, AI inference APIs, and data pipelines, untrusted JSON payloads sent to exposed endpoints can trigger arbitrary code execution or cross-request memory disclosure.
+The security alert details unpatched vulnerability CVE-2026-65320 affecting fastcore archive handling utilities utilized by major machine learning frameworks and tooling including fast.ai, fastdownload, ghapi, Kaggle, and Google Colab workflows. When an application processes a maliciously crafted TAR archive containing path traversal sequences, fastcore writes attacker-controlled files outside the intended extraction directory. Successful exploitation permits adversaries to overwrite application source files, SSH authorized_keys, or startup scripts to execute arbitrary code on compute hosts.
 
-Subverting foundational JSON serialization libraries inside modern Python web frameworks and AI microservices compromises API request integrity, tenant memory isolation, and backend compute hosts. Because enterprise AI platforms and cloud APIs rely on orjson to parse external untrusted JSON inputs at scale, unpatched memory bounds and hash collision flaws expose internet-facing services to remote takeover.
+Subverting core Python utility libraries inside AI training clusters, notebook environments, and automated data ingestion pipelines compromises model integrity, cloud compute credentials, and enterprise source repositories. Because AI engineering workflows routinely ingest third-party datasets and packaged archives, an unpatched path traversal file write exposes backend compute nodes to full takeover.
 
-- Inventory Python applications, container images, and AI inference microservices for direct or transitive dependencies on orjson versions up to 3.13.0.
-- Enforce strict JSON schema validation, payload size limits, and key uniqueness checks at API gateways before passing untrusted input to orjson.
-- Replace orjson temporarily with standard library json or alternative maintained serializers in internet-facing endpoints processing untrusted user input until upstream patches ship.
-- Monitor Python microservice crash telemetry and container runtime logs for segmentation faults or anomalous memory corruption events.
+- Audit Python virtual environments, Jupyter notebook servers, and AI training containers for direct or transitive dependencies on fastcore.
+- Enforce strict archive member path validation using Python's tarfile data_filter parameter before extracting any untrusted TAR archives.
+- Restrict filesystem write permissions for Python runtime service accounts and isolate notebook and model training workloads inside ephemeral sandboxed containers.
+- Monitor file integrity telemetry across application directories and user home folders for unauthorized file modifications following archive ingestion.
 
-Software supply chain security requires rapid dependency mapping and strict input schema enforcement to ensure Python web backends and AI pipelines remain protected while upstream library fixes are pending. #CodeDefence #Python #orjson #CVE2026111186 #CVE2026111182 #SupplyChainSecurity #AppSec #CloudSecurity #DevSecOps #VulnerabilityManagement
-  ]]></description>
-</item>
-
-<item>
-  <title>Fortinet discloses critical FortiManager and FortiAnalyzer clusterd path traversal RCE flaw CVE-2026-149137</title>
-  <link>https://codedefence.in/blog/2026/12/13/fortinet-discloses-critical-fortimanager-clusterd-rce-cve-2026-149137</link>
-  <pubDate>Sun, 13 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/13/fortinet-discloses-critical-fortimanager-clusterd-rce-cve-2026-149137</guid>
-  <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-149137</cd:cve>
-  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
-  <description><![CDATA[
-Network infrastructure security advisories emphasize urgent patching for a companion critical remote code execution vulnerability affecting Fortinet centralized management and logging appliances alongside ongoing active attacks. Unauthenticated remote threat actors exploit a path traversal weakness in the cluster synchronization daemon clusterd to execute arbitrary code or system commands via specially crafted packets.
-
-The security bulletin covers Fortinet FortiManager, FortiAnalyzer, FortiManager Cloud, and FortiAnalyzer Cloud releases prior to 8.0.2, 7.6.8, 7.4.12, and 7.2.13 affected by vulnerability CVE-2026-149137 carrying a CVSS score of 9.8, alongside OFTP authentication flaw CVE-2026-149136. Remote unauthenticated adversaries transmit malformed network packets to exposed cluster communication services, bypassing security controls to execute arbitrary OS commands with administrative privileges on the appliance.
-
-Subverting high-availability clustering and telemetry synchronization services across centralized firewall management appliances compromises network orchestration integrity and cross-site security boundaries. Because FortiManager and FortiAnalyzer cluster nodes synchronize configuration databases and security logs across enterprise data centers, an unauthenticated clusterd remote code execution flaw allows threat actors to seize full control over management clusters.
-
-- Upgrade FortiManager, FortiAnalyzer, and Cloud deployments immediately to versions 8.0.3 or 7.6.9 and later to remediate both CVE-2026-149137 and CVE-2026-147577.
-- Restrict access to cluster synchronization ports and management interfaces strictly to trusted peer appliance IP addresses and isolated management VLANs.
-- Inspect clusterd daemon logs and system process trees for anomalous packet handling errors or unauthorized administrative shell activity.
-- Audit high-availability cluster configurations and rotate pre-shared cluster authentication secrets across distributed management nodes.
-
-Enterprise network management defense requires full patch alignment across cluster synchronization services and strict network segmentation to ensure centralized security appliances remain protected against unauthenticated packet exploits. #CodeDefence #Fortinet #FortiManager #FortiAnalyzer #CVE2026149137 #RCE #PathTraversal #NetworkSecurity #PatchManagement #CISA
+AI and software supply chain security demands strict archive extraction filtering and runtime filesystem isolation to ensure Python data science pipelines remain protected while upstream library patches remain unavailable. #CodeDefence #Python #fastcore #CVE202665320 #SupplyChainSecurity #ZeroDay #AISecurity #AppSec #DevSecOps #VulnerabilityManagement
   ]]></description>
 </item>
 
