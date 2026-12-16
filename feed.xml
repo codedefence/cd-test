@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Tue, 15 December 2026</title>
+  <title>Code Defence Intelligence Brief — Wed, 16 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Tue, 15 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Wed, 16 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Tue, 15 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Wed, 16 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>Suspected AI agent exploits critical Citrix NetScaler SVM flaw CVE-2026-141110 to steal appliance configs in six-hour attack</title>
-  <link>https://codedefence.in/blog/2026/12/15/suspected-ai-agent-exploits-citrix-netscaler-svm-flaw-cve-2026-141110</link>
-  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/15/suspected-ai-agent-exploits-citrix-netscaler-svm-flaw-cve-2026-141110</guid>
+  <title>Hackers exploit CVSS 10.0 SAP NetWeaver SAML 2.0 flaw to impersonate privileged accounts</title>
+  <link>https://codedefence.in/blog/2026/12/16/hackers-exploit-cvss-10-sap-netweaver-saml-authentication-bypass</link>
+  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/16/hackers-exploit-cvss-10-sap-netweaver-saml-authentication-bypass</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-141110</cd:cve>
-  <cd:mentions>@[Citrix](urn:li:organization:1744)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-142119</cd:cve>
+  <cd:mentions>@[SAP](urn:li:organization:1115)‚ @[Onapsis](urn:li:organization:28127)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise network perimeter threat intelligence reports published over the past 24 hours confirm active wild exploitation targeting newly patched Citrix NetScaler SDX Service VM management interfaces. A suspected autonomous agentic threat actor leveraged rotating IP addresses to exploit CVE-2026-141110, harvest configuration files, and traverse internal enterprise segments within a six-hour intrusion window.
+Enterprise ERP security advisories published over the past 24 hours confirm active wild exploitation targeting a CVSS 10.0 authentication bypass vulnerability in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform. Unauthenticated remote threat actors forge unsigned SAML authentication responses to impersonate privileged ABAP accounts including DDIC and SAP* without credentials.
 
-The threat warning covers Citrix NetScaler SVM vulnerability CVE-2026-141110 carrying a CVSS v4.0 score of 9.4 alongside companion NetScaler ADC and Gateway memory overflow vulnerabilities CVE-2026-141111, CVE-2026-141112, and CVE-2026-141113 addressed under Citrix security bulletin CTX697390. Remote unauthenticated adversaries with network reachability to the NetScaler Service VM management interface exploit the flaw to execute unauthorized commands and extract appliance configuration archives containing LDAP bind credentials, SSL private keys, and session secrets. Threat telemetry shows rapid command sequencing characteristic of AI-orchestrated offensive tooling.
+The threat warning reveals that attackers download SAML 2.0 Service Provider metadata from /sap/saml2/sp/metadata, request the Fiori launchpad (/sap/bc/ui2/flp) for the target client, and transmit forged, unsigned SAML Responses directly to the Assertion Consumer Service endpoint (POST /sap/saml2/sp/acs/). Because the vulnerable component fails to verify signatures on incoming assertions, adversaries only require network access to the ACS or an ICF service configured with SAML 2.0 logon alongside a valid username to achieve full privileged logon. SAP security firm Onapsis confirmed detecting active exploitation targeting enterprise SAP environments in the second week of December 2026.
 
-Subverting perimeter application delivery controllers and SDX management interfaces compromises corporate VPN termination, SSL/TLS key confidentiality, and internal Active Directory authentication bridges. Because NetScaler Gateway and SDX appliances broker remote access across enterprise data centers, stolen configuration files expose domain credentials and network topology for immediate lateral movement.
+Subverting core enterprise resource planning platforms compromises financial ledgers, supply chain workflows, HR databases, and cross-system identity trust. Because SAP NetWeaver AS ABAP anchors mission-critical corporate operations, an unauthenticated SAML authentication bypass enables threat actors to execute full system takeovers and pivot into connected business infrastructure.
 
-- Upgrade Citrix NetScaler ADC, NetScaler Gateway, and NetScaler SVM immediately to fixed builds 14.1-73.64 or 13.1-64.43 and later, and upgrade NetScaler Console to 14.1-74.36.
-- Isolate NetScaler NSIP, SVM, and Console management interfaces strictly behind dedicated out-of-band administration networks and firewall access control lists.
-- Audit NetScaler SDX Service VM logs, bash history, and configuration directories for unauthorized archive creation or anomalous rotating IP access.
-- Rotate all LDAP service account passwords, RADIUS shared secrets, SSL/TLS private keys, and administrative credentials stored within NetScaler configurations.
+- Apply SAP's emergency security notes and patches for SAP NetWeaver AS ABAP and ABAP Platform immediately across all affected landscapes.
+- Restrict external network exposure of /sap/saml2/sp/acs/ and Fiori launchpad endpoints using web application firewalls and zero trust access controls.
+- Audit SAP security audit logs for anomalous SAML 2.0 logon events targeting privileged users such as DDIC and SAP* from unexpected IP ranges.
+- Rotate credentials and review user role assignments for any privileged ABAP accounts displaying suspicious session activity.
 
-Perimeter gateway defense demands immediate firmware alignment across both data plane instances and SDX management VMs alongside strict management plane isolation to ensure remote access appliances remain insulated from autonomous exploitation. #CodeDefence #Citrix #NetScaler #CVE2026141110 #CVE2026141111 #PerimeterSecurity #AgenticAI #NetworkSecurity #PatchManagement #CISA
+Enterprise ERP defense demands rapid SAML Service Provider patching and strict network scoping of Assertion Consumer Service endpoints to ensure core business platforms remain protected against unauthenticated impersonation. #CodeDefence #SAP #NetWeaver #SAML #AuthenticationBypass #Onapsis #ERP #AppSec #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Self-spreading NemesIIS Autohunt worm exploits critical ASP.NET RCE flaw CVE-2026-142748 to infect Microsoft IIS servers</title>
-  <link>https://codedefence.in/blog/2026/12/15/self-spreading-nemesiis-autohunt-worm-exploits-aspnet-rce-cve-2026-142748</link>
-  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/15/self-spreading-nemesiis-autohunt-worm-exploits-aspnet-rce-cve-2026-142748</guid>
+  <title>CISA adds actively exploited Broadcom VMware vCenter Server and ONLYOFFICE Workspace flaws to KEV catalog</title>
+  <link>https://codedefence.in/blog/2026/12/16/cisa-adds-vmware-vcenter-cve-2026-123903-onlyoffice-cve-2026-142119-to-kev</link>
+  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/16/cisa-adds-vmware-vcenter-cve-2026-123903-onlyoffice-cve-2026-142119-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-142748</cd:cve>
-  <cd:mentions>@[Microsoft](urn:li:organization:1035)‚ @[ESET](urn:li:organization:28127)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-123903</cd:cve>
+  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[Broadcom](urn:li:organization:1632)‚ @[VMware](urn:li:organization:2812)</cd:mentions>
   <description><![CDATA[
-Enterprise web server threat intelligence advisories published over the past 24 hours reveal a self-propagating worm dubbed NemesIIS Autohunt actively scanning the internet and infecting unpatched Microsoft IIS and ASP.NET servers. Remote unauthenticated threat actors exploit the critical .NET Framework runtime compilation flaw CVE-2026-142748 to automate target discovery, establish persistence, and deploy secondary malware payloads at scale.
+Federal cybersecurity authorities have updated the Known Exploited Vulnerabilities catalog with two actively exploited enterprise platform vulnerabilities, establishing an urgent remediation deadline of December 18, 2026 for Federal Civilian Executive Branch agencies. Remote threat actors exploit an improper authentication flaw in Broadcom VMware vCenter Server and a data authenticity verification flaw in ONLYOFFICE Workspace Linux deployments.
 
-The threat analysis covers Microsoft .NET Framework vulnerability CVE-2026-142748 carrying a CVSS score of 9.8, with compromised installations already exceeding 3,395 servers across more than 3,060 organizations. According to ESET telemetry, the worm selects target /16 IPv4 blocks across 74 countries, scans TCP ports 80 and 443 using 512 concurrent threads to fingerprint classic ASP.NET endpoints on .NET Framework 3.5 and 4.x, and fires single-request unauthenticated RCE payloads to download next-stage implants. Simultaneously, CISA updated its emergency directive on December 14 with new Microsoft forensic guidance for both CVE-2026-142748 and Windows IIS flaw CVE-2026-105519.
+The emergency directive covers Broadcom VMware vCenter Server improper authentication vulnerability CVE-2026-123903 alongside ONLYOFFICE Workspace vulnerability CVE-2026-142119 carrying a CVSS score of 9.8. Successful exploitation of CVE-2026-142119 on ONLYOFFICE Workspace Linux deployments running on Mono permits unauthenticated remote attackers to execute arbitrary OS commands, while CVE-2026-123903 compromises authentication boundaries inside centralized VMware vCenter Server virtualization management consoles. CISA added both flaws to the KEV catalog on December 15 following confirmation of real-world active exploitation.
 
-Subverting internet-facing Windows IIS servers through automated worm propagation compromises customer portals, Exchange and SharePoint web frontends, and internal corporate Windows domains. Because classic ASP.NET runs silently across many Windows Server roles including file and management servers, automated high-thread scanning rapidly converts unpatched hosts into lateral movement staging nodes.
+Subverting centralized virtualization management servers and collaborative document workspaces compromises hypervisor orchestration, virtual machine snapshots, corporate file repositories, and administrative credentials. Because VMware vCenter Server controls entire data center compute clusters, an improper authentication bypass allows threat actors to deploy ransomware directly across ESXi hosts and dismantle recovery backups.
 
-- Install Microsoft's December 8 .NET Framework security updates and December 10 out-of-band Windows IIS patches immediately across all Windows Server 2012 through 2025 hosts and reboot systems.
-- Rotate all ASP.NET cryptographic machine keys in web.config files after patching and restart IIS services to invalidate stolen keys.
-- Hunt Windows server telemetry for w3wp.exe spawning vbc.exe, unauthorized scheduled tasks, web shells, and outbound downloader traffic.
-- Block unauthenticated external access to non-essential IIS servers and enforce perimeter Web Application Firewall rules blocking anomalous ASP.NET compilation requests.
+- Upgrade Broadcom VMware vCenter Server instances immediately to patched releases addressing CVE-2026-123903 and isolate management interfaces on dedicated VLANs.
+- Apply vendor security updates for ONLYOFFICE Workspace Linux deployments running on Mono to remediate CVE-2026-142119 immediately.
+- Audit vCenter Server authentication logs and ONLYOFFICE process trees for anomalous administrative logins or unauthorized command execution.
+- Enforce strict network segmentation and multi-factor authentication across all virtualization management and collaborative workspace portals.
 
-Enterprise web infrastructure defense requires immediate cumulative patch installation, post-patch cryptographic key rotation, and behavioral process hunting to ensure Windows servers remain protected against self-spreading worm infections. #CodeDefence #Microsoft #NemesIIS #CVE2026142748 #CVE2026105519 #IIS #ASPNET #CISA #KEV #AppSec #PatchManagement
+Data center and collaboration security require immediate adherence to accelerated remediation deadlines and strict management plane isolation to protect virtualization clusters and document servers from active exploitation. #CodeDefence #CISA #KEV #VMware #vCenter #Broadcom #ONLYOFFICE #CVE2026123903 #CVE2026142119 #Virtualization #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Unpatched critical arbitrary file write flaw CVE-2026-65320 in Python fastcore library exposes AI pipelines to RCE</title>
-  <link>https://codedefence.in/blog/2026/12/15/unpatched-critical-arbitrary-file-write-cve-2026-65320-python-fastcore</link>
-  <pubDate>Tue, 15 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/15/unpatched-critical-arbitrary-file-write-cve-2026-65320-python-fastcore</guid>
+  <title>Trend Micro confirms hack and data leak via NemesIIS exploit as Qualys warns of toxic Patch Tuesday combinations</title>
+  <link>https://codedefence.in/blog/2026/12/16/trend-micro-confirms-hack-nemesiis-exploit-qualys-toxic-combinations</link>
+  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/16/trend-micro-confirms-hack-nemesiis-exploit-qualys-toxic-combinations</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-65320</cd:cve>
-  <cd:mentions>@[Python Software Foundation](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-142748</cd:cve>
+  <cd:mentions>@[Trend Micro](urn:li:organization:28127)‚ @[Qualys](urn:li:organization:10984)‚ @[Microsoft](urn:li:organization:1035)</cd:mentions>
   <description><![CDATA[
-Software supply chain security advisories highlighted over the past 24 hours warn of a zero-day path traversal and arbitrary file write vulnerability remaining unpatched for nearly five months in fastcore, a foundational Python library downloaded more than 19 million times monthly across AI and data science ecosystems. Remote unauthenticated threat actors exploit unsafe archive extraction routines to overwrite arbitrary files and achieve remote code execution.
+Enterprise cybersecurity vendor and threat research advisories published over the past 24 hours confirm a breach at Trend Micro impacting partner portal data via the actively exploited Microsoft .NET Framework NemesIIS vulnerability, alongside new risk analysis warning that patching alone fails to remediate key exposure chains. Remote unauthenticated threat actors continue pivoting rapidly from NemesIIS initial access into backdoors, EDR killers, and credential harvesting.
 
-The security alert details unpatched vulnerability CVE-2026-65320 affecting fastcore archive handling utilities utilized by major machine learning frameworks and tooling including fast.ai, fastdownload, ghapi, Kaggle, and Google Colab workflows. When an application processes a maliciously crafted TAR archive containing path traversal sequences, fastcore writes attacker-controlled files outside the intended extraction directory. Successful exploitation permits adversaries to overwrite application source files, SSH authorized_keys, or startup scripts to execute arbitrary code on compute hosts.
+The security update highlights Trend Micro's confirmation that threat actors exploited NemesIIS flaw CVE-2026-142748 to compromise a partner portal and leak customer data. Simultaneously, Qualys published threat research identifying ten toxic combinations stemming from December 2026 Patch Tuesday, noting that eight of the ten attack paths begin with NemesIIS and that four remain vulnerable even after patching until stolen ASP.NET machine keys, database logins, Exchange Auth Certificates, and API secrets are rotated. Qualys also warned that Windows Server 2012 and 2012 R2 have no NemesIIS update and must be taken offline if internet-facing.
 
-Subverting core Python utility libraries inside AI training clusters, notebook environments, and automated data ingestion pipelines compromises model integrity, cloud compute credentials, and enterprise source repositories. Because AI engineering workflows routinely ingest third-party datasets and packaged archives, an unpatched path traversal file write exposes backend compute nodes to full takeover.
+Subverting vendor partner portals and internet-facing Windows web servers demonstrates how a single runtime compilation flaw cascades into credential theft, supply chain exposure, and persistent cross-environment access. When adversaries exfiltrate ASP.NET machine keys or Exchange certificates prior to patching, standard remediation updates cannot revoke forged authentication tokens.
 
-- Audit Python virtual environments, Jupyter notebook servers, and AI training containers for direct or transitive dependencies on fastcore.
-- Enforce strict archive member path validation using Python's tarfile data_filter parameter before extracting any untrusted TAR archives.
-- Restrict filesystem write permissions for Python runtime service accounts and isolate notebook and model training workloads inside ephemeral sandboxed containers.
-- Monitor file integrity telemetry across application directories and user home folders for unauthorized file modifications following archive ingestion.
+- Rotate all ASP.NET machine keys, database credentials, Exchange Auth Certificates, and API secrets on any Windows IIS server exposed to NemesIIS prior to patching.
+- Take any internet-facing Windows Server 2012 and 2012 R2 instances offline immediately as no NemesIIS security update exists for these unsupported operating systems.
+- Audit partner portals and external web applications for unauthorized web shells, EDR killer tooling, and ARTEX agentic offensive framework artifacts.
+- Preserve IIS request logs and endpoint telemetry to verify whether machine keys or cloud credentials were accessed prior to December update deployment.
 
-AI and software supply chain security demands strict archive extraction filtering and runtime filesystem isolation to ensure Python data science pipelines remain protected while upstream library patches remain unavailable. #CodeDefence #Python #fastcore #CVE202665320 #SupplyChainSecurity #ZeroDay #AISecurity #AppSec #DevSecOps #VulnerabilityManagement
+Post-patch incident response demands comprehensive cryptographic secret rotation and immediate retirement of unsupported Windows Server operating systems to ensure enterprises eliminate residual access after NemesIIS exploitation. #CodeDefence #TrendMicro #Qualys #Microsoft #NemesIIS #CVE2026142748 #ASPNET #IncidentResponse #PatchManagement #CISA
   ]]></description>
 </item>
 
