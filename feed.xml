@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Wed, 16 December 2026</title>
+  <title>Code Defence Intelligence Brief — Thu, 17 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Wed, 16 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Thu, 17 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Wed, 16 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
+  <lastBuildDate>Thu, 17 December 2026 18:45:00 +0300</lastBuildDate>
 
 <item>
-  <title>Hackers exploit CVSS 10.0 SAP NetWeaver SAML 2.0 flaw to impersonate privileged accounts</title>
-  <link>https://codedefence.in/blog/2026/12/16/hackers-exploit-cvss-10-sap-netweaver-saml-authentication-bypass</link>
-  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/16/hackers-exploit-cvss-10-sap-netweaver-saml-authentication-bypass</guid>
+  <title>Cisco confirms active exploitation of CVSS 10.0 ASA and FTD VPN web server RCE flaw CVE-2026-131524 added to CISA KEV</title>
+  <link>https://codedefence.in/blog/2026/12/17/cisco-asa-ftd-vpn-rce-cve-2026-131524-cisa-kev</link>
+  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/17/cisco-asa-ftd-vpn-rce-cve-2026-131524-cisa-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-142119</cd:cve>
-  <cd:mentions>@[SAP](urn:li:organization:1115)‚ @[Onapsis](urn:li:organization:28127)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-131524</cd:cve>
+  <cd:mentions>@[Cisco](urn:li:organization:1063)‚ @[CISA](urn:li:organization:13010360)‚ @[Rapid7](urn:li:organization:10633)</cd:mentions>
   <description><![CDATA[
-Enterprise ERP security advisories published over the past 24 hours confirm active wild exploitation targeting a CVSS 10.0 authentication bypass vulnerability in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform. Unauthenticated remote threat actors forge unsigned SAML authentication responses to impersonate privileged ABAP accounts including DDIC and SAP* without credentials.
+Enterprise network perimeter security advisories published over the past 24 hours confirm active wild exploitation targeting Cisco Secure Firewall Adaptive Security Appliance ASA and Cisco Secure Firewall Threat Defense FTD software. Remote unauthenticated threat actors exploit a critical heap-based buffer overflow in the shared VPN web server to execute arbitrary code as root or trigger device crashes.
 
-The threat warning reveals that attackers download SAML 2.0 Service Provider metadata from /sap/saml2/sp/metadata, request the Fiori launchpad (/sap/bc/ui2/flp) for the target client, and transmit forged, unsigned SAML Responses directly to the Assertion Consumer Service endpoint (POST /sap/saml2/sp/acs/). Because the vulnerable component fails to verify signatures on incoming assertions, adversaries only require network access to the ACS or an ICF service configured with SAML 2.0 logon alongside a valid username to achieve full privileged logon. SAP security firm Onapsis confirmed detecting active exploitation targeting enterprise SAP environments in the second week of December 2026.
+The emergency directive covers Cisco ASA and FTD vulnerability CVE-2026-131524 carrying a CVSS v3.1 base score of 10.0 classified under CWE-122. Cisco Product Security Incident Response Team learned of active exploitation in November 2026 and released patches on December 16 with no available workarounds. Unauthenticated remote adversaries transmit specially crafted HTTP requests to the exposed VPN web server interface to gain root-level code execution or force a denial of service. CISA added CVE-2026-131524 to the Known Exploited Vulnerabilities catalog on December 16 following confirmation of real-world exploitation.
 
-Subverting core enterprise resource planning platforms compromises financial ledgers, supply chain workflows, HR databases, and cross-system identity trust. Because SAP NetWeaver AS ABAP anchors mission-critical corporate operations, an unauthenticated SAML authentication bypass enables threat actors to execute full system takeovers and pivot into connected business infrastructure.
+Subverting perimeter firewall and VPN concentrator appliances compromises corporate remote access boundaries, SSL/TLS inspection keys, and internal network segmentation. Because Cisco Secure Firewall ASA and FTD devices sit directly at the internet edge enforcing access controls across enterprise data centers, root-level remote code execution permits threat actors to intercept traffic, plant persistent implants, and pivot into core infrastructure.
 
-- Apply SAP's emergency security notes and patches for SAP NetWeaver AS ABAP and ABAP Platform immediately across all affected landscapes.
-- Restrict external network exposure of /sap/saml2/sp/acs/ and Fiori launchpad endpoints using web application firewalls and zero trust access controls.
-- Audit SAP security audit logs for anomalous SAML 2.0 logon events targeting privileged users such as DDIC and SAP* from unexpected IP ranges.
-- Rotate credentials and review user role assignments for any privileged ABAP accounts displaying suspicious session activity.
+- Upgrade all affected Cisco Secure Firewall ASA and FTD appliances immediately on an emergency basis as no workarounds exist for CVE-2026-131524.
+- Investigate perimeter firewall devices for signs of prior compromise, unauthorized configuration changes, or unexpected restarts dating back to November 2026.
+- Audit VPN web server access logs and crash dumps for anomalous HTTP request sequences targeting exposed management or VPN endpoints.
+- Rotate administrative credentials, pre-shared keys, and VPN certificates on any device suspected of unauthorized access prior to patching.
 
-Enterprise ERP defense demands rapid SAML Service Provider patching and strict network scoping of Assertion Consumer Service endpoints to ensure core business platforms remain protected against unauthenticated impersonation. #CodeDefence #SAP #NetWeaver #SAML #AuthenticationBypass #Onapsis #ERP #AppSec #PatchManagement #CISA
+Perimeter firewall resilience requires emergency firmware deployment and forensic compromise checks because unauthenticated root code execution flaws without workarounds leave enterprise edge appliances directly exposed to active takeover. #CodeDefence #Cisco #ASA #FTD #CVE2026131524 #RCE #CISA #KEV #PerimeterSecurity #NetworkSecurity #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>CISA adds actively exploited Broadcom VMware vCenter Server and ONLYOFFICE Workspace flaws to KEV catalog</title>
-  <link>https://codedefence.in/blog/2026/12/16/cisa-adds-vmware-vcenter-cve-2026-123903-onlyoffice-cve-2026-142119-to-kev</link>
-  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/16/cisa-adds-vmware-vcenter-cve-2026-123903-onlyoffice-cve-2026-142119-to-kev</guid>
+  <title>Hackers exploit critical FortiWeb flaw to plant persistent admin backdoors that survive patching</title>
+  <link>https://codedefence.in/blog/2026/12/17/hackers-exploit-critical-fortiweb-flaw-plant-persistent-backdoors</link>
+  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/17/hackers-exploit-critical-fortiweb-flaw-plant-persistent-backdoors</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-123903</cd:cve>
-  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[Broadcom](urn:li:organization:1632)‚ @[VMware](urn:li:organization:2812)</cd:mentions>
+  <cd:cve>CVE-2026-142383</cd:cve>
+  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities have updated the Known Exploited Vulnerabilities catalog with two actively exploited enterprise platform vulnerabilities, establishing an urgent remediation deadline of December 18, 2026 for Federal Civilian Executive Branch agencies. Remote threat actors exploit an improper authentication flaw in Broadcom VMware vCenter Server and a data authenticity verification flaw in ONLYOFFICE Workspace Linux deployments.
+Web application firewall threat intelligence reports published over the past 24 hours warn that threat actors are actively exploiting a critical Fortinet FortiWeb vulnerability patched last week to create persistent administrator backdoor accounts that remain active even after firmware updates are applied. Remote unauthenticated adversaries target exposed web application firewalls to seize ongoing administrative control.
 
-The emergency directive covers Broadcom VMware vCenter Server improper authentication vulnerability CVE-2026-123903 alongside ONLYOFFICE Workspace vulnerability CVE-2026-142119 carrying a CVSS score of 9.8. Successful exploitation of CVE-2026-142119 on ONLYOFFICE Workspace Linux deployments running on Mono permits unauthenticated remote attackers to execute arbitrary OS commands, while CVE-2026-123903 compromises authentication boundaries inside centralized VMware vCenter Server virtualization management consoles. CISA added both flaws to the KEV catalog on December 15 following confirmation of real-world active exploitation.
+The security advisory details active exploitation targeting FortiWeb versions 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and 7.2.12. Observed attacks originating from IP addresses including 159.26.103.4 and 159.26.119.x inject unauthorized administrator accounts such as atlas_poc_c7e7f496 into the appliance configuration. Because these backdoor accounts reside in persistent configuration stores, installing the vendor patch alone does not remove attacker access.
 
-Subverting centralized virtualization management servers and collaborative document workspaces compromises hypervisor orchestration, virtual machine snapshots, corporate file repositories, and administrative credentials. Because VMware vCenter Server controls entire data center compute clusters, an improper authentication bypass allows threat actors to deploy ransomware directly across ESXi hosts and dismantle recovery backups.
+Subverting edge web application firewalls compromises upstream web traffic filtering, SSL/TLS termination keys, and backend application security rules. Because FortiWeb appliances inspect and protect mission-critical enterprise portals and APIs, persistent unauthorized administrator accounts allow threat actors to disable security signatures and maintain covert entry into corporate networks.
 
-- Upgrade Broadcom VMware vCenter Server instances immediately to patched releases addressing CVE-2026-123903 and isolate management interfaces on dedicated VLANs.
-- Apply vendor security updates for ONLYOFFICE Workspace Linux deployments running on Mono to remediate CVE-2026-142119 immediately.
-- Audit vCenter Server authentication logs and ONLYOFFICE process trees for anomalous administrative logins or unauthorized command execution.
-- Enforce strict network segmentation and multi-factor authentication across all virtualization management and collaborative workspace portals.
+- Upgrade Fortinet FortiWeb immediately to patched versions 8.0.6 or above, 7.6.10 or above, 7.4.14 or above, or 7.2.13 or above depending on the active branch.
+- Audit all FortiWeb administrator accounts immediately and remove any unauthorized accounts including atlas_poc_c7e7f496.
+- Block known attacker source IP addresses including 159.26.103.4 and inspect firewall logs for historical access from 159.26.103.x and 159.26.119.x ranges.
+- Restrict administrative GUI access strictly to isolated management VLANs and rotate all administrative credentials and API keys.
 
-Data center and collaboration security require immediate adherence to accelerated remediation deadlines and strict management plane isolation to protect virtualization clusters and document servers from active exploitation. #CodeDefence #CISA #KEV #VMware #vCenter #Broadcom #ONLYOFFICE #CVE2026123903 #CVE2026142119 #Virtualization #PatchManagement
+Web application firewall defense requires both immediate firmware upgrades and thorough account auditing to ensure persistent backdoors planted prior to patching are completely eradicated. #CodeDefence #Fortinet #FortiWeb #WAF #Backdoor #AuthBypass #NetworkSecurity #IncidentResponse #PatchManagement #CISA
   ]]></description>
 </item>
 
 <item>
-  <title>Trend Micro confirms hack and data leak via NemesIIS exploit as Qualys warns of toxic Patch Tuesday combinations</title>
-  <link>https://codedefence.in/blog/2026/12/16/trend-micro-confirms-hack-nemesiis-exploit-qualys-toxic-combinations</link>
-  <pubDate>Wed, 16 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/16/trend-micro-confirms-hack-nemesiis-exploit-qualys-toxic-combinations</guid>
+  <title>Hackers exploit critical Barracuda Email Security Gateway flaw CVE-2026-151754 to hijack appliances and erase logs</title>
+  <link>https://codedefence.in/blog/2026/12/17/barracuda-esg-cve-2026-151754-active-exploitation</link>
+  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/17/barracuda-esg-cve-2026-151754-active-exploitation</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-142748</cd:cve>
-  <cd:mentions>@[Trend Micro](urn:li:organization:28127)‚ @[Qualys](urn:li:organization:10984)‚ @[Microsoft](urn:li:organization:1035)</cd:mentions>
+  <cd:cve>CVE-2026-151754</cd:cve>
+  <cd:mentions>@[Barracuda](urn:li:organization:162666)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Enterprise cybersecurity vendor and threat research advisories published over the past 24 hours confirm a breach at Trend Micro impacting partner portal data via the actively exploited Microsoft .NET Framework NemesIIS vulnerability, alongside new risk analysis warning that patching alone fails to remediate key exposure chains. Remote unauthenticated threat actors continue pivoting rapidly from NemesIIS initial access into backdoors, EDR killers, and credential harvesting.
+Email security appliance advisories published over the past 24 hours report active exploitation targeting a newly patched command execution vulnerability in Barracuda Email Security Gateway ESG appliances. Remote attackers with access to the web interface inject crafted text into mail logs to execute arbitrary commands, hijack appliances, and erase forensic logs.
 
-The security update highlights Trend Micro's confirmation that threat actors exploited NemesIIS flaw CVE-2026-142748 to compromise a partner portal and leak customer data. Simultaneously, Qualys published threat research identifying ten toxic combinations stemming from December 2026 Patch Tuesday, noting that eight of the ten attack paths begin with NemesIIS and that four remain vulnerable even after patching until stolen ASP.NET machine keys, database logins, Exchange Auth Certificates, and API secrets are rotated. Qualys also warned that Windows Server 2012 and 2012 R2 have no NemesIIS update and must be taken offline if internet-facing.
+The security update covers Barracuda ESG vulnerability CVE-2026-151754, which is distinct from the two ESG flaws disclosed on November 2 and is not remediated by those earlier patches. When the vulnerable appliance component processes crafted entries inserted into the mail log, it executes attacker-supplied commands under the privileges of the web service, with Barracuda noting that installed privileges may permit escalation to root. The vendor confirmed the flaw late last week and released a patch on December 16.
 
-Subverting vendor partner portals and internet-facing Windows web servers demonstrates how a single runtime compilation flaw cascades into credential theft, supply chain exposure, and persistent cross-environment access. When adversaries exfiltrate ASP.NET machine keys or Exchange certificates prior to patching, standard remediation updates cannot revoke forged authentication tokens.
+Subverting perimeter email security gateways compromises corporate messaging confidentiality, inbound phishing and malware filtering, and outbound data loss prevention visibility. Because attackers actively erase mail logs during post-exploitation, compromised ESG appliances can facilitate stealthy credential harvesting and lateral movement across internal messaging environments.
 
-- Rotate all ASP.NET machine keys, database credentials, Exchange Auth Certificates, and API secrets on any Windows IIS server exposed to NemesIIS prior to patching.
-- Take any internet-facing Windows Server 2012 and 2012 R2 instances offline immediately as no NemesIIS security update exists for these unsupported operating systems.
-- Audit partner portals and external web applications for unauthorized web shells, EDR killer tooling, and ARTEX agentic offensive framework artifacts.
-- Preserve IIS request logs and endpoint telemetry to verify whether machine keys or cloud credentials were accessed prior to December update deployment.
+- Apply the December 16 Barracuda Email Security Gateway patch for CVE-2026-151754 immediately across all deployed ESG appliances.
+- Restrict external network access to the Barracuda ESG administrative web interface using perimeter firewall rules and trusted IP lists.
+- Review external SIEM forwarding logs and out-of-band telemetry for signs of missing mail log entries, anomalous web service child processes, or privilege escalation.
+- Rotate administrative passwords, LDAP bind credentials, and mail relay authentication secrets if unauthorized access is suspected.
 
-Post-patch incident response demands comprehensive cryptographic secret rotation and immediate retirement of unsupported Windows Server operating systems to ensure enterprises eliminate residual access after NemesIIS exploitation. #CodeDefence #TrendMicro #Qualys #Microsoft #NemesIIS #CVE2026142748 #ASPNET #IncidentResponse #PatchManagement #CISA
+Email gateway defense demands rapid patch verification and off-box SIEM log retention so enterprises can detect and remediate log-erasing command injection attacks before root compromise occurs. #CodeDefence #Barracuda #ESG #CVE2026151754 #EmailSecurity #CommandInjection #NetworkSecurity #IncidentResponse #PatchManagement #CISA
   ]]></description>
 </item>
 
