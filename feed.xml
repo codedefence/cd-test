@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Thu, 17 December 2026</title>
+  <title>Code Defence Intelligence Brief — Wed, 23 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Thu, 17 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Wed, 23 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
-  <lastBuildDate>Thu, 17 December 2026 18:45:00 +0300</lastBuildDate>
+  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Wed, 23 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>Cisco confirms active exploitation of CVSS 10.0 ASA and FTD VPN web server RCE flaw CVE-2026-131524 added to CISA KEV</title>
-  <link>https://codedefence.in/blog/2026/12/17/cisco-asa-ftd-vpn-rce-cve-2026-131524-cisa-kev</link>
-  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/17/cisco-asa-ftd-vpn-rce-cve-2026-131524-cisa-kev</guid>
+  <title>CISA adds actively exploited ServiceNow AI Platform zero-day CVE-2026-138442 to KEV with December 25 deadline</title>
+  <link>https://codedefence.in/blog/2026/12/23/cisa-adds-servicenow-ai-platform-cve-2026-138442-to-kev</link>
+  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/23/cisa-adds-servicenow-ai-platform-cve-2026-138442-to-kev</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-131524</cd:cve>
-  <cd:mentions>@[Cisco](urn:li:organization:1063)‚ @[CISA](urn:li:organization:13010360)‚ @[Rapid7](urn:li:organization:10633)</cd:mentions>
+  <cd:cve>CVE-2026-138442</cd:cve>
+  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[ServiceNow](urn:li:organization:14141)</cd:mentions>
   <description><![CDATA[
-Enterprise network perimeter security advisories published over the past 24 hours confirm active wild exploitation targeting Cisco Secure Firewall Adaptive Security Appliance ASA and Cisco Secure Firewall Threat Defense FTD software. Remote unauthenticated threat actors exploit a critical heap-based buffer overflow in the shared VPN web server to execute arbitrary code as root or trigger device crashes.
+Federal cybersecurity authorities updated the Known Exploited Vulnerabilities catalog on December 22 with an actively exploited ServiceNow AI Platform vulnerability alongside Apple MobileBackup flaw CVE-2026-145459, setting a December 25, 2026 remediation deadline and mandatory forensic triage for federal civilian agencies. Remote unauthenticated threat actors exploited the ServiceNow flaw as a zero-day prior to patch release.
 
-The emergency directive covers Cisco ASA and FTD vulnerability CVE-2026-131524 carrying a CVSS v3.1 base score of 10.0 classified under CWE-122. Cisco Product Security Incident Response Team learned of active exploitation in November 2026 and released patches on December 16 with no available workarounds. Unauthenticated remote adversaries transmit specially crafted HTTP requests to the exposed VPN web server interface to gain root-level code execution or force a denial of service. CISA added CVE-2026-131524 to the Known Exploited Vulnerabilities catalog on December 16 following confirmation of real-world exploitation.
+The emergency directive covers ServiceNow AI Platform unsafe reflection and sandbox escape vulnerability CVE-2026-138442 carrying a CVSS score of 9.3. According to CISA and SecurityWeek advisories, the sandbox escape enables remote unauthenticated attackers to execute arbitrary code on affected ServiceNow instances without requiring prior credentials. Mandatory forensic triage directives require defenders to inspect instances for signs of unauthorized access or code execution that predates patch deployment.
 
-Subverting perimeter firewall and VPN concentrator appliances compromises corporate remote access boundaries, SSL/TLS inspection keys, and internal network segmentation. Because Cisco Secure Firewall ASA and FTD devices sit directly at the internet edge enforcing access controls across enterprise data centers, root-level remote code execution permits threat actors to intercept traffic, plant persistent implants, and pivot into core infrastructure.
+Subverting enterprise workflow automation and AI service platforms compromises IT ticketing workflows, HR records, privileged CMDB asset inventories, and connected cloud orchestration integrations. Because ServiceNow instances bridge internal enterprise directories with automated provisioning pipelines, unauthenticated remote code execution provides threat actors with direct control over high-trust business automation backbones.
 
-- Upgrade all affected Cisco Secure Firewall ASA and FTD appliances immediately on an emergency basis as no workarounds exist for CVE-2026-131524.
-- Investigate perimeter firewall devices for signs of prior compromise, unauthorized configuration changes, or unexpected restarts dating back to November 2026.
-- Audit VPN web server access logs and crash dumps for anomalous HTTP request sequences targeting exposed management or VPN endpoints.
-- Rotate administrative credentials, pre-shared keys, and VPN certificates on any device suspected of unauthorized access prior to patching.
+- Apply vendor-supplied ServiceNow AI Platform security updates immediately ahead of the accelerated December 25 federal deadline.
+- Conduct forensic triage across all ServiceNow instances to identify unauthorized script execution, rogue administrative accounts, or anomalous reflection invocations predating patch installation.
+- Rotate API tokens, integration credentials, and OAuth client secrets connected to ServiceNow workflow integrations across Microsoft 365, Azure, and AWS environments.
+- Restrict external internet exposure and enforce strict conditional access controls on ServiceNow administrative and developer endpoints.
 
-Perimeter firewall resilience requires emergency firmware deployment and forensic compromise checks because unauthenticated root code execution flaws without workarounds leave enterprise edge appliances directly exposed to active takeover. #CodeDefence #Cisco #ASA #FTD #CVE2026131524 #RCE #CISA #KEV #PerimeterSecurity #NetworkSecurity #PatchManagement
+Enterprise workflow security demands immediate patch execution alongside historical forensic checks because zero-day sandbox escapes expose automated orchestration platforms prior to public remediation. #CodeDefence #CISA #KEV #ServiceNow #CVE2026138442 #ZeroDay #RCE #CloudSecurity #IncidentResponse #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Hackers exploit critical FortiWeb flaw to plant persistent admin backdoors that survive patching</title>
-  <link>https://codedefence.in/blog/2026/12/17/hackers-exploit-critical-fortiweb-flaw-plant-persistent-backdoors</link>
-  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/17/hackers-exploit-critical-fortiweb-flaw-plant-persistent-backdoors</guid>
+  <title>Trellix patches three critical HX endpoint appliance flaws linked to active zero-day attacks</title>
+  <link>https://codedefence.in/blog/2026/12/23/trellix-patches-three-critical-hx-appliance-zero-day-flaws</link>
+  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/23/trellix-patches-three-critical-hx-appliance-zero-day-flaws</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-142383</cd:cve>
-  <cd:mentions>@[Fortinet](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-145459</cd:cve>
+  <cd:mentions>@[Trellix](urn:li:organization:80828918)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Web application firewall threat intelligence reports published over the past 24 hours warn that threat actors are actively exploiting a critical Fortinet FortiWeb vulnerability patched last week to create persistent administrator backdoor accounts that remain active even after firmware updates are applied. Remote unauthenticated adversaries target exposed web application firewalls to seize ongoing administrative control.
+Endpoint security management advisories published over the past 24 hours warn that Trellix has released patches for three critical vulnerabilities affecting HX endpoint security appliances linked to zero-day attacks. Defenders are urged to prioritize immediate appliance updates while assessing whether exploitation occurred prior to fix availability.
 
-The security advisory details active exploitation targeting FortiWeb versions 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and 7.2.12. Observed attacks originating from IP addresses including 159.26.103.4 and 159.26.119.x inject unauthorized administrator accounts such as atlas_poc_c7e7f496 into the appliance configuration. Because these backdoor accounts reside in persistent configuration stores, installing the vendor patch alone does not remove attacker access.
+The security update addresses three critical flaws in Trellix HX appliances, which serve as centralized management and telemetry servers for enterprise endpoint detection and response fleets. Although exact exploitation counts across all three bugs remain under active assessment, security reports link the vulnerabilities directly to zero-day attack activity targeting managed security infrastructure.
 
-Subverting edge web application firewalls compromises upstream web traffic filtering, SSL/TLS termination keys, and backend application security rules. Because FortiWeb appliances inspect and protect mission-critical enterprise portals and APIs, persistent unauthorized administrator accounts allow threat actors to disable security signatures and maintain covert entry into corporate networks.
+Subverting centralized endpoint detection and response management appliances compromises corporate fleet visibility, incident containment capabilities, and administrative policy enforcement. Because HX servers orchestrate security agents across thousands of Windows, Linux, and macOS endpoints, compromised appliances allow threat actors to blind defensive telemetry or push unauthorized commands across managed hosts.
 
-- Upgrade Fortinet FortiWeb immediately to patched versions 8.0.6 or above, 7.6.10 or above, 7.4.14 or above, or 7.2.13 or above depending on the active branch.
-- Audit all FortiWeb administrator accounts immediately and remove any unauthorized accounts including atlas_poc_c7e7f496.
-- Block known attacker source IP addresses including 159.26.103.4 and inspect firewall logs for historical access from 159.26.103.x and 159.26.119.x ranges.
-- Restrict administrative GUI access strictly to isolated management VLANs and rotate all administrative credentials and API keys.
+- Apply the latest Trellix HX appliance security updates immediately across all production and management cluster deployments.
+- Restrict administrative web interface and management API access on HX appliances strictly to isolated out-of-band security VLANs.
+- Audit HX appliance access logs, policy modification histories, and endpoint agent task queues for unauthorized actions or unexpected containment overrides.
+- Rotate administrative credentials, API tokens, and agent communication certificates on any appliance showing anomalous activity.
 
-Web application firewall defense requires both immediate firmware upgrades and thorough account auditing to ensure persistent backdoors planted prior to patching are completely eradicated. #CodeDefence #Fortinet #FortiWeb #WAF #Backdoor #AuthBypass #NetworkSecurity #IncidentResponse #PatchManagement #CISA
+Security tooling resilience depends on treating EDR management servers as tier-zero assets requiring rapid patching and strict network isolation from untrusted segments. #CodeDefence #Trellix #HX #ZeroDay #EndpointSecurity #SecurityOperations #IncidentResponse #NetworkSecurity #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Hackers exploit critical Barracuda Email Security Gateway flaw CVE-2026-151754 to hijack appliances and erase logs</title>
-  <link>https://codedefence.in/blog/2026/12/17/barracuda-esg-cve-2026-151754-active-exploitation</link>
-  <pubDate>Thu, 17 December 2026 18:45:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/17/barracuda-esg-cve-2026-151754-active-exploitation</guid>
+  <title>DNSSEC flaw enables forged authenticated answers in BIND, Knot Resolver, and PowerDNS Recursor as 548 Linux kernel CVEs land</title>
+  <link>https://codedefence.in/blog/2026/12/23/dnssec-flaw-bind-knot-powerdns-548-linux-kernel-cves</link>
+  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/23/dnssec-flaw-bind-knot-powerdns-548-linux-kernel-cves</guid>
   <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-151754</cd:cve>
-  <cd:mentions>@[Barracuda](urn:li:organization:162666)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>CVE-2026-145443</cd:cve>
+  <cd:mentions>@[ISC](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Email security appliance advisories published over the past 24 hours report active exploitation targeting a newly patched command execution vulnerability in Barracuda Email Security Gateway ESG appliances. Remote attackers with access to the web interface inject crafted text into mail logs to execute arbitrary commands, hijack appliances, and erase forensic logs.
+Core network infrastructure advisories published over the past 24 hours highlight a DNSSEC validation flaw affecting BIND, Knot Resolver, and PowerDNS Recursor that allowed attackers to trick resolvers into authenticating forged answers, alongside a single-day release of 548 Linux kernel CVEs led by a 14-year-old local kernel memory read bug in the TUN network driver.
 
-The security update covers Barracuda ESG vulnerability CVE-2026-151754, which is distinct from the two ESG flaws disclosed on November 2 and is not remediated by those earlier patches. When the vulnerable appliance component processes crafted entries inserted into the mail log, it executes attacker-supplied commands under the privileges of the web service, with Barracuda noting that installed privileges may permit escalation to root. The vendor confirmed the flaw late last week and released a patch on December 16.
+The DNSSEC validation issue permits an attacker controlling only a DNSSEC-signed domain of their own to force vulnerable recursive resolvers into returning forged addresses for nonexistent names in the parent zone above it while marking the responses as authenticated without intercepting traffic. Separately, the Linux kernel project issued 548 CVE identifiers in a single day, 71 percent higher than the prior two weeks combined, including a 14-year-old TUN network driver flaw allowing unprivileged local users to read kernel memory where user namespaces and virtual network devices are permitted; fixes are included in current stable kernel releases.
 
-Subverting perimeter email security gateways compromises corporate messaging confidentiality, inbound phishing and malware filtering, and outbound data loss prevention visibility. Because attackers actively erase mail logs during post-exploitation, compromised ESG appliances can facilitate stealthy credential harvesting and lateral movement across internal messaging environments.
+Subverting recursive DNSSEC validation compromises domain authenticity, email routing trust, and enterprise web traffic integrity, while local kernel memory read flaws expose sensitive credentials and cryptographic material inside multi-tenant cloud and container hosts. Together, these disclosures elevate patching demands across foundational enterprise networking and compute stacks.
 
-- Apply the December 16 Barracuda Email Security Gateway patch for CVE-2026-151754 immediately across all deployed ESG appliances.
-- Restrict external network access to the Barracuda ESG administrative web interface using perimeter firewall rules and trusted IP lists.
-- Review external SIEM forwarding logs and out-of-band telemetry for signs of missing mail log entries, anomalous web service child processes, or privilege escalation.
-- Rotate administrative passwords, LDAP bind credentials, and mail relay authentication secrets if unauthorized access is suspected.
+- Upgrade recursive DNS infrastructure running BIND, Knot Resolver, or PowerDNS Recursor immediately to patched releases addressing the DNSSEC validation flaw.
+- Review DNS resolver logs for anomalous authenticated NXDOMAIN or parent-zone forging responses originating from untrusted delegated domains.
+- Schedule Linux kernel upgrades to current stable branches across cloud virtual machines, container hosts, and multi-tenant servers to resolve the TUN driver memory read flaw.
+- Restrict unprivileged user namespace creation on Linux hosts where container workloads do not explicitly require the capability.
 
-Email gateway defense demands rapid patch verification and off-box SIEM log retention so enterprises can detect and remediate log-erasing command injection attacks before root compromise occurs. #CodeDefence #Barracuda #ESG #CVE2026151754 #EmailSecurity #CommandInjection #NetworkSecurity #IncidentResponse #PatchManagement #CISA
+Core infrastructure defense requires timely upgrades across both recursive DNS validation engines and host kernel networking drivers to protect domain trust and multi-tenant memory isolation. #CodeDefence #DNSSEC #BIND #PowerDNS #Linux #Kernel #NetworkSecurity #CloudSecurity #VulnerabilityManagement #PatchManagement
   ]]></description>
 </item>
 
