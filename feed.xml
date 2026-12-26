@@ -2,82 +2,82 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"
                     xmlns:cd="https://codedefence.in/rss/extensions">
 <channel>
-  <title>Code Defence Intelligence Brief — Wed, 23 December 2026</title>
+  <title>Code Defence Intelligence Brief — Sat, 26 December 2026</title>
   <link>https://codedefence.in/executive-briefing</link>
-  <description>Daily cybersecurity intelligence for Wed, 23 December 2026.</description>
+  <description>Daily cybersecurity intelligence for Sat, 26 December 2026.</description>
   <language>en-us</language>
-  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
-  <lastBuildDate>Wed, 23 December 2026 18:30:00 +0300</lastBuildDate>
+  <pubDate>Sat, 26 December 2026 18:30:00 +0300</pubDate>
+  <lastBuildDate>Sat, 26 December 2026 18:30:00 +0300</lastBuildDate>
 
 <item>
-  <title>CISA adds actively exploited ServiceNow AI Platform zero-day CVE-2026-138442 to KEV with December 25 deadline</title>
-  <link>https://codedefence.in/blog/2026/12/23/cisa-adds-servicenow-ai-platform-cve-2026-138442-to-kev</link>
-  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/23/cisa-adds-servicenow-ai-platform-cve-2026-138442-to-kev</guid>
+  <title>CISA enforces December 26 federal KEV deadline for Quantum CatDV Server zero-days and Six Apart Movable Type flaws</title>
+  <link>https://codedefence.in/blog/2026/12/26/cisa-december-26-kev-deadline-quantum-catdv-movable-type</link>
+  <pubDate>Sat, 26 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/26/cisa-december-26-kev-deadline-quantum-catdv-movable-type</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-138442</cd:cve>
-  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[ServiceNow](urn:li:organization:14141)</cd:mentions>
+  <cd:cve>CVE-2026-156442</cd:cve>
+  <cd:mentions>@[CISA](urn:li:organization:13010360)‚ @[Quantum](urn:li:organization:15161044)‚ @[Six Apart](urn:li:organization:15161044)</cd:mentions>
   <description><![CDATA[
-Federal cybersecurity authorities updated the Known Exploited Vulnerabilities catalog on December 22 with an actively exploited ServiceNow AI Platform vulnerability alongside Apple MobileBackup flaw CVE-2026-145459, setting a December 25, 2026 remediation deadline and mandatory forensic triage for federal civilian agencies. Remote unauthenticated threat actors exploited the ServiceNow flaw as a zero-day prior to patch release.
+Federal cybersecurity compliance directives reach their mandatory remediation deadline today under Binding Operational Directive 22-01 and BOD 26-04 for four actively exploited vulnerabilities added to the CISA Known Exploited Vulnerabilities catalog on December 23. Organizations operating media asset management and enterprise web publishing platforms must confirm remediation and complete forensic triage today.
 
-The emergency directive covers ServiceNow AI Platform unsafe reflection and sandbox escape vulnerability CVE-2026-138442 carrying a CVSS score of 9.3. According to CISA and SecurityWeek advisories, the sandbox escape enables remote unauthenticated attackers to execute arbitrary code on affected ServiceNow instances without requiring prior credentials. Mandatory forensic triage directives require defenders to inspect instances for signs of unauthorized access or code execution that predates patch deployment.
+The compliance milestone mandates patching for Quantum CatDV Server SQL injection vulnerability CVE-2026-156442 and missing authentication flaw CVE-2026-156441, alongside Six Apart Movable Type OS command injection flaw CVE-2026-125615 and observable discrepancy vulnerability CVE-2026-144980. Both CatDV Server vulnerabilities enable unauthorized administrative access prior to patching, while Movable Type command injection allows remote execution on internet-facing publishing servers.
 
-Subverting enterprise workflow automation and AI service platforms compromises IT ticketing workflows, HR records, privileged CMDB asset inventories, and connected cloud orchestration integrations. Because ServiceNow instances bridge internal enterprise directories with automated provisioning pipelines, unauthenticated remote code execution provides threat actors with direct control over high-trust business automation backbones.
+Subverting media asset repositories and content management servers compromises proprietary digital archives, publishing credentials, and underlying hosting infrastructure. Because pre-patch zero-day exploitation frequently leaves behind rogue administrator accounts or web shells, applying vendor updates without performing BOD 26-04 forensic verification fails to guarantee complete eradication of attacker persistence.
 
-- Apply vendor-supplied ServiceNow AI Platform security updates immediately ahead of the accelerated December 25 federal deadline.
-- Conduct forensic triage across all ServiceNow instances to identify unauthorized script execution, rogue administrative accounts, or anomalous reflection invocations predating patch installation.
-- Rotate API tokens, integration credentials, and OAuth client secrets connected to ServiceNow workflow integrations across Microsoft 365, Azure, and AWS environments.
-- Restrict external internet exposure and enforce strict conditional access controls on ServiceNow administrative and developer endpoints.
+- Verify Quantum CatDV Server deployments are upgraded to version 10.8.1 or later today ahead of the December 26 deadline.
+- Confirm Six Apart Movable Type instances are running December security releases covering CVE-2026-125615, CVE-2026-144980, and CVSS 9.8 code injection flaw CVE-2026-139968.
+- Complete mandatory BOD 26-04 forensic triage across CatDV Server and Movable Type hosts to identify rogue admin accounts or anomalous OS command execution.
+- Restrict external network exposure to administrative panels and API endpoints behind strict firewall rules and rotate privileged credentials.
 
-Enterprise workflow security demands immediate patch execution alongside historical forensic checks because zero-day sandbox escapes expose automated orchestration platforms prior to public remediation. #CodeDefence #CISA #KEV #ServiceNow #CVE2026138442 #ZeroDay #RCE #CloudSecurity #IncidentResponse #PatchManagement
+Enterprise asset and publishing defense demands strict adherence to accelerated remediation deadlines paired with post-patch forensic audits to eliminate persistent zero-day footholds. #CodeDefence #CISA #KEV #Quantum #CatDV #MovableType #CVE2026156442 #CVE2026156441 #CVE2026125615 #IncidentResponse #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>Trellix patches three critical HX endpoint appliance flaws linked to active zero-day attacks</title>
-  <link>https://codedefence.in/blog/2026/12/23/trellix-patches-three-critical-hx-appliance-zero-day-flaws</link>
-  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/23/trellix-patches-three-critical-hx-appliance-zero-day-flaws</guid>
+  <title>Adminer 6.3.4 patches critical pre-auth RCE flaw via PostgreSQL login while official Docker image remains vulnerable</title>
+  <link>https://codedefence.in/blog/2026/12/26/adminer-6-3-4-patches-pre-auth-rce-docker-image-vulnerable</link>
+  <pubDate>Sat, 26 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/26/adminer-6-3-4-patches-pre-auth-rce-docker-image-vulnerable</guid>
   <cd:severity>CRITICAL</cd:severity>
-  <cd:cve>CVE-2026-145459</cd:cve>
-  <cd:mentions>@[Trellix](urn:li:organization:80828918)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <cd:cve>ADMINER-6.3.4</cd:cve>
+  <cd:mentions>@[Docker](urn:li:organization:3043188)‚ @[PostgreSQL](urn:li:organization:15161044)</cd:mentions>
   <description><![CDATA[
-Endpoint security management advisories published over the past 24 hours warn that Trellix has released patches for three critical vulnerabilities affecting HX endpoint security appliances linked to zero-day attacks. Defenders are urged to prioritize immediate appliance updates while assessing whether exploitation occurred prior to fix availability.
+Database administration and container security advisories published over the past 24 hours warn that Adminer released version 6.3.4 to remediate a critical pre-authentication remote code execution flaw accessible directly through the web login page via PostgreSQL connection handling. A working proof-of-concept exploit is already public, while the official Adminer Docker image continues shipping a vulnerable version.
 
-The security update addresses three critical flaws in Trellix HX appliances, which serve as centralized management and telemetry servers for enterprise endpoint detection and response fleets. Although exact exploitation counts across all three bugs remain under active assessment, security reports link the vulnerabilities directly to zero-day attack activity targeting managed security infrastructure.
+The security advisory details how an unauthenticated remote visitor can trigger code execution on the hosting web server by exploiting an ordering defect inside Adminer PostgreSQL connection routines prior to authentication verification. Although no wild attacks had been publicly reported at publication time, the immediate availability of working proof-of-concept code and the lag in updating the official container image significantly elevate exposure for containerized development and staging environments.
 
-Subverting centralized endpoint detection and response management appliances compromises corporate fleet visibility, incident containment capabilities, and administrative policy enforcement. Because HX servers orchestrate security agents across thousands of Windows, Linux, and macOS endpoints, compromised appliances allow threat actors to blind defensive telemetry or push unauthorized commands across managed hosts.
+Subverting browser-based database administration consoles compromises web server execution privileges, stored database credentials, internal connection strings, and production relational data. Because Adminer deployments frequently run inside shared Docker networks with direct reachability to internal PostgreSQL clusters, pre-auth remote code execution transforms a lightweight utility into an immediate lateral pivot point.
 
-- Apply the latest Trellix HX appliance security updates immediately across all production and management cluster deployments.
-- Restrict administrative web interface and management API access on HX appliances strictly to isolated out-of-band security VLANs.
-- Audit HX appliance access logs, policy modification histories, and endpoint agent task queues for unauthorized actions or unexpected containment overrides.
-- Rotate administrative credentials, API tokens, and agent communication certificates on any appliance showing anomalous activity.
+- Upgrade all standalone Adminer installations immediately to version 6.3.4 or later across web servers, developer laptops, and staging hosts.
+- Do not rely on pulling the latest official Adminer Docker image until maintainers publish an updated build incorporating version 6.3.4; manually rebuild container images using the patched source release.
+- Remove Adminer interfaces from direct internet exposure immediately and restrict access strictly to authenticated internal VPNs or SSH bastion tunnels.
+- Monitor web server access logs and container telemetry for unexpected outbound PostgreSQL connection attempts or anomalous payloads targeting the Adminer login endpoint.
 
-Security tooling resilience depends on treating EDR management servers as tier-zero assets requiring rapid patching and strict network isolation from untrusted segments. #CodeDefence #Trellix #HX #ZeroDay #EndpointSecurity #SecurityOperations #IncidentResponse #NetworkSecurity #PatchManagement
+Container and database tooling defense requires verifying actual software versions inside upstream Docker images rather than assuming latest tags contain emergency pre-auth RCE fixes. #CodeDefence #Adminer #PostgreSQL #Docker #ContainerSecurity #RCE #AppSec #DevSecOps #VulnerabilityManagement #PatchManagement
   ]]></description>
 </item>
 
 <item>
-  <title>DNSSEC flaw enables forged authenticated answers in BIND, Knot Resolver, and PowerDNS Recursor as 548 Linux kernel CVEs land</title>
-  <link>https://codedefence.in/blog/2026/12/23/dnssec-flaw-bind-knot-powerdns-548-linux-kernel-cves</link>
-  <pubDate>Wed, 23 December 2026 18:30:00 +0300</pubDate>
-  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/23/dnssec-flaw-bind-knot-powerdns-548-linux-kernel-cves</guid>
-  <cd:severity>HIGH</cd:severity>
-  <cd:cve>CVE-2026-145443</cd:cve>
-  <cd:mentions>@[ISC](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
+  <title>Mitel MiCollab NuPoint Unified Messaging unauthenticated command injection CVE-2026-155121 highlights critical UC patching urgency</title>
+  <link>https://codedefence.in/blog/2026/12/26/mitel-micollab-nupoint-cve-2026-155121-critical-rce</link>
+  <pubDate>Sat, 26 December 2026 18:30:00 +0300</pubDate>
+  <guid isPermaLink="true">https://codedefence.in/blog/2026/12/26/mitel-micollab-nupoint-cve-2026-155121-critical-rce</guid>
+  <cd:severity>CRITICAL</cd:severity>
+  <cd:cve>CVE-2026-155121</cd:cve>
+  <cd:mentions>@[Mitel](urn:li:organization:15161044)‚ @[CISA](urn:li:organization:13010360)</cd:mentions>
   <description><![CDATA[
-Core network infrastructure advisories published over the past 24 hours highlight a DNSSEC validation flaw affecting BIND, Knot Resolver, and PowerDNS Recursor that allowed attackers to trick resolvers into authenticating forged answers, alongside a single-day release of 548 Linux kernel CVEs led by a 14-year-old local kernel memory read bug in the TUN network driver.
+Enterprise unified communications security bulletins published over the past 24 hours emphasize urgent remediation for CVE-2026-155121, a critical unauthenticated OS command injection vulnerability in Mitel MiCollab NuPoint Unified Messaging that enables remote code execution. Released alongside the December Mitel security update wave covering eight KEV-listed MiCollab flaws, this critical bug expands exposure for unpatched voicemail and messaging nodes.
 
-The DNSSEC validation issue permits an attacker controlling only a DNSSEC-signed domain of their own to force vulnerable recursive resolvers into returning forged addresses for nonexistent names in the parent zone above it while marking the responses as authenticated without intercepting traffic. Separately, the Linux kernel project issued 548 CVE identifiers in a single day, 71 percent higher than the prior two weeks combined, including a 14-year-old TUN network driver flaw allowing unprivileged local users to read kernel memory where user namespaces and virtual network devices are permitted; fixes are included in current stable kernel releases.
+The bulletin highlights that CVE-2026-155121 permits remote unauthenticated threat actors to execute arbitrary OS commands directly on affected MiCollab NuPoint Unified Messaging components. Because Mitel organizations focusing strictly on the eight CISA KEV-listed MiCollab CVEs may overlook companion max-severity flaws resolved in the same patch branch, security teams are advised to confirm full platform alignment across all MiCollab and NuPoint components.
 
-Subverting recursive DNSSEC validation compromises domain authenticity, email routing trust, and enterprise web traffic integrity, while local kernel memory read flaws expose sensitive credentials and cryptographic material inside multi-tenant cloud and container hosts. Together, these disclosures elevate patching demands across foundational enterprise networking and compute stacks.
+Subverting unified messaging infrastructure exposes corporate voicemail archives, user directory metadata, and underlying Linux server control planes. Because messaging servers integrate tightly with enterprise Active Directory environments and corporate telephony trunks, unauthenticated command execution establishes a durable foothold for lateral movement across internal enterprise networks.
 
-- Upgrade recursive DNS infrastructure running BIND, Knot Resolver, or PowerDNS Recursor immediately to patched releases addressing the DNSSEC validation flaw.
-- Review DNS resolver logs for anomalous authenticated NXDOMAIN or parent-zone forging responses originating from untrusted delegated domains.
-- Schedule Linux kernel upgrades to current stable branches across cloud virtual machines, container hosts, and multi-tenant servers to resolve the TUN driver memory read flaw.
-- Restrict unprivileged user namespace creation on Linux hosts where container workloads do not explicitly require the capability.
+- Verify all Mitel MiCollab and NuPoint Unified Messaging deployments are fully updated to the latest December 2026 patched firmware releases addressing CVE-2026-155121.
+- Audit external firewall rules to block direct internet access to MiCollab NuPoint Unified Messaging management and administrative endpoints.
+- Review MiCollab server logs and host process telemetry for unauthorized command execution artifacts or unexpected outbound network connections.
+- Rotate integrated directory service credentials and administrative passwords on any appliance suspected of exposure prior to patching.
 
-Core infrastructure defense requires timely upgrades across both recursive DNS validation engines and host kernel networking drivers to protect domain trust and multi-tenant memory isolation. #CodeDefence #DNSSEC #BIND #PowerDNS #Linux #Kernel #NetworkSecurity #CloudSecurity #VulnerabilityManagement #PatchManagement
+Unified communications security requires applying complete vendor patch bundles rather than selectively remediating individual CVE identifiers when unauthenticated RCE flaws coexist in shared codebases. #CodeDefence #Mitel #MiCollab #CVE2026155121 #CISA #KEV #RCE #UnifiedCommunications #NetworkSecurity #PatchManagement
   ]]></description>
 </item>
 
